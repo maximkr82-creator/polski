@@ -1,0 +1,592 @@
+<!DOCTYPE html>
+<html lang="ru"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Польский до C1</title>
+<meta name="robots" content="noindex">
+<link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icon-192.png"><link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Польский"><meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="theme-color" content="#f9cfc6" media="(prefers-color-scheme:light)"><meta name="theme-color" content="#33233f" media="(prefers-color-scheme:dark)">
+<style>
+@font-face {font-family: 'Golos Text';font-style: normal;font-weight: 400;font-display: swap;src: url(fonts/golos-cyrillic.woff2) format('woff2');unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;}
+@font-face {font-family: 'Golos Text';font-style: normal;font-weight: 400;font-display: swap;src: url(fonts/golos-latin-ext.woff2) format('woff2');unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;}
+@font-face {font-family: 'Golos Text';font-style: normal;font-weight: 400;font-display: swap;src: url(fonts/golos-latin.woff2) format('woff2');unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;}
+@font-face {font-family: 'Golos Text';font-style: normal;font-weight: 500;font-display: swap;src: url(fonts/golos-cyrillic.woff2) format('woff2');unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;}
+@font-face {font-family: 'Golos Text';font-style: normal;font-weight: 500;font-display: swap;src: url(fonts/golos-latin-ext.woff2) format('woff2');unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;}
+@font-face {font-family: 'Golos Text';font-style: normal;font-weight: 500;font-display: swap;src: url(fonts/golos-latin.woff2) format('woff2');unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;}
+@font-face {font-family: 'Golos Text';font-style: normal;font-weight: 600;font-display: swap;src: url(fonts/golos-cyrillic.woff2) format('woff2');unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;}
+@font-face {font-family: 'Golos Text';font-style: normal;font-weight: 600;font-display: swap;src: url(fonts/golos-latin-ext.woff2) format('woff2');unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;}
+@font-face {font-family: 'Golos Text';font-style: normal;font-weight: 600;font-display: swap;src: url(fonts/golos-latin.woff2) format('woff2');unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;}
+@font-face {font-family: 'Rubik';font-style: normal;font-weight: 600;font-display: swap;src: url(fonts/rubik-cyrillic.woff2) format('woff2');unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;}
+@font-face {font-family: 'Rubik';font-style: normal;font-weight: 600;font-display: swap;src: url(fonts/rubik-latin-ext.woff2) format('woff2');unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;}
+@font-face {font-family: 'Rubik';font-style: normal;font-weight: 600;font-display: swap;src: url(fonts/rubik-latin.woff2) format('woff2');unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;}
+@font-face {font-family: 'Rubik';font-style: normal;font-weight: 700;font-display: swap;src: url(fonts/rubik-cyrillic.woff2) format('woff2');unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;}
+@font-face {font-family: 'Rubik';font-style: normal;font-weight: 700;font-display: swap;src: url(fonts/rubik-latin-ext.woff2) format('woff2');unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;}
+@font-face {font-family: 'Rubik';font-style: normal;font-weight: 700;font-display: swap;src: url(fonts/rubik-latin.woff2) format('woff2');unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;}
+</style>
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#1b1526);--ink:light-dark(#221a2e,#f4edf3);--dim:light-dark(#62576d,#b9adc2);--sky:light-dark(#f9cfc6,#33233f);--soft:light-dark(#fdeee9,#281e35);--line:light-dark(#dccfd6,#4a3c58);--red:#bf1f3a;--blue:#1d5a9e;--yel:#f0b02e;--link:light-dark(#a81830,#ff9aa8);--ok:light-dark(#0f6b45,#7fdcae);--bad:light-dark(#b3231f,#ff9d92)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 "Golos Text",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Rubik,system-ui,sans-serif;line-height:1.1;margin:0 0 .5em;text-wrap:balance}
+h1{font-size:clamp(32px,6vw,50px)}h2{font-size:clamp(24px,4vw,32px)}h3{font-size:20px}
+p,li{max-width:68ch}p{margin:0 0 .8em}a{color:var(--link)}
+.band{padding:clamp(28px,4vw,56px) var(--px)}.in{max-width:1080px;margin:auto}
+button,input,textarea{font:inherit;color:inherit}button{cursor:pointer}
+:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+.btn{min-height:44px;padding:8px 18px;border:2px solid var(--ink);border-radius:8px;background:none;font-weight:600}
+.btn.main{background:var(--red);border-color:var(--red);color:#fff}
+[hidden]{display:none!important}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+<button id="veil" aria-label="Закрыть список уроков"></button>
+<aside id="side" aria-label="Уроки курса"><header><a href="#start">Польский до C1</a><p id="sn"></p><div class="sm"><i id="sb"></i></div></header><nav id="sl"></nav></aside>
+
+<main id="home">
+<style>
+.hero{background:var(--sky);padding-bottom:0}
+.street{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;align-items:end;max-width:760px;margin:28px auto 0}
+.house{color:#fff}.roof{display:block;width:100%;height:70px}
+.wall{padding:4px 12% 0;text-align:center}.wall b{font:700 24px Rubik,sans-serif;display:block;margin-bottom:8px}
+.wins{display:grid;grid-template-columns:1fr 1fr;gap:8px clamp(6px,2vw,18px)}
+.w{height:46px;display:grid;place-items:center;border-radius:22px 22px 0 0;background:#0004;color:#fff;text-decoration:none;font-weight:600;font-size:15px;border-bottom:4px solid #0003}
+a.w{background:#fff;color:#221a2e}a.w.done{background:#ffe07a;box-shadow:0 0 14px #ffe07a}
+.door{width:34px;height:44px;margin:14px auto 0;background:#221a2e;border-radius:17px 17px 0 0}
+.h0{background:linear-gradient(var(--red),var(--red)) 0 69px no-repeat}.h1{background:linear-gradient(var(--blue),var(--blue)) 0 69px no-repeat}.h2{background:linear-gradient(var(--yel),var(--yel)) 0 69px no-repeat;color:#221a2e}.h2 span.w{background:#0002;color:#221a2e}
+.lng{grid-column:1/-1;margin-top:26px;background:linear-gradient(var(--w),var(--w)) 0 69px no-repeat}.lng .wall{padding-inline:4%}.lng .wins{grid-template-columns:repeat(10,minmax(0,1fr));gap:8px 10px}
+@media(max-width:699px){.lng .wins{grid-template-columns:repeat(5,minmax(0,1fr))}}
+.h3{--w:#2f6f52}.h4{--w:#1f6d80}
+.pave{height:14px;background:var(--ink);margin:0 calc(-1*var(--px))}
+.note{font-size:15px;color:var(--dim)}
+</style>
+<section class="band hero"><div class="in">
+<div><h1>Польский с нуля до C1</h1>
+<p>Самоучитель для взрослых, которые говорят по-русски и готовятся к государственному экзамену. Каждый дом — уровень, каждое окно — урок. Открыты все семьдесят, пройденные загораются.</p>
+<p><a class="btn main" id="go" href="#lesson-1" style="display:inline-block;text-decoration:none">Начать урок 1</a></p></div>
+<div class="street" id="street"></div>
+</div><div class="pave"></div></section>
+
+<style>
+.how{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:8px 32px}
+.exam{background:var(--soft)}.bar{display:grid;grid-template-columns:minmax(0,11em) 1fr;gap:4px 14px;align-items:center;margin:10px 0}
+.bar i{display:block;background:var(--blue);color:#fff;font-style:normal;font-weight:600;font-size:15px;padding:8px 10px;border-radius:0 6px 6px 0;white-space:nowrap;min-width:max-content}
+.bar:last-of-type i{background:var(--red)}
+.dates{display:flex;flex-wrap:wrap;gap:6px 26px;padding:0;list-style:none;font:600 19px Rubik,sans-serif}
+.prog{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:32px}.prog ol{padding-left:1.7em;margin:0}.prog li{margin:0 0 9px}.prog small{display:block;color:var(--dim);font-size:15px}
+@media(max-width:560px){.bar{grid-template-columns:1fr}}
+</style>
+<section class="band" id="inst" hidden><div class="in"><h2>Установите учебник на экран «Домой»</h2><ol><li>Откройте эту страницу в Safari.</li><li>Нажмите «Поделиться». Если кнопки не видно, сначала нажмите «…».</li><li>Выберите «На экран „Домой“» и нажмите «Добавить».</li></ol><p style="margin-top:.8em">Занимайтесь в установленном приложении: ответы, данные в Safari, в него сами не попадут.</p></div></section>
+<section class="band"><div class="in"><h2>Как заниматься</h2>
+<div class="how">
+<p><b>Нажимайте на польские слова.</b> Подчёркнутые слова и фразы озвучивает голос Вашего устройства. Повторяйте вслух.</p>
+<p><b>Один урок — 2–3 подхода.</b> Сначала теория и диалог, на следующий день упражнения, затем карточки.</p>
+<p><b>Порог — 80 %.</b> Когда верны четыре ответа из пяти, окно урока загорается. Ошибку можно исправить сразу.</p>
+<p><b>Каждый занимается на своём устройстве.</b> Ответы хранятся только на нём. Перенести их можно в разделе «Перенос прогресса» внизу страницы.</p>
+</div><p class="note" id="voice"></p></div></section>
+
+<section class="band exam"><div class="in"><h2>На экзамене B1 нужна половина баллов в каждом модуле</h2>
+<p>Провалить один модуль и закрыть его другим нельзя, поэтому каждый урок заканчивается заданием экзаменационного типа. Длина полосы — время на модуль в группе для взрослых.</p>
+<div id="bars"></div>
+<h3 style="margin-top:28px">Сессии B1 для взрослых в 2027 году</h3>
+<ul class="dates"><li>6–7 марта</li><li>24–25 апреля</li><li>12–13 июня</li><li>2–3 октября</li><li>27–28 ноября</li></ul>
+<h3 style="margin-top:28px">Экзамен B2</h3><p>Те же пять модулей, но по 40 баллов, а порог выше — 60 % в каждом: слушание до 40 минут, чтение 60, грамматика 60, письмо 90, устная часть до 15 минут и около 5 на подготовку. Сессии B2 для взрослых в 2027 году:</p><ul class="dates"><li>6–7 марта</li><li>24–25 апреля</li><li>12–13 июня</li></ul>
+<h3 style="margin-top:28px">Экзамен C1</h3><p>Порог тоже 60 % в каждом модуле. Письменная часть длится столько же, сколько на B2, на устную отводят до 20 минут и около 10 на подготовку. Первую запись в слушании дают один раз. Сессии C1 для взрослых в 2027 году:</p><ul class="dates"><li>24–25 апреля</li><li>27–28 ноября</li></ul>
+<p class="note">По данным комиссии, проверено 24 декабря 2026 г. Перед записью сверьте расписание и формат: <a href="https://certyfikatpolski.pl/terminy-sesji-egzaminacyjnych-w-2027-roku/">certyfikatpolski.pl</a>. В более новом образце B1 на слушание отведено до 30 минут, а на чтение 40; общее время то же. Самоучитель сертификата не даёт.</p>
+</div></section>
+
+<section class="band"><div class="in"><h2>Программа: 70 уроков</h2><p>Идите по порядку: каждый урок опирается на предыдущие. В уроках 10, 20, 40 и 60 есть контрольные, уроки 30, 50 и 70 — пробные экзамены B1, B2 и C1 целиком.</p><div class="prog" id="prog"></div></div></section>
+<section class="band exam" id="move"><div class="in"><h2>Перенос прогресса</h2>
+<p>Сохраните ответы на одном устройстве и добавьте их на другом. Уже решённое не пропадёт: верные ответы с обоих устройств объединятся.</p>
+<div class="row"><button class="btn main" id="mvfile" hidden>Сохранить в файл</button><button class="btn" id="mvcopy">Скопировать код</button></div>
+<p><label for="mvtext"><b>Добавить прогресс с другого устройства</b></label></p>
+<textarea id="mvtext" style="min-height:96px" placeholder="Вставьте код" autocapitalize="off" autocomplete="off" autocorrect="off" spellcheck="false"></textarea>
+<div class="row"><button class="btn" id="mvload">Добавить из кода</button><button class="btn" id="mvpick">Выбрать файл</button><input type="file" id="mvinp" accept=".txt,text/plain" hidden></div>
+<p id="mvmsg" role="status"></p></div></section>
+</main>
+
+<main id="lesson" hidden>
+<style>
+.top{background:var(--red);color:#fff}.top a{color:#fff}.top p{margin:0 0 14px}.top h1{font-size:clamp(28px,5vw,44px)}
+.meter{height:12px;background:#0004;border-radius:6px;overflow:hidden;max-width:420px}.meter i{display:block;height:100%;background:#ffe07a}
+.nav{display:flex;gap:18px;overflow-x:auto;padding:10px var(--px);background:var(--bg);border-bottom:1px solid var(--line)}.nav button{flex:none;border:0;background:none;color:var(--link);min-height:44px;padding:0;font-weight:600}
+.s{border:0;background:none;padding:0;font-weight:600;color:var(--link);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px;text-align:left;display:inline}
+.th>section{margin-bottom:38px}table{border-collapse:collapse;width:100%;max-width:760px;margin:0 0 1em}td,th{text-align:left;padding:8px 10px 8px 0;border-bottom:1px solid var(--line);vertical-align:top}th{font-size:15px;color:var(--dim);font-weight:500}
+.trap{background:var(--yel);color:#221a2e;padding:20px;border-radius:10px;max-width:760px}.trap .s{color:#7d0d22}.trap p:last-child{margin:0}
+.dlg{list-style:none;padding:0;margin:0 0 16px}.dlg li{margin:0 0 12px;max-width:none}.dlg small{display:block;font-size:15px;color:var(--dim)}
+.alt{background:var(--soft)}
+.ex{margin:0 0 40px}.it{padding:14px 0;border-top:1px solid var(--line)}.it p{margin:0 0 8px}
+.op{display:flex;flex-wrap:wrap;gap:8px}.op button,.chip{min-height:44px;padding:8px 14px;border:1.5px solid var(--line);border-radius:8px;background:var(--bg);text-align:left}
+.op .r{border-color:var(--ok);color:var(--ok);font-weight:600;border-width:2px}.op .x{border-color:var(--bad);color:var(--bad);text-decoration:line-through}
+.it input{min-height:44px;width:min(100%,280px);padding:8px 12px;border:1.5px solid var(--dim);border-radius:8px;background:var(--bg)}
+.fb{margin-top:8px!important;font-size:16px}.good{color:var(--ok)}.wrong{color:var(--bad)}
+.keys{position:sticky;top:0;z-index:2;display:flex;flex-wrap:wrap;gap:4px;padding:8px 0;background:var(--soft)}.keys button{width:34px;height:44px;border:1px solid var(--line);border-radius:6px;background:var(--bg);padding:0}
+.built{min-height:48px;border-bottom:2px solid var(--dim);display:flex;flex-wrap:wrap;gap:6px;padding-bottom:6px;margin-bottom:8px}
+.card{display:grid;place-items:center;text-align:center;width:100%;max-width:520px;min-height:210px;border:0;border-radius:14px;background:var(--blue);color:#fff;font:700 clamp(24px,5vw,34px)/1.2 Rubik,sans-serif;padding:20px;margin-bottom:14px}.card small{display:block;font:400 15px "Golos Text",sans-serif;margin-top:12px}
+.row{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:16px}
+textarea{width:100%;max-width:760px;min-height:150px;padding:12px;border:1.5px solid var(--dim);border-radius:8px;background:var(--bg);display:block;margin-bottom:12px}
+summary{cursor:pointer;min-height:44px;font-weight:600;padding:8px 0}
+</style>
+<header class="band top"><div class="in"><p class="bar1"><a href="#start">На главную</a><button data-menu aria-controls="side" aria-expanded="false">Список уроков</button></p><h1 id="lt"></h1><p id="lg"></p><div class="meter"><i id="mi"></i></div><p id="mt" style="margin-top:8px" aria-live="polite"></p></div></header>
+<nav class="nav" aria-label="Разделы урока"><button data-to="sec-th">Теория</button><button data-to="sec-dl">Диалог</button><button data-to="sec-ex">Упражнения</button><button data-to="sec-em"><span class="lo">Как на экзамене</span><span class="sh">Экзамен</span></button><button data-to="sec-cd">Карточки</button></nav>
+<div class="col cl" id="cl">
+<section class="band" id="sec-th"><div class="in th" id="th"></div></section>
+<section class="band alt" id="sec-dl"><div class="in" id="dl"></div></section>
+</div>
+<div class="col cr" id="cr">
+<section class="band" id="sec-ex" style="background:var(--soft)"><div class="in"><h2>Упражнения</h2><div class="keys" id="keys" aria-label="Польские буквы"></div><div id="exs"></div></div></section>
+<section class="band" id="sec-em"><div class="in" id="em"></div></section>
+<section class="band alt" id="sec-cd"><div class="in"><h2>Карточки слов</h2><div id="cd"></div><details><summary>Весь словарь урока</summary><div id="voc"></div></details></div></section>
+<section class="band"><div class="in row" id="end"></div></section>
+</div>
+</main>
+
+<main id="exam" hidden>
+<style>
+.mods{border-top:2px solid var(--ink)}.mod{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 16px;align-items:center;padding:16px 0;border-bottom:1px solid var(--line)}.mod h3,.mod p{margin:0}.mod .btn{grid-row:1/3;grid-column:2}
+.clock{position:sticky;top:0;z-index:3;background:var(--blue);color:#fff;display:flex;flex-wrap:wrap;gap:8px 20px;align-items:center;justify-content:space-between;padding:10px var(--px)}.clock b{font:700 24px Rubik,sans-serif;font-variant-numeric:tabular-nums}.clock .btn{border-color:#fff}.clock.low{background:var(--red)}
+.txt{background:var(--soft);padding:18px;border-radius:10px;max-width:760px;font-size:18px}
+.op .c{border-color:var(--blue);border-width:2px;font-weight:600}.op button:disabled{opacity:1;cursor:default}
+.crit{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 16px;align-items:center;padding:12px 0;border-top:1px solid var(--line);max-width:760px}.crit select{font:inherit;color:inherit;background:var(--bg);min-height:44px;min-width:72px;padding:6px 10px;border:1.5px solid var(--dim);border-radius:8px}
+.crit small{display:block;color:var(--dim);font-size:15px}
+</style>
+<header class="band top"><div class="in"><p class="bar1"><a href="#start">На главную</a><button data-menu aria-controls="side" aria-expanded="false">Список уроков</button></p><h1 id="xh"></h1><p id="xg"></p><div class="meter"><i id="xi"></i></div><p id="xs" style="margin-top:8px"></p></div></header>
+<div class="clock" id="xc" hidden><span><span id="xl"></span> <b id="xt" role="timer"></b></span><button class="btn" id="xend">Завершить модуль</button></div>
+<section class="band"><div class="in" id="xb"></div></section>
+</main>
+
+<style>
+#side{display:none;flex-direction:column;position:fixed;inset:0 auto 0 0;width:min(290px,86vw);background:var(--soft);border-right:1px solid var(--line);z-index:20}
+#veil{display:none;position:fixed;inset:0;background:#0009;z-index:19;border:0;width:100%}
+.menu #side{display:flex}.menu #veil{display:block}.menu{overflow:hidden}
+.bar1{display:flex;justify-content:space-between;align-items:center;gap:12px}.bar1 button{border:0;background:none;color:#fff;text-decoration:underline;padding:0;min-height:44px}.bar1 a{display:inline-flex;align-items:center;min-height:44px}
+.nav .sh{display:none}
+#side header{padding:18px 20px 14px;border-bottom:1px solid var(--line)}#side header a{font:700 20px Rubik,sans-serif;color:var(--ink);text-decoration:none}#side header p{margin:4px 0 8px;font-size:15px;color:var(--dim)}
+#side .sm{height:8px;border-radius:4px;background:var(--line);overflow:hidden}#side .sm i{display:block;height:100%;background:var(--red)}
+#side nav{overflow-y:auto;flex:1;padding:6px 0 20px}#side h2{font-size:15px;margin:16px 20px 4px;color:var(--dim)}
+#side nav a{display:grid;grid-template-columns:30px 1fr;gap:10px;align-items:center;min-height:40px;padding:5px 16px 5px 20px;color:var(--ink);text-decoration:none;font-size:15px;line-height:1.25}
+#side nav a:hover{background:var(--sky)}#side nav a[aria-current]{background:var(--red);color:#fff;font-weight:600}
+#side nav b{display:grid;place-items:center;height:28px;border-radius:14px 14px 0 0;background:var(--bg);color:var(--ink);font-size:13px;border-bottom:3px solid var(--line)}#side nav .done b{background:#ffe07a;color:#221a2e;border-color:#c9a53a}
+/* компьютер: список уроков закреплён сбоку */
+@media(min-width:1024px){
+body.inner{padding-left:290px}.inner #side{display:flex}#veil,.menu #veil,.bar1 button{display:none}.menu{overflow:visible}
+#home .hero .in{max-width:1240px;display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:0 56px;align-items:start}#home .hero h1{margin-top:64px}#home .hero .street{grid-column:2;grid-row:1;width:100%;margin-top:0;align-self:end}
+#home .in{max-width:1240px}
+}
+/* широкий экран: теория слева, практика справа, у каждой своя прокрутка */
+@media(min-width:1280px) and (min-height:600px){
+#lesson{display:grid;grid-template:auto auto minmax(0,1fr)/minmax(0,1fr) minmax(0,1fr);height:100vh}
+#lesson>.top,#lesson>.nav{grid-column:1/-1}
+#lesson .top{padding:14px 32px}#lesson .top .in{max-width:none;display:grid;grid-template-columns:minmax(0,1fr) 260px;gap:2px 32px;align-items:center}
+#lesson .top .in>p:first-child{display:none}#lesson .top h1{font-size:28px;margin:0}#lesson .top p{margin:0;font-size:15px}#lt,#lg{grid-column:1}#lesson .meter{grid-column:2;grid-row:1;width:100%}#mt{grid-column:2;grid-row:2;margin:0!important}
+#lesson .nav{padding:0 32px;gap:26px}
+.col{overflow-y:auto}.col+.col{border-left:1px solid var(--line)}.col .band{padding:28px 32px}
+.cl{background:var(--bg)}.cr{background:var(--soft)}
+#step{display:none}
+}
+/* телефон и планшет: разделы урока — вкладки, на экране один раздел */
+@media(max-width:1279px),(max-height:599px){
+#lesson[data-tab=th] [id^=sec-]:not(#sec-th),#lesson[data-tab=dl] [id^=sec-]:not(#sec-dl),#lesson[data-tab=ex] [id^=sec-]:not(#sec-ex),#lesson[data-tab=em] [id^=sec-]:not(#sec-em),#lesson[data-tab=cd] [id^=sec-]:not(#sec-cd){display:none}
+#lesson:not([data-tab=cd]) #end>:not(#step),#lesson[data-tab=cd] #step,#lesson:not([data-tab=th]) #lg{display:none}
+#lesson .top{padding-block:6px 14px}#lesson .top .bar1{margin:0}#lesson .top h1{font-size:clamp(23px,4vw,32px);margin-bottom:6px}#lesson .top p{margin-bottom:8px}#lesson #mt{margin:6px 0 0!important;font-size:15px}
+#lesson .band:not(.top){padding-block:26px}#lesson .band:has(>#end){padding-top:0;background:none}
+#lesson .nav{position:sticky;top:0;z-index:5;gap:0;justify-content:space-between;padding-block:0}
+#lesson .nav button{flex:1 1 auto;min-height:48px;padding:0 8px;border-bottom:3px solid transparent;color:var(--dim)}#lesson .nav [aria-current]{color:var(--link);border-color:var(--red)}
+#lesson .keys{top:49px}
+}
+/* планшет: задания в две колонки */
+@media(min-width:700px) and (max-width:1279px){
+#exs .ex{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 36px}#exs .ex>:not(.it){grid-column:1/-1}
+#exs .it input{width:min(100%,220px)}
+.keys button{width:46px}.card{max-width:none;min-height:260px}
+.dlg{display:grid;gap:4px}.th{font-size:18px}
+#voc table{max-width:none}
+}
+/* телефон: вкладки внизу, под большим пальцем */
+@media(max-width:699px){
+#lesson{padding-bottom:calc(60px + env(safe-area-inset-bottom))}
+#lesson .nav{position:fixed;top:auto;bottom:0;left:0;right:0;padding:0 4px env(safe-area-inset-bottom);border:0;border-top:1px solid var(--line);z-index:6}
+#lesson .nav button{min-height:56px;padding:0 3px;font-size:13px;border-bottom:0;border-top:3px solid transparent}
+.nav .lo{display:none}.nav .sh{display:inline}
+#lesson:has(input:focus,textarea:focus) .nav{display:none}
+#lesson .keys{top:0;display:grid;grid-template-columns:repeat(9,minmax(0,1fr))}.keys button{width:auto}
+#step,#end>*{width:100%;text-align:center}
+.op button{flex:1 1 auto;text-align:center}
+#cd .row{display:grid;grid-template-columns:1fr 1fr}#cd .row .btn{padding-inline:6px}
+.card{min-height:240px}
+.clock{padding-block:6px}.clock b{font-size:21px}.clock .btn{padding-inline:12px;font-size:15px}
+h2{font-size:23px}h3{font-size:19px}td,th{padding-right:8px}table{font-size:16px}
+#exam .top h1{font-size:27px}.txt{padding:14px;font-size:17px}
+}
+</style>
+
+<script src="a1.js"></script>
+<script src="a2.js"></script>
+<script src="b1.js"></script>
+<script src="exam.js"></script>
+<script src="b2.js"></script>
+<script src="exam2.js"></script>
+<script src="c1.js"></script>
+<script src="exam3.js"></script>
+<script src="pics.js"></script>
+<script>
+{
+const $=i=>document.getElementById(i);
+const PROG=[["A1","Знакомство с языком",[
+["Буквы, звуки и приветствие","чтение, ударение, pan и pani"],["Кто Вы и откуда","być, mieszkać, профессии"],["В магазине","mieć, винительный падеж, цены"],["Моя семья","притяжательные местоимения, прилагательные"],["Который час и мой день","глаголы на -ę/-isz, время, дни недели"],["Дом и квартира","предложный падеж, где что находится"],["В кафе и ресторане","творительный падеж, вкусы, заказ"],["По городу","идти и ехать, дорога, билеты"],["Чего нет и сколько","родительный падеж, количество"],["Вчера","прошедшее время, контрольная A1"]]],
+["A2","Жизнь в Польше",[
+["Планы","будущее время, приглашение"],["У врача","boli mnie, советы, запись на приём"],["Одежда и покупки","множественное число, возврат товара"],["Работа","дательный падеж, обязанности"],["В учреждении","анкета, заявление, вежливые просьбы"],["Совершенный вид","robić и zrobić, пары глаголов"],["Путешествие","глаголы движения с приставками"],["Аренда и ремонт","объявление, звонок, мастер"],["Сравнения","степени сравнения, погода"],["Лично-мужская форма","oni и one, контрольная A2"]]],
+["B1","Подготовка к экзамену",[
+["Если бы","условное наклонение, советы"],["Говорят, что","косвенная речь, żeby"],["Нужно и можно","безличные формы: trzeba, można, robi się"],["Числа без ошибок","dwóch, dwoje, даты, дробные"],["Причастия и страдательный залог","тексты новостей и объявлений"],["Письмо","личное и официальное письмо, рассказ"],["Слушание","стратегии и типовые ловушки"],["Чтение и грамматика","подстановки, преобразования"],["Устная часть","описание фото, монолог, ситуация"],["Пробный экзамен","все пять модулей на время"]]],
+["B2","Свободная речь",[
+["Новости","быть и zostać, формы на -no и -to"],["Вид глагола: оттенки","просьбы, запреты, здоровье"],["Причастия","-ący, -ny, -ty, экология"],["Деепричастия","-ąc, -wszy, приключения"],["Числа во всех падежах","dwiema, pięcioma, статистика"],["Союзы","chociaż, skoro, zarówno… jak i, учёба"],["Одно предложение вместо двух","z powodu, dzięki, mimo, w celu"],["Трудное склонение","książę, ręce, muzea, легенды"],["Сравнения тоньше","o wiele, coraz, im… tym"],["Общество и право","контрольная по урокам 31–39"],
+["Управление глаголов","переговоры на работе"],["Словообразование","приставки, суффиксы, технологии"],["Косвенная речь","twierdzić, zaprzeczyć, żeby"],["Люди и идиомы","характер, чувства, выражения"],["Стиль","разговорная и официальная речь"],["Рассуждение","rozprawka на 260 слов"],["Другие жанры письма","приглашение, просьба, жалоба"],["Слушание и чтение","длинные тексты, TAK, NIE, BI"],["Устная часть B2","набор фотографий, комментарий"],["Пробный экзамен B2","все пять модулей на время"]]],
+["C1","Язык без перевода",[
+["Имена действий","odkrycie, obróbka, археология"],["Прилагательные","bezawaryjny, owocny, космос"],["Книжные причастия","-ący, -wszy, мода и бережливость"],["Глагол в законе","rozstrzygnięto, gdyby, ИИ"],["Числа без цифр","lat dziewięćdziesiątych, музеи"],["Редкие формы","Rzymian, muzeów, we Włoszech"],["Связки книжной речи","bowiem, jakoby, dopiero"],["Одна мысль — одна фраза","dążyć do, zapobiegać, бизнес"],["Тон и ирония","rzekomo, bynajmniej, порядок слов"],["Психология и здоровье","контрольная по урокам 51–59"],
+["Идиомы прессы","owijać w bawełnę, заголовки"],["Чистота речи","ошибки поляков и русизмы"],["Точное слово","odnieść sukces, ponieść klęskę"],["История и общество","даты и слова, которые знают все"],["Слушание C1","новости с одного раза"],["Чтение C1","вставка фрагментов, намёки"],["Рецензия и ходатайство","два текста по 200 слов"],["Рассказ и эссе","320 и 400 слов"],["Устная часть C1","высказывание, пересказ, мнение"],["Пробный экзамен C1","все пять модулей на время"]]]];
+const OFF=PROG.map((_,h)=>PROG.slice(0,h).reduce((a,p)=>a+p[2].length,0));
+const EXAM=[["Слушание",25,30],["Чтение",45,30],["Грамматика",45,30],["Письмо",75,30],["Устная часть",15,40]];
+
+/* {слово} — озвучиваемый польский; o — варианты, верный первый; f — фиксированный порядок с номером верного; a — ввод; w — собрать фразу; hear — озвучиваемая реплика, знак | разделяет говорящих.
+   Блок упражнений: [название, инструкция, вопросы, текст или {hear}]. Экзаменационный блок em: [название, инструкция, вопросы или null,
+   текст или {hear}, образец, список самопроверки, {speak: секунды, pic: рисунок}]. Уроки 4–70 лежат в a1.js, a2.js, b1.js, exam.js, b2.js, exam2.js, c1.js и exam3.js. */
+const L=[
+{t:"Буквы, звуки и приветствие",g:"После урока Вы сможете прочитать вслух любое польское слово, поздороваться и попрощаться.",
+th:`<section><h2>Польский читается по правилам</h2><p>Почти всегда одно сочетание букв даёт один звук. Выучите таблицу — и сможете читать вывески, даже не зная слов.</p>
+<table><tr><th>Пишется</th><th>Звучит примерно как</th><th>Пример</th></tr>
+<tr><td>sz</td><td>твёрдое «ш»</td><td>{szkoła} — школа</td></tr><tr><td>cz</td><td>твёрдое «ч», почти «тш»</td><td>{czas} — время</td></tr><tr><td>rz, ż</td><td>«ж»</td><td>{rzeka} — река, {żona} — жена</td></tr><tr><td>ch, h</td><td>«х»</td><td>{chleb} — хлеб, {herbata} — чай</td></tr><tr><td>c</td><td>«ц»</td><td>{cena} — цена</td></tr><tr><td>w</td><td>«в»</td><td>{woda} — вода</td></tr><tr><td>ł</td><td>краткое «у», как белорусское «ў»</td><td>{mały} — маленький</td></tr><tr><td>l</td><td>«л» мягче русского твёрдого</td><td>{lato} — лето</td></tr><tr><td>ó, u</td><td>«у»</td><td>{góra} — гора</td></tr><tr><td>y</td><td>«ы», ближе к «э»</td><td>{syn} — сын</td></tr></table></section>
+<section><h2>Мягкие шипящие: ś, ć, ź, dź, ń</h2><p>Это отдельные звуки: {ś} близко к «щ», но короче, {ć} — к мягкому русскому «ч». Перед гласной вместо чёрточки пишут букву i: {ciocia} — тётя, {siostra} — сестра, {dzień} — день.</p>
+<p>Разница меняет смысл: {prosię} — поросёнок, а {proszę} — пожалуйста.</p></section>
+<section><h2>Носовые ą и ę</h2><p>{ą} — это носовое «о», а не «а»: {są} — «сõ». Перед согласными слышно «он» или «ом»: {kąt} — «конт», угол; {ząb} — «зомп», зуб. {ę} перед согласными звучит как «эн» или «эм»: {ręka} — «рэнка», рука. На конце слова ę обычно произносят как простое «э»: {dziękuję}.</p></section>
+<section><h2>Ударение — на предпоследний слог</h2><p>Когда слово удлиняется, ударение сдвигается: {kawa}, но {kawiarnia}. Исключений мало, например {matematyka} с ударением на третий слог от конца.</p></section>
+<section><h2>Приветствие и обращение</h2><table><tr><th>По-польски</th><th>Когда говорят</th></tr>
+<tr><td>{Dzień dobry}</td><td>утром и днём, вежливо</td></tr><tr><td>{Dobry wieczór}</td><td>вечером при встрече</td></tr><tr><td>{Dobranoc}</td><td>перед сном, при прощании на ночь</td></tr><tr><td>{Cześć}</td><td>и «привет», и «пока» — с теми, с кем на «ты»</td></tr><tr><td>{Do widzenia}</td><td>до свидания</td></tr></table>
+<p>Незнакомому взрослому говорят {pan} (мужчине) или {pani} (женщине), а глагол ставят в третье лицо: {Czy pan mówi po rosyjsku?} — буквально «Говорит ли пан по-русски?».</p></section>
+<div class="trap"><h3>Ловушка для русскоговорящих</h3><p>Не обращайтесь к незнакомому человеку на {wy}: это форма для нескольких людей. Вежливое русское «Вы» — всегда {pan} или {pani}.</p><p>После глухих p, t, k, ch сочетание rz читается как «ш»: {przepraszam} — «пшепрашам», {trzy} — «тши».</p></div>`,
+d:["Соседи на лестнице",[["Ewa","Dzień dobry!","Добрый день!"],["Adam","Dzień dobry pani.","Здравствуйте."],["Ewa","Przepraszam, czy pan Adam Zieliński?","Простите, Вы Адам Зелиньский?"],["Adam","Tak, to ja.","Да, это я."],["Ewa","Bardzo mi miło. Ewa Nowak.","Очень приятно. Эва Новак."],["Adam","Miło mi. Do widzenia!","Приятно познакомиться. До свидания!"],["Ewa","Do widzenia, miłego dnia!","До свидания, хорошего дня!"]]],
+ex:[
+["Как это читается?","Выберите ближайшее русское звучание.",[
+{q:"{szkoła}",o:["шкóуа","скóла","щкóла"],e:"sz — твёрдое «ш», ł — краткое «у»."},
+{q:"{chleb}",o:["хлеп","члеб","цлеб"],e:"ch читается «х», звонкая b на конце оглушается."},
+{q:"{trzy}",o:["тши","трзы","тры"],e:"rz после глухой t звучит как «ш»."},
+{q:"{góra}",o:["гýра","гóра","жýра"],e:"ó — всегда «у», ударение на предпоследнем слоге."},
+{q:"{ręka}",o:["рэ́нка","рéка","ря́ка"],e:"ę перед k звучит как «эн»."}]],
+["Что сказать?","Подберите фразу к ситуации.",[
+{q:"Вы входите в аптеку в 11 утра.",o:["Dzień dobry","Dobranoc","Cześć"],e:"С незнакомыми днём — Dzień dobry."},
+{q:"Вы уходите из банка.",o:["Do widzenia","Dobry wieczór","Dzień dobry"],e:"Dobry wieczór — приветствие, а не прощание."},
+{q:"Вы прощаетесь с близким другом.",o:["Cześć","Dobry wieczór","Proszę"],e:"Cześć подходит и для встречи, и для прощания."},
+{q:"Вы случайно толкнули человека в трамвае.",o:["Przepraszam","Dziękuję","Proszę"],e:"Przepraszam — извините."},
+{q:"Вам говорят {Dziękuję!} Что ответить?",o:["Proszę","Przepraszam","Dobranoc"],e:"Proszę — и «пожалуйста» в ответ, и просьба."}]],
+["Впишите пропущенное","Польские буквы есть на панели выше.",[
+{q:"Dzień ___! (Добрый день!)",a:["dobry"],e:"Dzień dobry — буквально «день добрый»."},
+{q:"Do ___! (До свидания!)",a:["widzenia"],e:"Do widzenia."},
+{q:"___ bardzo! (Большое спасибо!)",a:["dziękuję"],e:"Dziękuję: ę есть и в середине, и в конце."},
+{q:"Czy ___ mówi po rosyjsku? (к женщине)",a:["pani"],e:"К женщине — pani, к мужчине — pan."},
+{q:"Bardzo mi ___. (Очень приятно.)",a:["miło"],e:"Bardzo mi miło говорят при знакомстве."}]],
+["Соберите фразу","Нажимайте на слова по порядку.",[
+{q:"Простите, Вы пани Эва?",w:["Przepraszam, czy pani Ewa?"],e:"Czy открывает вопрос, на который отвечают «да» или «нет»."},
+{q:"До свидания, хорошего дня!",w:["Do widzenia, miłego dnia!"],e:"Miłego dnia — обычное пожелание в магазине и на работе."},
+{q:"Да, это я.",w:["Tak, to ja."],e:"Tak — да. To ja — это я."}]]],
+em:["Слушание: определите ситуацию","На экзамене записи звучат дважды. Прослушайте фразу два раза и выберите ответ.",[
+{hear:"Dobranoc, mamo!",q:"Когда это говорят?",o:["перед сном","за завтраком","в магазине"],e:"«Спокойной ночи, мама!»"},
+{hear:"Przepraszam, czy pan mówi po polsku?",q:"К кому обращаются?",o:["к незнакомому мужчине","к незнакомой женщине","к ребёнку"],e:"Ключевое слово — pan."},
+{hear:"Dziękuję, do widzenia!",q:"Что делает человек?",o:["благодарит и уходит","здоровается","извиняется"],e:"«Спасибо, до свидания!»"}]],
+v:["dzień dobry|добрый день","dobry wieczór|добрый вечер","dobranoc|спокойной ночи","cześć|привет; пока","do widzenia|до свидания","dziękuję|спасибо","proszę|пожалуйста","przepraszam|извините","tak|да","nie|нет; не","pan|пан, господин; Вы (мужчине)","pani|пани, госпожа; Вы (женщине)","bardzo mi miło|очень приятно","miłego dnia|хорошего дня","żona|жена","syn|сын","woda|вода","chleb|хлеб","szkoła|школа","czas|время"]},
+
+{t:"Кто Вы и откуда",g:"После урока Вы сможете назвать имя, страну, город и профессию и спросить о них собеседника.",
+th:`<section><h2>Глагол być пропускать нельзя</h2><p>По-русски мы говорим «Я врач», по-польски нужен глагол «быть»: {Jestem lekarzem}. Зато местоимение «я» обычно опускают: лицо видно по окончанию.</p>
+<table><tr><th>Единственное число</th><th>Множественное число</th></tr><tr><td>(ja) {jestem}</td><td>(my) {jesteśmy}</td></tr><tr><td>(ty) {jesteś}</td><td>(wy) {jesteście}</td></tr><tr><td>on, ona, ono {jest}</td><td>oni, one {są}</td></tr><tr><td>pan, pani {jest}</td><td>państwo {są}</td></tr></table>
+<p>Отрицание — {nie} перед глаголом: {Nie jestem Polakiem.} Вопрос начинается с {czy}: {Czy pani jest z Polski?}</p></section>
+<section><h2>Имя и фамилия</h2><p>{Mam na imię Anna.} — Меня зовут Анна (только имя).<br>{Nazywam się Anna Nowak.} — Моё имя Анна Новак (с фамилией).<br>{Jak się pan nazywa?} — Как Вас зовут? <br>{Jak masz na imię?} — Как тебя зовут?</p></section>
+<section><h2>Откуда Вы и где живёте</h2><p>Пока запомните готовые сочетания, падежи разберём позже.</p>
+<table><tr><th>Skąd? Откуда?</th><th>Gdzie? Где?</th></tr><tr><td>{z Polski}</td><td>{w Polsce}</td></tr><tr><td>{z Białorusi}</td><td>{na Białorusi}</td></tr><tr><td>{z Ukrainy}</td><td>{w Ukrainie}</td></tr><tr><td>{z Warszawy}</td><td>{w Warszawie}</td></tr><tr><td>{z Wrocławia}</td><td>{we Wrocławiu}</td></tr></table>
+<p>Глагол {mieszkać} (жить, проживать) — образец самого лёгкого спряжения: {mieszkam}, {mieszkasz}, {mieszka}, {mieszkamy}, {mieszkacie}, {mieszkają}.</p></section>
+<section><h2>Профессия и национальность — в творительном падеже</h2><p>После być существительное отвечает на вопрос «кем?».</p>
+<table><tr><th>Окончание</th><th>Кто</th><th>Jestem…</th></tr><tr><td>-em</td><td>lekarz, inżynier</td><td>{lekarzem}, {inżynierem}</td></tr><tr><td>-iem после k, g</td><td>informatyk, Polak</td><td>{informatykiem}, {Polakiem}</td></tr><tr><td>-ą у слов на -a</td><td>nauczycielka, kierowca, Polka</td><td>{nauczycielką}, {kierowcą}, {Polką}</td></tr></table>
+<p>После {to} существительное остаётся в именительном: {To jest lekarz.} — Это врач.</p></section>
+<div class="trap"><h3>Ловушка для русскоговорящих</h3><p>Национальности пишут с большой буквы: {Polak}, {Polka}, {Białorusin}, {Białorusinka}, {Ukrainiec}, {Ukrainka}. А языки и прилагательные — с маленькой: {polski}, {po polsku}.</p><p>{Żyć} — «жить» в смысле «быть живым». Адрес и город — только {mieszkać}: {Mieszkam w Polsce.}</p></div>`,
+d:["Первое занятие на курсах",[["Lektorka","Dzień dobry! Jak się pan nazywa?","Добрый день! Как Вас зовут?"],["Paweł","Dzień dobry. Nazywam się Paweł Sawicki.","Добрый день. Меня зовут Павел Савицкий."],["Lektorka","Skąd pan jest?","Откуда Вы?"],["Paweł","Jestem z Białorusi, ale mieszkam w Polsce.","Я из Беларуси, но живу в Польше."],["Lektorka","Kim pan jest z zawodu?","Кто Вы по профессии?"],["Paweł","Jestem inżynierem. A pani jest z Warszawy?","Я инженер. А Вы из Варшавы?"],["Lektorka","Nie, jestem z Krakowa.","Нет, я из Кракова."],["Paweł","Bardzo mi miło!","Очень приятно!"]]],
+ex:[
+["Глагол być","Впишите нужную форму.",[
+{q:"Ja ___ z Białorusi.",a:["jestem"],e:"ja → jestem."},
+{q:"Czy pani ___ lekarką?",a:["jest"],e:"pani — третье лицо: jest."},
+{q:"My ___ z Ukrainy.",a:["jesteśmy"],e:"my → jesteśmy."},
+{q:"Oni ___ w Warszawie.",a:["są"],e:"oni, one → są."},
+{q:"Ty ___ Polakiem?",a:["jesteś"],e:"ty → jesteś."},
+{q:"Skąd państwo ___?",a:["są"],e:"państwo — вежливо к нескольким людям, третье лицо множественного числа."}]],
+["Глагол mieszkać","Впишите нужную форму.",[
+{q:"(Ja) ___ we Wrocławiu.",a:["mieszkam"],e:"ja → -am."},
+{q:"Gdzie pan ___?",a:["mieszka"],e:"pan → третье лицо, -a."},
+{q:"Anna i Piotr ___ w Polsce.",a:["mieszkają"],e:"они → -ają."},
+{q:"(My) ___ w Warszawie.",a:["mieszkamy"],e:"my → -amy."}]],
+["Кем Вы работаете?","Выберите правильную форму.",[
+{q:"Jestem ___. (инженер)",o:["inżynierem","inżynier","inżynierą"],e:"После jestem — творительный: -em."},
+{q:"Anna jest ___. (учительница)",o:["nauczycielką","nauczycielka","nauczycielkem"],e:"Слова на -a получают -ą."},
+{q:"Marek jest ___. (водитель)",o:["kierowcą","kierowcem","kierowca"],e:"Kierowca — мужчина, но слово на -a, поэтому -ą."},
+{q:"Paweł jest ___. (программист)",o:["informatykiem","informatykem","informatyką"],e:"После k пишем -iem."},
+{q:"To jest ___. (врач)",o:["lekarz","lekarzem","lekarzą"],e:"После to jest — именительный падеж."}]],
+["Соберите фразу","Нажимайте на слова по порядку.",[
+{q:"Я не врач.",w:["Nie jestem lekarzem."],e:"nie стоит прямо перед глаголом."},
+{q:"Как Вас зовут? (к мужчине)",w:["Jak się pan nazywa?","Jak pan się nazywa?"],e:"Обычный порядок — Jak się pan nazywa?"},
+{q:"Я из Беларуси, но живу в Польше.",w:["Jestem z Białorusi, ale mieszkam w Polsce."],e:"ale — «но», перед ним запятая."},
+{q:"Вы из Кракова? (к женщине)",w:["Czy pani jest z Krakowa?","Czy jest pani z Krakowa?"],e:"Czy + pani + третье лицо."}]]],
+em:["Чтение: верно или неверно","Прочитайте текст и оцените каждое утверждение. На экзамене отвечайте только по тексту, а не по догадке.",[
+{q:"Olena jest Polką.",f:["Верно","Неверно"],c:1,e:"Она z Ukrainy; поляк — её муж."},
+{q:"Olena mieszka w Gdańsku.",f:["Верно","Неверно"],c:0,e:"«Mieszkam w Gdańsku»."},
+{q:"Marek jest lekarzem.",f:["Верно","Неверно"],c:1,e:"«Marek nie jest lekarzem, jest kierowcą»."},
+{q:"Zosia to córka Oleny i Marka.",f:["Верно","Неверно"],c:0,e:"«Nasza córka ma na imię Zosia» — наша дочь."}],
+"Mam na imię Olena. Jestem z Ukrainy, ale mieszkam w Gdańsku. Jestem lekarką. Mój mąż ma na imię Marek i jest Polakiem. Marek nie jest lekarzem, jest kierowcą. Nasza córka ma na imię Zosia."],
+v:["mam na imię|меня зовут (имя)","nazywam się|меня зовут (имя и фамилия)","skąd?|откуда?","gdzie?|где?","kim?|кем?","mieszkać|жить, проживать","z zawodu|по профессии","lekarz|врач (мужчина)","lekarka|врач (женщина)","nauczyciel|учитель","nauczycielka|учительница","kierowca|водитель","inżynier|инженер","informatyk|программист, айтишник","Polak|поляк","Polka|полька","mąż|муж","córka|дочь","ale|но","państwo|Вы (к нескольким людям)"]},
+
+{t:"В магазине",g:"После урока Вы сможете купить продукты, спросить цену и сказать, что у Вас есть.",
+th:`<section><h2>«У меня есть» — это mam</h2><p>Глагол {mieć} значит «иметь» и употребляется постоянно: {Mam czas.} — У меня есть время.</p>
+<table><tr><th>Единственное число</th><th>Множественное число</th></tr><tr><td>{mam}</td><td>{mamy}</td></tr><tr><td>{masz}</td><td>{macie}</td></tr><tr><td>on, ona, pan, pani {ma}</td><td>oni, one, państwo {mają}</td></tr></table></section>
+<section><h2>Винительный падеж: что покупаем</h2><p>После {mam}, {kupuję} (покупаю), {lubię} (люблю) и {poproszę} (дайте, пожалуйста) ставим винительный. Меняются в основном слова на -a.</p>
+<table><tr><th>Род</th><th>Было</th><th>Стало</th></tr><tr><td>женский</td><td>mała kawa</td><td>{małą kawę}</td></tr><tr><td>мужской, предмет</td><td>świeży chleb</td><td>{świeży chleb}</td></tr><tr><td>мужской, живое</td><td>mały pies</td><td>{małego psa}</td></tr><tr><td>средний</td><td>zimne mleko</td><td>{zimne mleko}</td></tr></table>
+<p>Запомните пару: у прилагательного -ą, у существительного -ę: {dużą herbatę}, {dobrą zupę}.</p></section>
+<section><h2>Числа</h2><p>0–10: {zero}, {jeden}, {dwa}, {trzy}, {cztery}, {pięć}, {sześć}, {siedem}, {osiem}, {dziewięć}, {dziesięć}.</p><p>11–19: {jedenaście}, {dwanaście}, {trzynaście}, {czternaście}, {piętnaście}, {szesnaście}, {siedemnaście}, {osiemnaście}, {dziewiętnaście}.</p><p>Десятки: {dwadzieścia}, {trzydzieści}, {czterdzieści}, {pięćdziesiąt}, {sześćdziesiąt}, {siedemdziesiąt}, {osiemdziesiąt}, {dziewięćdziesiąt}, {sto}.</p></section>
+<section><h2>Złoty, złote, złotych</h2><table><tr><th>Число</th><th>Форма</th><th>Пример</th></tr><tr><td>1</td><td>złoty</td><td>{jeden złoty}</td></tr><tr><td>кончается на 2, 3, 4</td><td>złote</td><td>{trzy złote}, {dwadzieścia dwa złote}</td></tr><tr><td>остальные, а также 12, 13, 14</td><td>złotych</td><td>{pięć złotych}, {dwanaście złotych}</td></tr></table><p>{Ile to kosztuje?} — Сколько это стоит? {Ile płacę?} — Сколько с меня?</p></section>
+<div class="trap"><h3>Ловушка для русскоговорящих</h3><p>21 — {dwadzieścia jeden złotych}, а не złoty: в отличие от русского «двадцать один рубль», единица в составном числе форму не меняет.</p><p>Ложные друзья: {sklep} — магазин, {owoce} — фрукты, {dywan} — ковёр, {czaszka} — череп. Чашка — это {filiżanka}.</p><p>При отрицании винительный сменяется родительным: {Mam czas}, но {Nie mam czasu}. Подробно — в уроке 9.</p></div>`,
+d:["В пекарне",[["Sprzedawczyni","Dzień dobry, co podać?","Добрый день, что Вам предложить?"],["Klientka","Dzień dobry. Poproszę chleb i dwie bułki.","Добрый день. Хлеб и две булочки, пожалуйста."],["Sprzedawczyni","Coś jeszcze?","Что-нибудь ещё?"],["Klientka","Tak, poproszę kawę z mlekiem.","Да, кофе с молоком, пожалуйста."],["Sprzedawczyni","Małą czy dużą?","Маленький или большой?"],["Klientka","Małą. Ile płacę?","Маленький. Сколько с меня?"],["Sprzedawczyni","Dwadzieścia dwa złote. Kartą czy gotówką?","Двадцать два злотых. Картой или наличными?"],["Klientka","Kartą. Dziękuję.","Картой. Спасибо."],["Sprzedawczyni","Dziękuję, miłego dnia!","Спасибо, хорошего дня!"]]],
+ex:[
+["Глагол mieć","Впишите нужную форму.",[
+{q:"(Ja) ___ kartę.",a:["mam"],e:"ja → mam."},
+{q:"Czy pan ___ gotówkę?",a:["ma"],e:"pan → ma."},
+{q:"(My) ___ świeży chleb.",a:["mamy"],e:"my → mamy."},
+{q:"Oni ___ psa.",a:["mają"],e:"oni → mają."}]],
+["Поставьте в винительный падеж","Исходная форма дана в скобках.",[
+{q:"Poproszę ___. (kawa)",a:["kawę"],e:"-a → -ę."},
+{q:"Kupuję ___. (chleb)",a:["chleb"],e:"Неживой мужской род не меняется."},
+{q:"Lubię ___. (herbata)",a:["herbatę"],e:"-a → -ę."},
+{q:"Poproszę ___ wodę. (mała)",a:["małą"],e:"У прилагательного -ą: małą wodę."},
+{q:"Kupuję ___. (mleko)",a:["mleko"],e:"Средний род не меняется."},
+{q:"Mamy ___. (pies)",a:["psa"],e:"Живое существо: pies → psa, гласная выпадает."}]],
+["Złoty, złote или złotych?","Выберите форму.",[
+{q:"4 ___",f:["złoty","złote","złotych"],c:1,e:"cztery złote."},
+{q:"13 ___",f:["złoty","złote","złotych"],c:2,e:"12, 13, 14 — всегда złotych."},
+{q:"21 ___",f:["złoty","złote","złotych"],c:2,e:"dwadzieścia jeden złotych."},
+{q:"33 ___",f:["złoty","złote","złotych"],c:1,e:"trzydzieści trzy złote."},
+{q:"50 ___",f:["złoty","złote","złotych"],c:2,e:"pięćdziesiąt złotych."}]],
+["Услышьте цену","Нажмите «Прослушать» и выберите сумму.",[
+{hear:"dwanaście złotych",q:"Сколько стоит?",o:["12 zł","20 zł","2 zł"],e:"dwanaście — 12, dwadzieścia — 20."},
+{hear:"dziewiętnaście złotych",q:"Сколько стоит?",o:["19 zł","90 zł","9 zł"],e:"dziewiętnaście — 19, dziewięćdziesiąt — 90."},
+{hear:"sześćdziesiąt pięć złotych",q:"Сколько стоит?",o:["65 zł","56 zł","16 zł"],e:"Порядок как в русском: десятки, потом единицы."}]],
+["Соберите фразу","Нажимайте на слова по порядку.",[
+{q:"Маленький кофе, пожалуйста.",w:["Poproszę małą kawę.","Małą kawę poproszę."],e:"poproszę + винительный."},
+{q:"Сколько это стоит?",w:["Ile to kosztuje?"],e:"Ile — сколько."},
+{q:"Картой или наличными?",w:["Kartą czy gotówką?"],e:"czy здесь значит «или»."}]]],
+em:["Письмо: короткое сообщение","Вы на работе. Напишите близкому человеку SMS: попросите купить три-четыре продукта и скажите, что дома уже есть. Объём — около 25 слов. «Купи» — {kup}, «дома» — {w domu}. На экзамене тексты длиннее, но требования те же: ответить на все пункты и обратиться к адресату.",null,null,
+"Cześć! Jestem w pracy i nie mam czasu na zakupy. Proszę, kup chleb, ser, kawę i małą wodę. W domu mamy mleko i herbatę. Dziękuję! Ania",
+["Есть приветствие, благодарность и подпись","Названы три-четыре продукта","Сказано, что дома уже есть","Слова на -a после kup и mamy стоят с -ę","Проставлены ą, ę, ł, ś, ż"]],
+v:["sklep|магазин","mieć|иметь","kupować|покупать","lubię|я люблю, мне нравится","poproszę|дайте, пожалуйста","ile to kosztuje?|сколько это стоит?","ile płacę?|сколько с меня?","coś jeszcze?|что-нибудь ещё?","kartą|картой","gotówką|наличными","kawa|кофе","herbata|чай","mleko|молоко","ser|сыр","bułka|булочка","owoce|фрукты","jabłko|яблоко","mały|маленький","duży|большой","świeży|свежий"]},
+...A1,...A2,...B1,EXAM30,...B2,EXAM50,...C1,EXAM70];
+const EX={29:["x",EXAM30],49:["y",EXAM50],69:["z",EXAM70]};let XN=29,XK="x",XE=EXAM30,MD=EXAM30.m;
+const useX=n=>{XN=n;[XK,XE]=EX[n];MD=XE.m};
+const withX=(n,f)=>{const o=XN;useX(n);const r=f();useX(o);return r};
+
+/* состояние */
+const KEY="polski-b1";let S={a:{},k:{},t:{},x:{},y:{},z:{}};
+const start=d=>{try{d=d||JSON.parse(localStorage.getItem(KEY))}catch{}if(d&&d.a)S={a:d.a,k:d.k||{},t:d.t||{},x:d.x||{},y:d.y||{},z:d.z||{}};boot()};
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch{}};
+window.claude?.hot?.snapshot?.(()=>S);
+
+const M=s=>s.replace(/\{(.+?)\}/g,'<button class="s" lang="pl">$1</button>');
+const norm=s=>s.toLowerCase().replace(/[.,?!]/g,"").replace(/\s+/g," ").trim();
+const flat=s=>norm(s).replace(/ł/g,"l").normalize("NFD").replace(/[\u0300-\u036f]/g,"");
+const mix=(arr,seed)=>{let h=7;for(const c of seed)h=(h*31+c.charCodeAt(0))>>>0;return arr.map((x,i)=>{h=(h*1103515245+12345)>>>0;return[(h>>>8)%9973+i/99,x]}).sort((a,b)=>a[0]-b[0]).map(x=>x[1])};
+const items=n=>{const r=[],l=L[n];if(l.m)return r;l.ex.forEach((g,i)=>g[2].forEach((x,j)=>r.push([`${n}-${i}-${j}`,x])));(l.em[2]||[]).forEach((x,j)=>r.push([`${n}-e-${j}`,x]));return r};
+const words=x=>x.w[0].split(" ");
+const right=(id,x)=>{const v=S.a[id];if(v==null)return null;if(x.o)return v===x.o[0];if(x.f)return v===x.f[x.c];if(x.a)return x.a.some(a=>norm(a)===norm(v));if(v.length<words(x).length)return null;const s=v.map(i=>words(x)[i]).join(" ");return x.w.some(w=>norm(w)===norm(s))};
+const score=n=>{if(EX[n])return withX(n,()=>[MD.filter((_,i)=>passed(i)).length,5]);const r=items(n);return[r.filter(([i,x])=>right(i,x)).length,r.length]};
+const pass=n=>{const[a,b]=score(n);return a/b>=(EX[n]?1:.8)};
+
+/* голос */
+let voices=[];const syn=window.speechSynthesis;
+const loadV=()=>{voices=syn?syn.getVoices().filter(v=>/^pl/i.test(v.lang)):[];$("voice").textContent=!syn?"Этот браузер не поддерживает озвучку. Тексты к заданиям на слух можно открыть кнопкой «Показать текст».":voices.length?"Польский голос на устройстве найден.":"Если звука нет или акцент не польский, установите польский голос в настройках синтеза речи устройства. Тексты заданий на слух можно открыть."};
+loadV();syn?.addEventListener?.("voiceschanged",loadV);
+const say=t=>{if(!syn)return;syn.cancel();const T=t.split("|");T.forEach((turn,i)=>(turn.match(/[^.!?…]+[.!?…]*/g)||[turn]).forEach(c=>{if(!/[a-ząćęłńóśźż0-9]/i.test(c))return;const u=new SpeechSynthesisUtterance(c.trim());u.lang="pl-PL";u.rate=.85;const v=voices[i%2]||voices[0];if(v)u.voice=v;if(T.length>1)u.pitch=i%2?.8:1.1;syn.speak(u)}))};
+const lines=t=>t.replace(/\|/g,"<br>");
+const passage=p=>!p?"":p.hear?`<div><p class="row" style="margin-bottom:8px"><button class="btn main" data-say="${p.hear}">Прослушать запись</button><button class="btn" data-show>Показать текст</button><span class="txt" lang="pl" hidden>${lines(p.hear)}</span></p></div>`:`<p class="txt" lang="pl">${p}</p>`;
+
+/* задания */
+const reg={};
+const body=(id,x)=>{const v=S.a[id],ok=right(id,x);let h=x.hear?`<p class="row" style="margin-bottom:8px"><button class="btn" data-say="${x.hear}">Прослушать</button><button class="btn" data-show>Показать текст</button><span lang="pl" hidden>${lines(x.hear)}</span></p>`:"";
+h+=`<p>${M(x.q)}</p>`;
+if(x.o||x.f)h+=`<div class="op">${(x.f||mix(x.o,id)).map(o=>`<button data-pick="${o}" class="${v===o?(ok?"r":"x"):""}">${o}</button>`).join("")}</div>`;
+if(x.a)h+=`<div class="row" style="margin:0"><input id="i${id}" lang="pl" autocapitalize="off" autocomplete="off" autocorrect="off" spellcheck="false" aria-label="Ответ"><button class="btn" data-check>Проверить</button></div>`;
+if(x.w){const W=words(x),u=v||[];h+=`<div class="built" lang="pl">${u.map((k,p)=>`<button class="chip" data-un="${p}">${W[k]}</button>`).join("")}</div><div class="op" lang="pl">${mix(W.map((_,i)=>i),id+"w").filter(k=>!u.includes(k)).map(k=>`<button data-add="${k}">${W[k]}</button>`).join("")}</div>`}
+if(ok!==null){let m=ok?"Верно. "+x.e:x.a?(x.a.some(a=>flat(a)===flat(v))?"Почти: проверьте польские буквы.":"Пока неверно. "+x.e):"Пока неверно, попробуйте ещё раз.";h+=`<p class="fb ${ok?"good":"wrong"}" role="status">${m}</p>`;if(x.a&&!ok)h+=`<details><summary>Показать ответ</summary><b lang="pl">${x.a[0]}</b></details>`;if(x.w&&!ok)h+=`<details><summary>Показать ответ</summary><b lang="pl">${x.w[0]}</b></details>`}
+return h};
+const paint=id=>{const e=$("q"+id);e.innerHTML=body(id,reg[id]);const i=$("i"+id);if(i)i.value=S.a[id]??S.t[id]??""};
+const slot=(id,x)=>{reg[id]=x;return`<div class="it" id="q${id}"></div>`};
+const upd=id=>{save();paint(id);meter()};
+let cur=-1,rev=false,open=false,deck=[];
+const sideUp=n=>{if($("sl").firstChild){const y=$("sl").scrollTop;side(n);$("sl").scrollTop=y}};
+const meter=()=>{const[a,b]=score(cur);$("mi").style.width=a/b*100+"%";$("mt").textContent=`Верно ${a} из ${b}`+(pass(cur)?". Урок пройден":"");sideUp(cur)};
+
+const lesson=n=>{const l=L[n];cur=n;$("lt").textContent=`Урок ${n+1}. ${l.t}`;$("lg").textContent=l.g;$("th").innerHTML=M(l.th);
+$("dl").innerHTML=`<h2>Диалог: ${l.d[0].toLowerCase()}</h2><div class="row"><button class="btn main" data-say="${l.d[1].map(r=>r[1]).join("|")}">Прослушать весь</button><button class="btn" id="tr" aria-pressed="false">Показать перевод</button></div><ul class="dlg">${l.d[1].map(r=>`<li><b lang="pl">${r[0]}:</b> ${M("{"+r[1]+"}")}<small hidden>${r[2]}</small></li>`).join("")}</ul>`;
+$("exs").innerHTML=l.ex.map((g,i)=>`<div class="ex"><h3>${g[0]}</h3><p>${g[1]}</p>${passage(g[3])}${g[2].map((x,j)=>slot(`${n}-${i}-${j}`,x)).join("")}</div>`).join("");
+const e=l.em;$("em").innerHTML=`<h2>${e[0]}</h2><p>${M(e[1])}</p>`+passage(e[3])+(e[6]?(PIC[e[6].pic]||"")+`<p class="row"><button class="btn main" data-cd="${e[6].speak}">Начать: ${e[6].speak/60} минуты на ответ</button></p>`:"")+(e[2]?e[2].map((x,j)=>slot(`${n}-e-${j}`,x)).join(""):`<textarea id="essay" lang="pl" aria-label="${e[6]?"Заметки к ответу":"Ваш текст"}"></textarea><p id="wc" class="note"></p><details><summary>Проверить себя</summary><ul>${e[5].map(c=>`<li>${c}</li>`).join("")}</ul><p>Образец: ${e[4].split("\n\n").map(p=>M("{"+p+"}")).join("<br><br>")}</p></details>`);
+items(n).forEach(([id])=>paint(id));
+if($("essay")){$("essay").value=S.t["essay"+n]||"";wc()}
+$("voc").innerHTML=`<table>${l.v.map(w=>{const[p,r]=w.split("|");return`<tr><td>${M("{"+p+"}")}</td><td>${r}</td></tr>`}).join("")}</table>`;
+mkDeck();meter();
+$("end").innerHTML='<button class="btn main" id="step"></button>'+(L[n+1]?`<a class="btn main" style="text-decoration:none" href="#lesson-${n+2}">Урок ${n+2}</a>`:"")+`<a class="btn" style="text-decoration:none;color:inherit" href="#start">Ко всем урокам</a><button class="btn" id="reset">Пройти заново</button>`;setTab($("lesson").dataset.tab||"th")};
+/* пробный экзамен. S.x, S.y и S.z: c — открытый модуль, m[i] — {t0, end}, p — счётчик прослушиваний, r[i] — самооценка, set, sp */
+let cd=0;const stopCd=()=>{clearInterval(cd);cd=0};
+const mmss=s=>{s=Math.max(0,Math.ceil(s));return Math.floor(s/60)+":"+String(s%60).padStart(2,"0")};
+const countdown=(b,sec)=>{stopCd();const end=Date.now()+sec*1e3,f=()=>{const l=(end-Date.now())/1e3;b.textContent=l>0?"Осталось "+mmss(l)+". Начать заново":"Время вышло. Начать заново";if(l<=0)stopCd()};f();cd=setInterval(f,500)};
+const st=i=>S[XK].m?.[i]||{},fin=i=>!!st(i).end,xid=(i,t,j)=>XK+"-"+i+"-"+t+"-"+j;
+const limit=i=>(MD[i].min+(MD[i].prep||0))*60;
+const pts=i=>MD[i].tasks?MD[i].tasks.reduce((s,t,k)=>s+t.p*t.q.filter((x,j)=>right(xid(i,k,j),x)).length,0):MD[i].crit.reduce((s,_,k)=>s+(+S[XK].r?.[i]?.[k]||0),0);
+const passed=i=>fin(i)&&pts(i)>=MD[i].pts*(XE.pass||.5);
+const num=v=>String(v).replace(".",",");
+const xq=(i,k,j,t,x)=>{const id=xid(i,k,j),v=S.a[id],F=fin(i),ok=right(id,x),ans=x.a?x.a[0]:x.f?x.f[x.c]:x.o[0];let h=x.hear?xplay(id,x.hear,t.max,F):"";
+h+=`<p>${M(x.q)}</p>`;
+if(x.a)h+=`<input id="i${id}" lang="pl" autocapitalize="off" autocomplete="off" autocorrect="off" spellcheck="false" aria-label="Ответ" value="${(v||"").replace(/&/g,"&amp;").replace(/"/g,"&quot;")}" ${F?"disabled":""}>`;
+else h+=`<div class="op" lang="pl">${(x.f||mix(x.o,id)).map(o=>`<button data-xp="${o}" ${F?"disabled":`aria-pressed="${v===o}"`} class="${F?(o===ans?"r":v===o?"x":""):v===o?"c":""}">${o}</button>`).join("")}</div>`;
+if(F)h+=`<p class="fb ${ok?"good":"wrong"}">${ok?"Верно. ":(v?"Неверно. ":"Нет ответа. ")+"Правильно: "+ans+". "}${x.e}</p>`;
+return h};
+const xplay=(id,txt,max,F)=>{const n=S[XK].p?.[id]||0,left=max-n,open=F||!voices.length;return`<p class="row" style="margin-bottom:8px"><button class="btn" data-xh="${id}" data-txt="${txt}" data-max="${max}" ${!F&&left<=0?"disabled":""}>${F?"Прослушать":left>0?"Прослушать: осталось "+left:"Прослушивания закончились"}</button>${open?`<button class="btn" data-show>Показать текст</button><span class="txt" lang="pl" hidden>${lines(txt)}</span>`:""}</p>`};
+const xwc=id=>{const e=$(id+"n"),v=($(id)?.value||"").trim();if(e)e.textContent="Слов: "+(v?v.split(/\s+/).length:0)+" из "+e.dataset.n};
+const xhead=()=>{const n=MD.filter((_,i)=>passed(i)).length;$("xh").textContent=`Урок ${XN+1}. `+XE.t;$("xg").textContent=XE.g;$("xi").style.width=n*20+"%";$("xs").textContent=n===5?"Сданы все пять модулей. Экзамен пройден":`Сдано модулей: ${n} из 5. Для сдачи нужно не меньше ${XE.pass?"60 %":"половины"} баллов в каждом`;sideUp(XN)};
+const crit=i=>`<h2>Оцените себя</h2><p>Лучше, если ответ проверит преподаватель или носитель языка. Если оцениваете сами, снижайте балл при сомнении.</p>${MD[i].crit.map((c,k)=>`<div class="crit"><label for="xr${i}-${k}">${c[0]}<small>${c[1]}</small></label><select id="xr${i}-${k}">${[...Array(c[2]+1).keys()].map(v=>`<option ${(+S[XK].r?.[i]?.[k]||0)===v?"selected":""}>${v}</option>`).join("")}</select></div>`).join("")}`;
+const C1TALK=(m,s,F)=>`<div class="ex"><h3 lang="pl">Zadanie 1. Proszę przygotować wypowiedź na podstawie materiału.</h3><p>Истолкуйте сцены и лозунг, приведите доводы и пример. Не описывайте детали. Говорите около пяти минут.</p>${PIC[m.pic]}${F?`<details><summary>Образец</summary><p class="txt" lang="pl">${m.picModel}</p></details>`:""}</div><div class="ex"><h3 lang="pl">Zadanie 2. A. Proszę streścić tekst. B. Proszę wyrazić opinię na temat poruszonego w nim problemu.</h3><p>${s[1]} Сначала перескажите главное своими словами за полторы-две минуты, затем три-четыре минуты говорите о своём мнении.</p><p class="txt" lang="pl">${s[0]}</p></div>`;
+const B2TALK=(m,s,F)=>`<div class="ex"><h3 lang="pl">Zadanie 1. Proszę wypowiedzieć się na podstawie zestawu fotografii.</h3><p>Назовите общую тему, сравните сцены, выскажите своё мнение. Говорите около трёх минут.</p>${PIC[m.pic]}${F?`<details><summary>Образец</summary><p class="txt" lang="pl">${m.picModel}</p></details>`:""}</div><div class="ex"><h3 lang="pl">Zadanie 2. Proszę skomentować tekst.</h3><p>${s[1]} Говорите около двух минут.</p><p class="txt" lang="pl">${s[0]}</p></div><div class="ex"><h3 lang="pl">Zadanie 3. ${s[2]}</h3><p>${s[3]} Нужны вступление, развитие и вывод. Говорите около трёх минут.</p></div>`;
+const exam=()=>{stopCd();xhead();const c=S[XK].c,on=c!=null&&st(c).t0;$("xc").hidden=!on||fin(c);if(!on)return xmenu();
+const m=MD[c],F=fin(c);
+if(!F&&(Date.now()-st(c).t0)/1e3>=limit(c))return xfinish(1);
+let h=`<p><button class="s" data-xmenu>К списку модулей</button></p><h2>${m.n} <span lang="pl">(${m.pl})</span></h2>`;
+if(F)h+=`<p id="xres" class="fb ${passed(c)?"good":"wrong"}" style="font-size:20px">${xres(c)}</p>`;
+if(m.tasks)h+=m.tasks.map((t,k)=>`<div class="ex"><h3 lang="pl">${t.h}</h3><p>${t.r} <span class="note">${num(t.p*t.q.length)} баллов: ${t.q.length} × ${num(t.p)}</span></p>${t.hear?xplay("h"+c+"-"+k,t.hear,t.max,F):""}${t.text?`<p class="txt" lang="pl">${t.text}</p>`:""}${t.q.map((x,j)=>`<div class="it xit" id="q${xid(c,k,j)}">${xq(c,k,j,t,x)}</div>`).join("")}</div>`).join("");
+if(m.w){const s=S[XK].set??0;h+=`<p lang="pl">Proszę wybrać tylko jeden zestaw i wykonać wszystkie zadania z tego zestawu.</p><p>Выберите один набор и выполните все задания из него.</p><div class="row">${m.w.map((_,i)=>`<button class="btn${i===s?" main":""}" aria-pressed="${i===s}" data-xset="${i}">Набор ${["I","II","III"][i]}</button>`).join("")}</div>`+["a","b"].filter(z=>m.w[s][z]).map(z=>{const w=m.w[s][z],id=XK+"w"+s+z;return`<div class="ex"><h3 lang="pl">${z}. ${w[0]}</h3><p>${w[1]} Объём: около ${w[2]} слов.</p><textarea id="${id}" lang="pl" spellcheck="false" aria-label="Текст ${z}" ${w[2]>150?'style="min-height:320px"':""} ${F?"readonly":""}></textarea><p class="note" id="${id}n" data-n="${w[2]}"></p>${F?`<details><summary>Образец</summary><p class="txt" lang="pl">${w[3].replace(/\n/g,"<br>")}</p></details>`:""}</div>`}).join("")}
+if(m.s){const s=m.s[S[XK].sp||0];h+=`<p>Первые ${m.prep} минут — подготовка, затем до ${m.min} минут на ответ. Говорите вслух и запишите себя на телефон. Заметки — только ключевые слова.</p>${m.c1?C1TALK(m,s,F):m.b2?B2TALK(m,s,F):`<div class="ex"><h3 lang="pl">Zadanie 1. Proszę opisać fotografię i przedstawioną na niej sytuację.</h3><p>Опишите иллюстрацию: место, людей, действия, предположения.</p>${PIC[m.pic]}${F?`<details><summary>Образец</summary><p class="txt" lang="pl">${m.picModel}</p></details>`:""}</div><div class="ex"><h3 lang="pl">Zadanie 2. ${s[0]}</h3><p>${s[1]} Говорите около двух минут.</p></div><div class="ex"><h3 lang="pl">Zadanie 3. ${s[2]}</h3><p>${s[3]} Произнесите обе роли или попросите кого-нибудь сыграть собеседника.</p></div>`}<textarea id="${XK}wn" lang="pl" spellcheck="false" aria-label="Заметки"></textarea>`}
+if(m.crit&&F)h+=crit(c);
+if(!F)h+='<p><button class="btn main" data-xend>Завершить модуль</button></p>';else h+='<p class="row"><button class="btn main" data-xmenu>К списку модулей</button></p>';
+$("xb").innerHTML=h;document.querySelectorAll("#xb textarea").forEach(e=>{e.value=S.t[e.id]||"";xwc(e.id)});
+if(!F){const f=()=>{const el=(Date.now()-st(c).t0)/1e3,l=limit(c)-el,pr=(m.prep||0)*60;if(l<=0)return xfinish(1);$("xl").textContent=pr?(el<pr?"Подготовка:":"Ответ:"):"Осталось:";$("xt").textContent=mmss(pr&&el<pr?pr-el:l);$("xc").classList.toggle("low",l<300&&!pr)};f();cd=setInterval(f,500)}};
+const xres=i=>MD[i].crit&&!S[XK].r?.[i]?"Модуль завершён. Поставьте себе баллы по критериям внизу страницы.":`${num(pts(i))} из ${MD[i].pts} баллов. ${passed(i)?"Модуль сдан.":`Пока меньше ${XE.pass?"60 %":"половины"}: повторите тему и попробуйте снова.`}`;
+const xmenu=()=>{$("xc").hidden=true;$("xb").innerHTML=`<h2>Пять модулей</h2><p>Во время модуля подсказок нет, ответы и пояснения откроются после завершения. Таймер продолжает идти, даже если закрыть страницу. Когда время выйдет, модуль завершится сам.</p><div class="mods">${MD.map((m,i)=>{const s=st(i);return`<div class="mod"><h3>${m.n}</h3><p class="${s.end?(passed(i)?"good":"wrong"):"note"}">${s.end?xres(i):s.t0?"Идёт сейчас":`${m.min} минут${m.prep?" и "+m.prep+" на подготовку":""}, ${m.pts} баллов`}</p><button class="btn${s.end?"":" main"}" data-xgo="${i}">${s.end?"Разбор":s.t0?"Продолжить":"Начать"}</button></div>`}).join("")}</div>`+(MD.some((_,i)=>st(i).t0)?'<p class="row" style="margin-top:24px"><button class="btn" data-xreset>Пройти экзамен заново</button></p>':"")};
+const xfinish=t=>{const c=S[XK].c;S[XK].m[c].end=Date.now();syn?.cancel();save();exam();scrollTo(0,0);if(t)$("xres")?.insertAdjacentText("afterbegin","Время вышло. ")};
+const xclick=(b,d)=>{const c=S[XK].c;
+if(d.xgo){const i=+d.xgo;S[XK].m??={};if(!S[XK].m[i]){const o=Object.keys(S[XK].m).find(k=>!S[XK].m[k].end);if(o!=null){b.insertAdjacentHTML("beforebegin",`<p class="wrong" role="status">Сначала завершите модуль «${MD[o].n}».</p>`);b.disabled=true;return true}S[XK].m[i]={t0:Date.now()};if(MD[i].s)S[XK].sp=Math.floor(Math.random()*3)}S[XK].c=i;save();exam();scrollTo(0,0)}
+else if("xmenu"in d){S[XK].c=null;save();syn?.cancel();exam();scrollTo(0,0)}
+else if("xend"in d||b.id==="xend"){if(!d.sure){d.sure=1;b.textContent="Точно завершить?";return true}delete d.sure;b.textContent="Завершить модуль";xfinish()}
+else if(d.xp){const q=b.closest(".xit"),id=q.id.slice(1);S.a[id]=d.xp;save();q.querySelectorAll("[data-xp]").forEach(o=>{const y=o===b;o.className=y?"c":"";o.setAttribute("aria-pressed",y)})}
+else if(d.xh){if(!fin(c)){S[XK].p??={};const n=S[XK].p[d.xh]=(S[XK].p[d.xh]||0)+1,l=d.max-n;save();b.textContent=l>0?"Прослушать: осталось "+l:"Прослушивания закончились";b.disabled=l<=0}say(d.txt)}
+else if(d.xset){S[XK].set=+d.xset;save();const y=scrollY;exam();scrollTo(0,y)}
+else if("xreset"in d){if(!d.sure){d.sure=1;b.textContent="Стереть все ответы экзамена?";return true}S[XK]={};for(const o of[S.a,S.t])for(const k of Object.keys(o))if(k.startsWith(XK+"-")||k.startsWith(XK+"w"))delete o[k];save();exam();scrollTo(0,0)}
+else return false;return true};
+document.addEventListener("change",e=>{const m=/^xr(\d)-(\d)$/.exec(e.target.id);if(!m)return;const[i,k]=[+m[1],+m[2]];S[XK].r??={};(S[XK].r[i]??=MD[i].crit.map(()=>0))[k]=+e.target.value;save();const r=$("xres");r.textContent=xres(i);r.className="fb "+(passed(i)?"good":"wrong");xhead()});
+const wc=()=>{const v=$("essay").value.trim();$("wc").textContent="Слов: "+(v?v.split(/\s+/).length:0)};
+const mkDeck=()=>{deck=L[cur].v.map((_,i)=>i).filter(i=>!S.k[cur+"-"+i]);open=false;card()};
+const card=()=>{const V=L[cur].v,all=V.length,left=deck.length;if(!left){$("cd").innerHTML=`<p>Все ${all} слов отмечены как знакомые.</p><div class="row"><button class="btn" id="again">Повторить все</button></div>`;return}
+const[p,r]=V[deck[0]].split("|"),a=rev?r:p,b=rev?p:r;
+$("cd").innerHTML=`<p>Осталось ${left} из ${all}</p><button class="card" id="flip"><span>${open?b:a}<small>${open?a:"нажмите, чтобы увидеть перевод"}</small></span></button><div class="row"><button class="btn main" id="know">Знаю</button><button class="btn" id="later">Повторить позже</button><button class="btn" data-say="${p}">Прослушать</button><button class="btn" id="dir">${rev?"Русский → польский":"Польский → русский"}</button></div>`};
+
+const home=()=>{const R=["M0 70V46H14V30H30V14H42V0H58V14H70V30H86V46H100V70Z","M0 70V40Q22 40 26 20Q34 0 50 0Q66 0 74 20Q78 40 100 40V70Z","M0 70V50L50 2L100 50V70Z","M0 70V48L12 14L24 48H38V30H44V14H56V30H62V48H76L88 14L100 48V70Z","M0 70V40H8V24H20V40H34Q50 -26 66 40H80V24H92V40H100V70Z"],C=["var(--red)","var(--blue)","var(--yel)","#2f6f52","#1f6d80"];
+$("street").innerHTML=PROG.map((p,h)=>`<div class="house h${h}${p[2].length>10?" lng":""}"><svg class="roof" viewBox="0 0 100 70" preserveAspectRatio="none" aria-hidden="true"><path d="${R[h]}" fill="${C[h]}"/></svg><div class="wall"><b>${p[0]}</b><div class="wins">${p[2].map((x,i)=>{const n=OFF[h]+i;return L[n]?`<a class="w${pass(n)?" done":""}" href="#lesson-${n+1}" aria-label="Урок ${n+1}. ${x[0]}${pass(n)?", пройден":""}">${n+1}</a>`:`<span class="w">${n+1}</span>`}).join("")}</div><div class="door"></div></div></div>`).join("");
+const nx=L.findIndex((_,i)=>!pass(i)),g=nx<0?0:nx;$("go").href="#lesson-"+(g+1);$("go").textContent=nx<0?"Повторить урок 1":score(g)[0]?`Продолжить урок ${g+1}`:`Начать урок ${g+1}`};
+$("bars").innerHTML=EXAM.map(e=>`<div class="bar"><span>${e[0]}</span><i style="width:${e[1]/75*100}%">${e[1]} мин, ${e[2]} баллов</i></div>`).join("");
+$("prog").innerHTML=PROG.map((p,h)=>`<div><h3>${p[0]}. ${p[1]}</h3><ol start="${OFF[h]+1}">${p[2].map((x,i)=>`<li>${L[OFF[h]+i]?`<a href="#lesson-${OFF[h]+i+1}">${x[0]}</a>`:x[0]}<small>${x[1]}</small></li>`).join("")}</ol></div>`).join("");
+$("keys").innerHTML=[..."ąćęłńóśźż"].map(c=>`<button data-key="${c}" lang="pl">${c}</button>`).join("");
+
+/* вкладки урока на телефоне и планшете */
+const TABS=[["th","Теория"],["dl","Диалог"],["ex","Упражнения"],["em","Как на экзамене"],["cd","Карточки"]];
+const narrow=matchMedia("(max-width:1279px),(max-height:599px)");
+const setTab=t=>{$("lesson").dataset.tab=t;document.querySelectorAll("#lesson .nav button").forEach(b=>b.dataset.to==="sec-"+t?b.setAttribute("aria-current","true"):b.removeAttribute("aria-current"));const nx=TABS[TABS.findIndex(x=>x[0]===t)+1];if($("step")&&nx){$("step").textContent="Дальше: "+nx[1].toLowerCase();$("step").dataset.to="sec-"+nx[0]}};
+const menu=on=>{document.body.classList.toggle("menu",on);document.querySelectorAll("[data-menu]").forEach(b=>b.setAttribute("aria-expanded",on));if(on){sideTo();$("sl").querySelector("[aria-current]")?.focus({preventScroll:true})}};
+document.addEventListener("keydown",e=>{if(e.key==="Escape"&&document.body.classList.contains("menu")){menu(false);[...document.querySelectorAll("[data-menu]")].find(b=>b.offsetParent)?.focus()}});
+$("sl").addEventListener("click",e=>{if(e.target.closest("a"))menu(false)});
+/* список уроков */
+const side=n=>{const d=L.filter((_,i)=>pass(i)).length;$("sn").textContent=`Пройдено ${d} из ${L.length}`;$("sb").style.width=d/L.length*100+"%";
+$("sl").innerHTML=PROG.map((p,h)=>`<h2>${p[0]}. ${p[1]}</h2>`+p[2].map((x,i)=>{const k=OFF[h]+i,ok=pass(k);return`<a href="#lesson-${k+1}" class="${ok?"done":""}" ${k===n?'aria-current="page"':""}${ok?` aria-label="Урок ${k+1}. ${x[0]}, пройден"`:""}><b>${k+1}</b>${x[0]}</a>`}).join("")).join("")};
+const sideTo=()=>{const a=$("sl").querySelector("[aria-current]");if(a)$("sl").scrollTop=a.offsetTop-$("sl").offsetTop-160};
+const route=()=>{const m=/^#lesson-(\d+)$/.exec(location.hash),n=m?m[1]-1:-1,on=!!L[n],x=!!EX[n];if(x)useX(n);syn?.cancel();stopCd();$("home").hidden=on;$("lesson").hidden=!on||x;$("exam").hidden=!x;document.body.classList.toggle("inner",on);menu(false);$("lesson").dataset.tab="th";x?exam():on?lesson(n):home();if(on){side(n);sideTo()}$("cl").scrollTop=$("cr").scrollTop=0;scrollTo(0,0)};
+let last=null;
+document.addEventListener("focusin",e=>{if(e.target.matches("input,textarea"))last=e.target});
+$("keys").addEventListener("pointerdown",e=>e.preventDefault());
+document.addEventListener("input",e=>{const t=e.target;if(/^[xyz]w/.test(t.id)){S.t[t.id]=t.value;xwc(t.id);save()}else if(t.closest(".xit")){S.a[t.id.slice(1)]=t.value;save()}else if(t.id==="essay"){S.t["essay"+cur]=t.value;wc();save()}else if(t.closest(".it")){S.t[t.id.slice(1)]=t.value;save()}});
+const check=b=>{const id=b.closest(".it").id.slice(1),v=$("i"+id).value.trim();if(!v)return;S.a[id]=v;S.t[id]=v;upd(id)};
+document.addEventListener("keydown",e=>{if(e.key==="Enter"&&e.target.matches(".it input"))check(e.target)});
+document.addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;const d=b.dataset,it=b.closest(".it"),id=it?.id.slice(1);
+if(b.closest("#exam")&&!("menu"in d)&&xclick(b,d))return;
+if(d.cd)countdown(b,+d.cd);
+else if(b.classList.contains("s"))say(b.textContent);
+else if(d.say)say(d.say);
+else if("show"in d){b.nextElementSibling.hidden=false;b.hidden=true}
+else if("menu"in d)menu(true);
+else if(b.id==="veil")menu(false);
+else if(d.to){const to=d.to;setTab(to.slice(4));if(narrow.matches){syn?.cancel();scrollTo(0,0)}else $(to).scrollIntoView({behavior:"smooth"})}
+else if(d.pick){S.a[id]=d.pick;upd(id)}
+else if("check"in d)check(b);
+else if(d.add){S.a[id]=[...(S.a[id]||[]),+d.add];upd(id)}
+else if(d.un){S.a[id]=S.a[id].filter((_,i)=>i!=d.un);upd(id)}
+else if(d.key){if(last?.isConnected){last.focus();last.setRangeText(d.key,last.selectionStart,last.selectionEnd,"end");last.dispatchEvent(new Event("input",{bubbles:true}))}}
+else if(b.id==="tr"){const on=b.getAttribute("aria-pressed")!=="true";b.setAttribute("aria-pressed",on);b.textContent=on?"Скрыть перевод":"Показать перевод";document.querySelectorAll(".dlg small").forEach(s=>s.hidden=!on)}
+else if(b.id==="flip"){open=!open;card()}
+else if(b.id==="know"){S.k[cur+"-"+deck.shift()]=1;save();open=false;card()}
+else if(b.id==="later"){deck.push(deck.shift());open=false;card()}
+else if(b.id==="dir"){rev=!rev;open=false;card()}
+else if(b.id==="again"){L[cur].v.forEach((_,i)=>delete S.k[cur+"-"+i]);save();mkDeck()}
+else if(b.id==="reset"){if(!b.dataset.sure){b.dataset.sure=1;b.textContent="Стереть ответы урока?";return}for(const[i]of items(cur)){delete S.a[i];delete S.t[i]}save();lesson(cur);$("cr").scrollTop=0;scrollTo(0,0)}
+});
+/* перенос прогресса: код — это состояние S в base64. Чужие данные не доверенные, берём только известные номера заданий */
+const MARK="POLSKI1:";
+const pack=()=>{let b="";for(const c of new TextEncoder().encode(JSON.stringify(S)))b+=String.fromCharCode(c);return MARK+btoa(b)};
+const unpack=t=>{t=t.replace(/\s+/g,"");if(!t.startsWith(MARK))throw 0;const d=JSON.parse(new TextDecoder().decode(Uint8Array.from(atob(t.slice(MARK.length)),c=>c.charCodeAt(0))));if(!d||typeof d.a!=="object"||!d.a)throw 0;return clean(d)};
+const obj=v=>v&&typeof v==="object"&&!Array.isArray(v)?v:{};
+const own=(o,k)=>Object.hasOwn(o,k)?o[k]:undefined;
+const EXK=Object.entries(EX).map(([n,[k,e]])=>[+n,k,e]);
+const exItems=(k,e)=>e.m.flatMap((m,i)=>(m.tasks||[]).flatMap((t,a)=>t.q.map((x,j)=>[k+"-"+i+"-"+a+"-"+j,x])));
+const allItems=()=>[...L.flatMap((_,n)=>items(n)),...EXK.flatMap(([,k,e])=>exItems(k,e))];
+const clean=d=>{const r={a:{},k:{},t:{},x:{},y:{},z:{}},a=obj(d.a),t=obj(d.t),k=obj(d.k),n=v=>Number.isFinite(v)?v:undefined;
+for(const[id,x]of allItems()){const v=own(a,id);if(x.w?Array.isArray(v)&&v.every(i=>Number.isInteger(i)&&i>=0&&i<words(x).length):typeof v==="string")r.a[id]=v;const u=own(t,id);if(typeof u==="string")r.t[id]=u}
+for(const i of Object.keys(t))if(/^(essay\d+|[xyz]w(\d[ab]|n))$/.test(i)&&typeof t[i]==="string")r.t[i]=t[i];
+L.forEach((l,i)=>(l.v||[]).forEach((_,j)=>{if(own(k,i+"-"+j))r.k[i+"-"+j]=1}));
+for(const[,K,e]of EXK){const s=obj(d[K]),o=r[K];if(!Object.keys(s).length)continue;o.m={};o.p={};o.r={};
+e.m.forEach((m,i)=>{const q=own(obj(s.m),i);if(n(q?.t0)){o.m[i]={t0:q.t0};if(n(q.end))o.m[i].end=q.end}const z=own(obj(s.r),i);if(m.crit&&Array.isArray(z))o.r[i]=m.crit.map((c,j)=>Math.min(c[2],Math.max(0,+z[j]||0)))});
+for(const[i,v]of Object.entries(obj(s.p)))if(/^[a-z0-9-]+$/.test(i)&&n(v))o.p[i]=v;
+if(own(o.m,s.c))o.c=+s.c;if([0,1,2].includes(s.set))o.set=s.set;if([0,1,2].includes(s.sp))o.sp=s.sp}
+return r};
+const under=(st,f)=>{const o=S;S=st;try{return f()}finally{S=o}};
+const merge=d=>{const X=new Set(EXK.flatMap(([,k,e])=>exItems(k,e).map(i=>i[0])));
+for(const[id,x]of allItems()){if(X.has(id)||!(id in d.a))continue;if(!(id in S.a)||(!right(id,x)&&under(d,()=>right(id,x)))){S.a[id]=d.a[id];if(id in d.t)S.t[id]=d.t[id];else delete S.t[id]}}
+Object.assign(S.k,d.k);
+for(const i of Object.keys(d.t))if(!/^[xyz]/.test(i)&&(d.t[i].length>(S.t[i]||"").length)&&!(i in S.a))S.t[i]=d.t[i];
+/* экзамен — единое целое: берём попытку, где сдано больше модулей */
+for(const[n,k]of EXK){const w=st=>under(st,()=>{const m=Object.values(S[k].m||{});return m.length?1+score(n)[0]*10+m.filter(q=>q.end).length:0});if(w(d)<=w(S))continue;
+for(const o of[S.a,S.t])for(const i of Object.keys(o))if(i.startsWith(k+"-")||i.startsWith(k+"w"))delete o[i];
+S[k]=d[k];for(const o of["a","t"])for(const i of Object.keys(d[o]))if(i.startsWith(k+"-")||i.startsWith(k+"w"))S[o][i]=d[o][i]}
+save()};
+const tell=(t,ok)=>{const e=$("mvmsg");e.textContent=t;e.className="fb "+(ok?"good":"wrong")};
+const done=()=>L.filter((_,i)=>pass(i)).length;
+const load=t=>{let d;try{d=unpack(t)}catch{return tell("Код не подошёл. Скопируйте его целиком: он начинается с POLSKI1.",0)}const b=done();merge(d);home();$("mvtext").value="";tell(`Прогресс добавлен. Пройдено уроков: ${done()} из ${L.length}, было ${b}.`,1)};
+const day=()=>{const d=new Date,z=v=>String(v).padStart(2,"0");return d.getFullYear()+"-"+z(d.getMonth()+1)+"-"+z(d.getDate())};
+$("mvfile").hidden=!!window.claude||!/^https?:$/.test(location.protocol)||/claude/.test(location.hostname);/* на claude.ai скачивание из страницы запрещено */
+$("mvfile").onclick=async()=>{const f=new File([pack()],"polski-progress-"+day()+".txt",{type:"text/plain"});
+if(matchMedia("(pointer:coarse)").matches&&navigator.canShare?.({files:[f]})){try{await navigator.share({files:[f]});tell("Готово. Откройте этот файл в учебнике на другом устройстве.",1);return}catch(e){if(e.name==="AbortError")return}}
+const a=document.createElement("a");a.href=URL.createObjectURL(f);a.download=f.name;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),6e4);tell("Файл сохранён в загрузки.",1)};
+$("mvcopy").onclick=async()=>{const c=pack();try{await navigator.clipboard.writeText(c);tell("Код скопирован. Вставьте его в учебник на другом устройстве.",1)}catch{const e=$("mvtext");e.value=c;e.focus();e.select();tell("Скопируйте выделенный код вручную.",1)}};
+$("mvload").onclick=()=>load($("mvtext").value);
+$("mvpick").onclick=()=>$("mvinp").click();
+$("mvinp").onchange=async e=>{const f=e.target.files[0];e.target.value="";if(f)load(await f.text())};
+const boot=()=>{route();addEventListener("hashchange",route)};
+window.claude?.hot?.ready?window.claude.hot.ready(start):start(window.claude?.hot?.data);
+}
+</script><button id="fresh" hidden>Учебник обновлён. Нажмите, чтобы открыть новую версию</button>
+<style>
+/* только для приложения: вырез экрана, поворот, касания */
+:root{--st:env(safe-area-inset-top,0px);--px:max(5vw,16px,env(safe-area-inset-left,0px),env(safe-area-inset-right,0px))}
+html{-webkit-text-size-adjust:100%}button,a,input,select{touch-action:manipulation}
+body{padding-top:var(--st)}body::before{content:"";position:fixed;inset:0 0 auto;height:var(--st);background:var(--bg);z-index:18}
+.clock{top:var(--st)}.keys{top:var(--st)}
+#side{padding-top:var(--st);padding-left:env(safe-area-inset-left,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(min-width:1280px) and (min-height:600px){#lesson{height:calc(100dvh - var(--st))}}
+@media(max-width:1279px),(max-height:599px){#lesson .nav{top:var(--st)}#lesson .keys{top:calc(49px + var(--st))}}
+@media(max-width:699px){#lesson .nav{top:auto}#lesson .keys{top:var(--st)}}
+#inst{background:var(--soft)}#inst ol{margin:0;padding-left:1.4em}
+#fresh{position:fixed;left:16px;right:16px;bottom:calc(72px + env(safe-area-inset-bottom,0px));z-index:30;max-width:440px;margin:auto;background:var(--ink);color:var(--bg);border:0;border-radius:8px;padding:12px 16px;font-weight:600}
+</style>
+<script src="app.js"></script>
+</body></html>
