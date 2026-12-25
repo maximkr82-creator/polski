@@ -13,6 +13,8 @@ if(l.startsWith("- ")){if(tab)shut();if(!list){h+='<ul class="eg">';list=1}h+=`<
 shut();h+=l.startsWith("= ")?`<p class="rule">${inl(l.slice(2))}</p>`:`<p>${inl(l)}</p>`}
 end();return h};
 const XO=(q,e,...o)=>({q,o,e}),XA=(q,e,...a)=>({q,a,e}),XW=(q,e,...w)=>({q,w,e});
+/* полная замена теории (th) или вставка перед ловушкой (add) */
+const TH=(x,old)=>x.th?DSL(x.th):old.replace(/<div class="trap">/,m=>DSL(x.add)+m);
 const TH1=[
 {th:`
 ## Как читать по-польски: одно правило вместо списка слов
