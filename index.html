@@ -236,6 +236,7 @@ h2{font-size:23px}h3{font-size:19px}td,th{padding-right:8px}table{font-size:16px
 
 <script src="a1.js"></script>
 <script src="th1.js"></script>
+<script src="th2.js"></script>
 <script src="gram.js"></script>
 <script src="a2.js"></script>
 <script src="b1.js"></script>
@@ -379,8 +380,8 @@ const start=d=>{try{d=d||JSON.parse(localStorage.getItem(KEY))}catch{}if(d&&d.a)
 const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch{}};
 window.claude?.hot?.snapshot?.(()=>S);
 
-/* подробная теория и новые упражнения уроков из th1.js; новые группы только дописываются в конец, чтобы не сбить сохранённые ответы */
-const GL=[[2,18],[1,7,20],[6,17,20],[2,19,12,13],[14,21,17],[8,10,11,20],[7,12,26],[10,22],[4,19,17,26],[15,16,25]];
+/* подробная теория и новые упражнения уроков из th1.js и th2.js; новые группы только дописываются в конец, чтобы не сбить сохранённые ответы */
+const GL=[[2,18],[1,7,20],[6,17,20],[2,19,12,13],[14,21,17],[8,10,11,20],[7,12,26],[10,22],[4,19,17,26],[15,16,25],[16,25,24],[6,12,23,26],[3,6,13,19],[5,12,26],[24,17,4],[16,25,21],[22,10],[23,12],[13,20],[3,6,13,17]];
 TH1.forEach((x,i)=>{L[i].th=DSL(x.th)+`<section class="more"><h2>Ещё подробнее — в справочнике</h2><ul>${GL[i].map(k=>`<li><a href="#grammar-${k}">${GRAM[k-1].t}</a> — ${GRAM[k-1].s}</li>`).join("")}</ul></section>`;L[i].ex.push(...x.ex)});
 const toc=el=>{const h=[...el.querySelectorAll("h2")];if(h.length>5){const n=document.createElement("details");n.className="toc";n.innerHTML="<summary>Что в этом разделе</summary><ol>"+h.map((x,i)=>`<li><button class="tl" data-h="${i}">${x.textContent}</button></li>`).join("")+"</ol>";el.prepend(n)}};
 const M=s=>s.replace(/\{(.+?)\}/g,'<button class="s" lang="pl">$1</button>');
