@@ -2,6 +2,7 @@
 <html lang="ru"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Польский до C1</title>
+
 <meta name="robots" content="noindex">
 <link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icon-192.png"><link rel="apple-touch-icon" href="apple-touch-icon.png">
 <meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Польский"><meta name="apple-mobile-web-app-status-bar-style" content="default">
@@ -62,7 +63,7 @@ a.w{background:#fff;color:#221a2e}a.w.done{background:#ffe07a;box-shadow:0 0 14p
 <section class="band hero"><div class="in">
 <div><h1>Польский с нуля до C1</h1>
 <p>Самоучитель для взрослых, которые говорят по-русски и готовятся к государственному экзамену. Каждый дом — уровень, каждое окно — урок. Открыты все семьдесят, пройденные загораются.</p>
-<p><a class="btn main" id="go" href="#lesson-1" style="display:inline-block;text-decoration:none">Начать урок 1</a></p></div>
+<p><a class="btn main" id="go" href="#lesson-1" style="display:inline-block;text-decoration:none">Начать урок 1</a> <a class="btn" href="#grammar" style="display:inline-block;text-decoration:none;color:inherit">Грамматика</a></p></div>
 <div class="street" id="street"></div>
 </div><div class="pave"></div></section>
 
@@ -94,7 +95,7 @@ a.w{background:#fff;color:#221a2e}a.w.done{background:#ffe07a;box-shadow:0 0 14p
 <p class="note">По данным комиссии, проверено 24 декабря 2026 г. Перед записью сверьте расписание и формат: <a href="https://certyfikatpolski.pl/terminy-sesji-egzaminacyjnych-w-2027-roku/">certyfikatpolski.pl</a>. В более новом образце B1 на слушание отведено до 30 минут, а на чтение 40; общее время то же. Самоучитель сертификата не даёт.</p>
 </div></section>
 
-<section class="band"><div class="in"><h2>Программа: 70 уроков</h2><p>Идите по порядку: каждый урок опирается на предыдущие. В уроках 10, 20, 40 и 60 есть контрольные, уроки 30, 50 и 70 — пробные экзамены B1, B2 и C1 целиком.</p><div class="prog" id="prog"></div></div></section>
+<section class="band"><div class="in"><h2>Программа: 70 уроков</h2><p>Идите по порядку: каждый урок опирается на предыдущие. В уроках 10, 20, 40 и 60 есть контрольные, уроки 30, 50 и 70 — пробные экзамены B1, B2 и C1 целиком.</p><p>Забыли окончание или правило? Откройте <a href="#grammar">справочник «Грамматика»</a>: 18 тем с таблицами и примерами.</p><div class="prog" id="prog"></div></div></section>
 <section class="band exam" id="move"><div class="in"><h2>Перенос прогресса</h2>
 <p>Сохраните ответы на одном устройстве и добавьте их на другом. Уже решённое не пропадёт: верные ответы с обоих устройств объединятся.</p>
 <div class="row"><button class="btn main" id="mvfile" hidden>Сохранить в файл</button><button class="btn" id="mvcopy">Скопировать код</button></div>
@@ -138,6 +139,20 @@ summary{cursor:pointer;min-height:44px;font-weight:600;padding:8px 0}
 <section class="band alt" id="sec-cd"><div class="in"><h2>Карточки слов</h2><div id="cd"></div><details><summary>Весь словарь урока</summary><div id="voc"></div></details></div></section>
 <section class="band"><div class="in row" id="end"></div></section>
 </div>
+</main>
+
+<main id="grammar" hidden>
+<style>
+.tw{overflow-x:auto;max-width:760px;margin:0 0 1em}.tw table{margin:0}.tw td,.tw th{padding-right:14px}
+.eg{padding-left:20px;margin:0 0 1em}.eg li{margin:0 0 6px}
+.rule{border:2px solid var(--blue);border-radius:10px;padding:14px 18px;max-width:760px}
+.trap{margin-bottom:38px}.trap a{color:#7d0d22}
+.toc{margin:0 0 26px;max-width:760px;border-bottom:1px solid var(--line)}.toc ol{margin:0 0 14px;padding-left:26px}.tl{border:0;background:none;padding:6px 0;min-height:36px;text-align:left;color:var(--link)}
+.gt{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:4px 32px}.gt li{padding:12px 0;border-top:1px solid var(--line)}.gt a{font-weight:600}.gt small{display:block;font-size:15px;color:var(--dim)}
+#gn .btn,#ge .btn{text-decoration:none;color:inherit}#gn:empty{display:none}
+</style>
+<header class="band top"><div class="in"><p class="bar1"><a href="#start">На главную</a><button data-menu aria-controls="side" aria-expanded="false">Список уроков</button></p><h1 id="gh"></h1><p id="gg" style="margin:0"></p></div></header>
+<section class="band"><div class="in"><div class="row" id="gn"></div><div class="th" id="gx"></div><div class="row" id="ge"></div></div></section>
 </main>
 
 <main id="exam" hidden>
@@ -220,6 +235,8 @@ h2{font-size:23px}h3{font-size:19px}td,th{padding-right:8px}table{font-size:16px
 </style>
 
 <script src="a1.js"></script>
+<script src="th1.js"></script>
+<script src="gram.js"></script>
 <script src="a2.js"></script>
 <script src="b1.js"></script>
 <script src="exam.js"></script>
@@ -251,17 +268,7 @@ const EXAM=[["Слушание",25,30],["Чтение",45,30],["Граммати
    текст или {hear}, образец, список самопроверки, {speak: секунды, pic: рисунок}]. Уроки 4–70 лежат в a1.js, a2.js, b1.js, exam.js, b2.js, exam2.js, c1.js и exam3.js. */
 const L=[
 {t:"Буквы, звуки и приветствие",g:"После урока Вы сможете прочитать вслух любое польское слово, поздороваться и попрощаться.",
-th:`<section><h2>Польский читается по правилам</h2><p>Почти всегда одно сочетание букв даёт один звук. Выучите таблицу — и сможете читать вывески, даже не зная слов.</p>
-<table><tr><th>Пишется</th><th>Звучит примерно как</th><th>Пример</th></tr>
-<tr><td>sz</td><td>твёрдое «ш»</td><td>{szkoła} — школа</td></tr><tr><td>cz</td><td>твёрдое «ч», почти «тш»</td><td>{czas} — время</td></tr><tr><td>rz, ż</td><td>«ж»</td><td>{rzeka} — река, {żona} — жена</td></tr><tr><td>ch, h</td><td>«х»</td><td>{chleb} — хлеб, {herbata} — чай</td></tr><tr><td>c</td><td>«ц»</td><td>{cena} — цена</td></tr><tr><td>w</td><td>«в»</td><td>{woda} — вода</td></tr><tr><td>ł</td><td>краткое «у», как белорусское «ў»</td><td>{mały} — маленький</td></tr><tr><td>l</td><td>«л» мягче русского твёрдого</td><td>{lato} — лето</td></tr><tr><td>ó, u</td><td>«у»</td><td>{góra} — гора</td></tr><tr><td>y</td><td>«ы», ближе к «э»</td><td>{syn} — сын</td></tr></table></section>
-<section><h2>Мягкие шипящие: ś, ć, ź, dź, ń</h2><p>Это отдельные звуки: {ś} близко к «щ», но короче, {ć} — к мягкому русскому «ч». Перед гласной вместо чёрточки пишут букву i: {ciocia} — тётя, {siostra} — сестра, {dzień} — день.</p>
-<p>Разница меняет смысл: {prosię} — поросёнок, а {proszę} — пожалуйста.</p></section>
-<section><h2>Носовые ą и ę</h2><p>{ą} — это носовое «о», а не «а»: {są} — «сõ». Перед согласными слышно «он» или «ом»: {kąt} — «конт», угол; {ząb} — «зомп», зуб. {ę} перед согласными звучит как «эн» или «эм»: {ręka} — «рэнка», рука. На конце слова ę обычно произносят как простое «э»: {dziękuję}.</p></section>
-<section><h2>Ударение — на предпоследний слог</h2><p>Когда слово удлиняется, ударение сдвигается: {kawa}, но {kawiarnia}. Исключений мало, например {matematyka} с ударением на третий слог от конца.</p></section>
-<section><h2>Приветствие и обращение</h2><table><tr><th>По-польски</th><th>Когда говорят</th></tr>
-<tr><td>{Dzień dobry}</td><td>утром и днём, вежливо</td></tr><tr><td>{Dobry wieczór}</td><td>вечером при встрече</td></tr><tr><td>{Dobranoc}</td><td>перед сном, при прощании на ночь</td></tr><tr><td>{Cześć}</td><td>и «привет», и «пока» — с теми, с кем на «ты»</td></tr><tr><td>{Do widzenia}</td><td>до свидания</td></tr></table>
-<p>Незнакомому взрослому говорят {pan} (мужчине) или {pani} (женщине), а глагол ставят в третье лицо: {Czy pan mówi po rosyjsku?} — буквально «Говорит ли пан по-русски?».</p></section>
-<div class="trap"><h3>Ловушка для русскоговорящих</h3><p>Не обращайтесь к незнакомому человеку на {wy}: это форма для нескольких людей. Вежливое русское «Вы» — всегда {pan} или {pani}.</p><p>После глухих p, t, k, ch сочетание rz читается как «ш»: {przepraszam} — «пшепрашам», {trzy} — «тши».</p></div>`,
+th:"",
 d:["Соседи на лестнице",[["Ewa","Dzień dobry!","Добрый день!"],["Adam","Dzień dobry pani.","Здравствуйте."],["Ewa","Przepraszam, czy pan Adam Zieliński?","Простите, Вы Адам Зелиньский?"],["Adam","Tak, to ja.","Да, это я."],["Ewa","Bardzo mi miło. Ewa Nowak.","Очень приятно. Эва Новак."],["Adam","Miło mi. Do widzenia!","Приятно познакомиться. До свидания!"],["Ewa","Do widzenia, miłego dnia!","До свидания, хорошего дня!"]]],
 ex:[
 ["Как это читается?","Выберите ближайшее русское звучание.",[
@@ -293,17 +300,7 @@ em:["Слушание: определите ситуацию","На экзаме
 v:["dzień dobry|добрый день","dobry wieczór|добрый вечер","dobranoc|спокойной ночи","cześć|привет; пока","do widzenia|до свидания","dziękuję|спасибо","proszę|пожалуйста","przepraszam|извините","tak|да","nie|нет; не","pan|пан, господин; Вы (мужчине)","pani|пани, госпожа; Вы (женщине)","bardzo mi miło|очень приятно","miłego dnia|хорошего дня","żona|жена","syn|сын","woda|вода","chleb|хлеб","szkoła|школа","czas|время"]},
 
 {t:"Кто Вы и откуда",g:"После урока Вы сможете назвать имя, страну, город и профессию и спросить о них собеседника.",
-th:`<section><h2>Глагол być пропускать нельзя</h2><p>По-русски мы говорим «Я врач», по-польски нужен глагол «быть»: {Jestem lekarzem}. Зато местоимение «я» обычно опускают: лицо видно по окончанию.</p>
-<table><tr><th>Единственное число</th><th>Множественное число</th></tr><tr><td>(ja) {jestem}</td><td>(my) {jesteśmy}</td></tr><tr><td>(ty) {jesteś}</td><td>(wy) {jesteście}</td></tr><tr><td>on, ona, ono {jest}</td><td>oni, one {są}</td></tr><tr><td>pan, pani {jest}</td><td>państwo {są}</td></tr></table>
-<p>Отрицание — {nie} перед глаголом: {Nie jestem Polakiem.} Вопрос начинается с {czy}: {Czy pani jest z Polski?}</p></section>
-<section><h2>Имя и фамилия</h2><p>{Mam na imię Anna.} — Меня зовут Анна (только имя).<br>{Nazywam się Anna Nowak.} — Моё имя Анна Новак (с фамилией).<br>{Jak się pan nazywa?} — Как Вас зовут? <br>{Jak masz na imię?} — Как тебя зовут?</p></section>
-<section><h2>Откуда Вы и где живёте</h2><p>Пока запомните готовые сочетания, падежи разберём позже.</p>
-<table><tr><th>Skąd? Откуда?</th><th>Gdzie? Где?</th></tr><tr><td>{z Polski}</td><td>{w Polsce}</td></tr><tr><td>{z Białorusi}</td><td>{na Białorusi}</td></tr><tr><td>{z Ukrainy}</td><td>{w Ukrainie}</td></tr><tr><td>{z Warszawy}</td><td>{w Warszawie}</td></tr><tr><td>{z Wrocławia}</td><td>{we Wrocławiu}</td></tr></table>
-<p>Глагол {mieszkać} (жить, проживать) — образец самого лёгкого спряжения: {mieszkam}, {mieszkasz}, {mieszka}, {mieszkamy}, {mieszkacie}, {mieszkają}.</p></section>
-<section><h2>Профессия и национальность — в творительном падеже</h2><p>После być существительное отвечает на вопрос «кем?».</p>
-<table><tr><th>Окончание</th><th>Кто</th><th>Jestem…</th></tr><tr><td>-em</td><td>lekarz, inżynier</td><td>{lekarzem}, {inżynierem}</td></tr><tr><td>-iem после k, g</td><td>informatyk, Polak</td><td>{informatykiem}, {Polakiem}</td></tr><tr><td>-ą у слов на -a</td><td>nauczycielka, kierowca, Polka</td><td>{nauczycielką}, {kierowcą}, {Polką}</td></tr></table>
-<p>После {to} существительное остаётся в именительном: {To jest lekarz.} — Это врач.</p></section>
-<div class="trap"><h3>Ловушка для русскоговорящих</h3><p>Национальности пишут с большой буквы: {Polak}, {Polka}, {Białorusin}, {Białorusinka}, {Ukrainiec}, {Ukrainka}. А языки и прилагательные — с маленькой: {polski}, {po polsku}.</p><p>{Żyć} — «жить» в смысле «быть живым». Адрес и город — только {mieszkać}: {Mieszkam w Polsce.}</p></div>`,
+th:"",
 d:["Первое занятие на курсах",[["Lektorka","Dzień dobry! Jak się pan nazywa?","Добрый день! Как Вас зовут?"],["Paweł","Dzień dobry. Nazywam się Paweł Sawicki.","Добрый день. Меня зовут Павел Савицкий."],["Lektorka","Skąd pan jest?","Откуда Вы?"],["Paweł","Jestem z Białorusi, ale mieszkam w Polsce.","Я из Беларуси, но живу в Польше."],["Lektorka","Kim pan jest z zawodu?","Кто Вы по профессии?"],["Paweł","Jestem inżynierem. A pani jest z Warszawy?","Я инженер. А Вы из Варшавы?"],["Lektorka","Nie, jestem z Krakowa.","Нет, я из Кракова."],["Paweł","Bardzo mi miło!","Очень приятно!"]]],
 ex:[
 ["Глагол być","Впишите нужную форму.",[
@@ -338,14 +335,7 @@ em:["Чтение: верно или неверно","Прочитайте те�
 v:["mam na imię|меня зовут (имя)","nazywam się|меня зовут (имя и фамилия)","skąd?|откуда?","gdzie?|где?","kim?|кем?","mieszkać|жить, проживать","z zawodu|по профессии","lekarz|врач (мужчина)","lekarka|врач (женщина)","nauczyciel|учитель","nauczycielka|учительница","kierowca|водитель","inżynier|инженер","informatyk|программист, айтишник","Polak|поляк","Polka|полька","mąż|муж","córka|дочь","ale|но","państwo|Вы (к нескольким людям)"]},
 
 {t:"В магазине",g:"После урока Вы сможете купить продукты, спросить цену и сказать, что у Вас есть.",
-th:`<section><h2>«У меня есть» — это mam</h2><p>Глагол {mieć} значит «иметь» и употребляется постоянно: {Mam czas.} — У меня есть время.</p>
-<table><tr><th>Единственное число</th><th>Множественное число</th></tr><tr><td>{mam}</td><td>{mamy}</td></tr><tr><td>{masz}</td><td>{macie}</td></tr><tr><td>on, ona, pan, pani {ma}</td><td>oni, one, państwo {mają}</td></tr></table></section>
-<section><h2>Винительный падеж: что покупаем</h2><p>После {mam}, {kupuję} (покупаю), {lubię} (люблю) и {poproszę} (дайте, пожалуйста) ставим винительный. Меняются в основном слова на -a.</p>
-<table><tr><th>Род</th><th>Было</th><th>Стало</th></tr><tr><td>женский</td><td>mała kawa</td><td>{małą kawę}</td></tr><tr><td>мужской, предмет</td><td>świeży chleb</td><td>{świeży chleb}</td></tr><tr><td>мужской, живое</td><td>mały pies</td><td>{małego psa}</td></tr><tr><td>средний</td><td>zimne mleko</td><td>{zimne mleko}</td></tr></table>
-<p>Запомните пару: у прилагательного -ą, у существительного -ę: {dużą herbatę}, {dobrą zupę}.</p></section>
-<section><h2>Числа</h2><p>0–10: {zero}, {jeden}, {dwa}, {trzy}, {cztery}, {pięć}, {sześć}, {siedem}, {osiem}, {dziewięć}, {dziesięć}.</p><p>11–19: {jedenaście}, {dwanaście}, {trzynaście}, {czternaście}, {piętnaście}, {szesnaście}, {siedemnaście}, {osiemnaście}, {dziewiętnaście}.</p><p>Десятки: {dwadzieścia}, {trzydzieści}, {czterdzieści}, {pięćdziesiąt}, {sześćdziesiąt}, {siedemdziesiąt}, {osiemdziesiąt}, {dziewięćdziesiąt}, {sto}.</p></section>
-<section><h2>Złoty, złote, złotych</h2><table><tr><th>Число</th><th>Форма</th><th>Пример</th></tr><tr><td>1</td><td>złoty</td><td>{jeden złoty}</td></tr><tr><td>кончается на 2, 3, 4</td><td>złote</td><td>{trzy złote}, {dwadzieścia dwa złote}</td></tr><tr><td>остальные, а также 12, 13, 14</td><td>złotych</td><td>{pięć złotych}, {dwanaście złotych}</td></tr></table><p>{Ile to kosztuje?} — Сколько это стоит? {Ile płacę?} — Сколько с меня?</p></section>
-<div class="trap"><h3>Ловушка для русскоговорящих</h3><p>21 — {dwadzieścia jeden złotych}, а не złoty: в отличие от русского «двадцать один рубль», единица в составном числе форму не меняет.</p><p>Ложные друзья: {sklep} — магазин, {owoce} — фрукты, {dywan} — ковёр, {czaszka} — череп. Чашка — это {filiżanka}.</p><p>При отрицании винительный сменяется родительным: {Mam czas}, но {Nie mam czasu}. Подробно — в уроке 9.</p></div>`,
+th:"",
 d:["В пекарне",[["Sprzedawczyni","Dzień dobry, co podać?","Добрый день, что Вам предложить?"],["Klientka","Dzień dobry. Poproszę chleb i dwie bułki.","Добрый день. Хлеб и две булочки, пожалуйста."],["Sprzedawczyni","Coś jeszcze?","Что-нибудь ещё?"],["Klientka","Tak, poproszę kawę z mlekiem.","Да, кофе с молоком, пожалуйста."],["Sprzedawczyni","Małą czy dużą?","Маленький или большой?"],["Klientka","Małą. Ile płacę?","Маленький. Сколько с меня?"],["Sprzedawczyni","Dwadzieścia dwa złote. Kartą czy gotówką?","Двадцать два злотых. Картой или наличными?"],["Klientka","Kartą. Dziękuję.","Картой. Спасибо."],["Sprzedawczyni","Dziękuję, miłego dnia!","Спасибо, хорошего дня!"]]],
 ex:[
 ["Глагол mieć","Впишите нужную форму.",[
@@ -389,6 +379,10 @@ const start=d=>{try{d=d||JSON.parse(localStorage.getItem(KEY))}catch{}if(d&&d.a)
 const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch{}};
 window.claude?.hot?.snapshot?.(()=>S);
 
+/* подробная теория и новые упражнения уроков из th1.js; новые группы только дописываются в конец, чтобы не сбить сохранённые ответы */
+const GL=[[2,18],[1,7,14],[6,17,2],[2,12,13],[14,17],[8,10,11],[7,12],[10,14],[4,17],[15,16]];
+TH1.forEach((x,i)=>{L[i].th=DSL(x.th)+`<section class="more"><h2>Ещё подробнее — в справочнике</h2><ul>${GL[i].map(k=>`<li><a href="#grammar-${k}">${GRAM[k-1].t}</a> — ${GRAM[k-1].s}</li>`).join("")}</ul></section>`;L[i].ex.push(...x.ex)});
+const toc=el=>{const h=[...el.querySelectorAll("h2")];if(h.length>5){const n=document.createElement("details");n.className="toc";n.innerHTML="<summary>Что в этом разделе</summary><ol>"+h.map((x,i)=>`<li><button class="tl" data-h="${i}">${x.textContent}</button></li>`).join("")+"</ol>";el.prepend(n)}};
 const M=s=>s.replace(/\{(.+?)\}/g,'<button class="s" lang="pl">$1</button>');
 const norm=s=>s.toLowerCase().replace(/[.,?!]/g,"").replace(/\s+/g," ").trim();
 const flat=s=>norm(s).replace(/ł/g,"l").normalize("NFD").replace(/[\u0300-\u036f]/g,"");
@@ -423,7 +417,7 @@ let cur=-1,rev=false,open=false,deck=[];
 const sideUp=n=>{if($("sl").firstChild){const y=$("sl").scrollTop;side(n);$("sl").scrollTop=y}};
 const meter=()=>{const[a,b]=score(cur);$("mi").style.width=a/b*100+"%";$("mt").textContent=`Верно ${a} из ${b}`+(pass(cur)?". Урок пройден":"");sideUp(cur)};
 
-const lesson=n=>{const l=L[n];cur=n;$("lt").textContent=`Урок ${n+1}. ${l.t}`;$("lg").textContent=l.g;$("th").innerHTML=M(l.th);
+const lesson=n=>{const l=L[n];cur=n;$("lt").textContent=`Урок ${n+1}. ${l.t}`;$("lg").textContent=l.g;$("th").innerHTML=M(l.th);toc($("th"));
 $("dl").innerHTML=`<h2>Диалог: ${l.d[0].toLowerCase()}</h2><div class="row"><button class="btn main" data-say="${l.d[1].map(r=>r[1]).join("|")}">Прослушать весь</button><button class="btn" id="tr" aria-pressed="false">Показать перевод</button></div><ul class="dlg">${l.d[1].map(r=>`<li><b lang="pl">${r[0]}:</b> ${M("{"+r[1]+"}")}<small hidden>${r[2]}</small></li>`).join("")}</ul>`;
 $("exs").innerHTML=l.ex.map((g,i)=>`<div class="ex"><h3>${g[0]}</h3><p>${g[1]}</p>${passage(g[3])}${g[2].map((x,j)=>slot(`${n}-${i}-${j}`,x)).join("")}</div>`).join("");
 const e=l.em;$("em").innerHTML=`<h2>${e[0]}</h2><p>${M(e[1])}</p>`+passage(e[3])+(e[6]?(PIC[e[6].pic]||"")+`<p class="row"><button class="btn main" data-cd="${e[6].speak}">Начать: ${e[6].speak/60} минуты на ответ</button></p>`:"")+(e[2]?e[2].map((x,j)=>slot(`${n}-e-${j}`,x)).join(""):`<textarea id="essay" lang="pl" aria-label="${e[6]?"Заметки к ответу":"Ваш текст"}"></textarea><p id="wc" class="note"></p><details><summary>Проверить себя</summary><ul>${e[5].map(c=>`<li>${c}</li>`).join("")}</ul><p>Образец: ${e[4].split("\n\n").map(p=>M("{"+p+"}")).join("<br><br>")}</p></details>`);
@@ -500,9 +494,18 @@ document.addEventListener("keydown",e=>{if(e.key==="Escape"&&document.body.class
 $("sl").addEventListener("click",e=>{if(e.target.closest("a"))menu(false)});
 /* список уроков */
 const side=n=>{const d=L.filter((_,i)=>pass(i)).length;$("sn").textContent=`Пройдено ${d} из ${L.length}`;$("sb").style.width=d/L.length*100+"%";
-$("sl").innerHTML=PROG.map((p,h)=>`<h2>${p[0]}. ${p[1]}</h2>`+p[2].map((x,i)=>{const k=OFF[h]+i,ok=pass(k);return`<a href="#lesson-${k+1}" class="${ok?"done":""}" ${k===n?'aria-current="page"':""}${ok?` aria-label="Урок ${k+1}. ${x[0]}, пройден"`:""}><b>${k+1}</b>${x[0]}</a>`}).join("")).join("")};
+$("sl").innerHTML=`<a class="gl" href="#grammar" ${/^#grammar/.test(location.hash)?'aria-current="page"':""}><b>Г</b>Справочник «Грамматика»</a>`+PROG.map((p,h)=>`<h2>${p[0]}. ${p[1]}</h2>`+p[2].map((x,i)=>{const k=OFF[h]+i,ok=pass(k);return`<a href="#lesson-${k+1}" class="${ok?"done":""}" ${k===n?'aria-current="page"':""}${ok?` aria-label="Урок ${k+1}. ${x[0]}, пройден"`:""}><b>${k+1}</b>${x[0]}</a>`}).join("")).join("")};
 const sideTo=()=>{const a=$("sl").querySelector("[aria-current]");if(a)$("sl").scrollTop=a.offsetTop-$("sl").offsetTop-160};
-const route=()=>{const m=/^#lesson-(\d+)$/.exec(location.hash),n=m?m[1]-1:-1,on=!!L[n],x=!!EX[n];if(x)useX(n);syn?.cancel();stopCd();$("home").hidden=on;$("lesson").hidden=!on||x;$("exam").hidden=!x;document.body.classList.toggle("inner",on);menu(false);$("lesson").dataset.tab="th";x?exam():on?lesson(n):home();if(on){side(n);sideTo()}$("cl").scrollTop=$("cr").scrollTop=0;scrollTo(0,0)};
+/* справочник: #grammar — список тем, #grammar-N — тема */
+let ret=null;
+const gram=k=>{const g=GRAM[k-1];$("gh").textContent=g?g.t:"Грамматика";$("gg").textContent=g?g.s[0].toUpperCase()+g.s.slice(1):"Справочник по всем темам: правило, таблица, примеры и частые ошибки. Открывайте, когда нужно вспомнить форму.";
+$("gn").innerHTML=(ret?`<a class="btn" href="${ret.h}">Вернуться к уроку ${ret.h.slice(8)}</a>`:"")+(g?'<a class="btn" href="#grammar">Все темы</a>':"");
+$("gx").innerHTML=g?M(DSL(g.x)):[...new Set(GRAM.map(x=>x.g))].map(n=>`<section><h2>${n}</h2><ul class="gt">${GRAM.map((x,i)=>x.g===n?`<li><a href="#grammar-${i+1}">${x.t}</a><small>${x.s}</small></li>`:"").join("")}</ul></section>`).join("");if(g)toc($("gx"));
+$("ge").innerHTML=g?[[k-1,"Назад"],[k+1,"Дальше"]].filter(x=>GRAM[x[0]-1]).map(x=>`<a class="btn" href="#grammar-${x[0]}">${x[1]}: ${GRAM[x[0]-1].t}</a>`).join(""):""};
+document.addEventListener("click",e=>{const a=e.target.closest("a"),t=e.target.closest("[data-h]");
+if(a&&/^#grammar/.test(a.getAttribute("href"))&&!$("lesson").hidden)ret={h:location.hash,y:scrollY,c:$("cl").scrollTop};
+if(t){const h=t.closest(".th").querySelectorAll("h2")[t.dataset.h];h.scrollIntoView({block:"start"});h.tabIndex=-1;h.focus({preventScroll:true})}});
+const route=()=>{const gm=/^#grammar(?:-(\d+))?$/.exec(location.hash);const m=/^#lesson-(\d+)$/.exec(location.hash),n=m?m[1]-1:-1,on=!!L[n],x=!!EX[n];if(x)useX(n);syn?.cancel();stopCd();$("home").hidden=on||!!gm;$("grammar").hidden=!gm;$("lesson").hidden=!on||x;$("exam").hidden=!x;document.body.classList.toggle("inner",on||!!gm);menu(false);$("lesson").dataset.tab="th";x?exam():on?lesson(n):gm?gram(+gm[1]||0):home();if(on||gm){side(n);sideTo()}$("cl").scrollTop=$("cr").scrollTop=0;scrollTo(0,0);if(ret&&ret.h===location.hash){$("cl").scrollTop=ret.c;scrollTo(0,ret.y)}if(!gm)ret=null};
 let last=null;
 document.addEventListener("focusin",e=>{if(e.target.matches("input,textarea"))last=e.target});
 $("keys").addEventListener("pointerdown",e=>e.preventDefault());
