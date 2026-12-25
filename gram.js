@@ -17,6 +17,7 @@ const GRAM=[
 **Шаг 2. Предлога нет — смотрим на глагол.** {Mam} — что? винительный. {Jestem} — кем? творительный. {Pomagam} — кому? дательный. {Szukam} — чего? родительный.
 **Шаг 3. Есть ли nie?** Тогда винительный превращается в родительный.
 **Шаг 4. Определяем род и последнюю согласную** и берём окончание из таблицы.
+**Шаг 5. Проверяем, не исключение ли это.** Полный список — [[20|исключения по падежам]], а слова вроде {dzień}, {ludzie}, {pieniądze} — [[19|особое склонение]].
 ## Пример рассуждения
 **«Я ищу подругу в большом парке».**
 - szukam — глагол с родительным: koleżanka → {koleżanki}.
@@ -116,6 +117,7 @@ const GRAM=[
 | даты | {piątego maja} — пятого мая |
 | пожелания | {Miłego dnia!}, {Smacznego!}, {Wszystkiego najlepszego!} |
 | предлоги | {do}, {z}, {od}, {bez}, {dla}, {u}, {obok}, {koło}, {podczas}, {zamiast} |
+Весь список глаголов с падежами и предлогами — [[26|управление глаголов]].
 ## Глаголы, которые его требуют
 | Глагол | Пример | В русском |
 | {szukać} — искать | {Szukam mieszkania.} | ищу квартиру |
@@ -483,6 +485,7 @@ const GRAM=[
 | {nieść} | {niosę} | {niesiesz} | {niosą} |
 | {stać} | {stoję} | {stoisz} | {stoją} |
 | {bać się} | {boję się} | {boisz się} | {boją się} |
+Около ста глаголов с тремя формами — в теме [[21|частые глаголы]].
 ## Umieć, móc, znać, wiedzieć
 - {Umiem pływać.} — умею, научился.
 - {Mogę pływać codziennie.} — могу, есть возможность.
@@ -549,6 +552,7 @@ const GRAM=[
 | приставка | {robić} — {zrobić}, {pisać} — {napisać}, {czytać} — {przeczytać}, {gotować} — {ugotować}, {jeść} — {zjeść}, {pić} — {wypić} |
 | суффикс | {kupować} — {kupić}, {dawać} — {dać}, {zaczynać} — {zacząć}, {otwierać} — {otworzyć} |
 | разные слова | {brać} — {wziąć}, {mówić} — {powiedzieć}, {widzieć} — {zobaczyć}, {oglądać} — {obejrzeć} |
+Большой список пар — в теме [[25|видовые пары]].
 ## Слова-подсказки
 | Несовершенный | Совершенный |
 | {codziennie}, {zawsze}, {często}, {długo}, {przez godzinę} | {nagle} — вдруг, {w końcu} — наконец, {już}, {raz}, {w godzinę} — за час |
@@ -631,5 +635,429 @@ const GRAM=[
 | {Proszę} + инфинитив | {Proszę zaczekać.} |
 | {Czy może pan} + инфинитив | {Czy może pan powtórzyć?} |
 | {Czy mógłby pan}, {Czy mogłaby pani} | {Czy mogłaby pani mi pomóc?} |
+`},
+{g:"Исключения и списки",t:"Слова с особым склонением",s:"dzień, tydzień, rok, ręka, imię, ludzie, dzieci, pieniądze",x:`
+## Как пользоваться этой темой
+Здесь собраны существительные, которые нельзя просклонять по общей таблице. Их немного, но они самые частые в речи. Учите не столбец целиком, а формы в готовых сочетаниях, они даны под каждой таблицей.
+## День, неделя, год, месяц
+| Падеж | dzień | dni | tydzień | tygodnie |
+| Mianownik | {dzień} | {dni} | {tydzień} | {tygodnie} |
+| Dopełniacz | {dnia} | {dni} | {tygodnia} | {tygodni} |
+| Celownik | {dniowi} | {dniom} | {tygodniowi} | {tygodniom} |
+| Biernik | {dzień} | {dni} | {tydzień} | {tygodnie} |
+| Narzędnik | {dniem} | {dniami} | {tygodniem} | {tygodniami} |
+| Miejscownik | {dniu} | {dniach} | {tygodniu} | {tygodniach} |
+
+| Падеж | rok | lata | miesiąc | miesiące |
+| Mianownik | {rok} | {lata} | {miesiąc} | {miesiące} |
+| Dopełniacz | {roku} | {lat} | {miesiąca} | {miesięcy} |
+| Celownik | {rokowi} | {latom} | {miesiącowi} | {miesiącom} |
+| Biernik | {rok} | {lata} | {miesiąc} | {miesiące} |
+| Narzędnik | {rokiem} | {latami} | {miesiącem} | {miesiącami} |
+| Miejscownik | {roku} | {latach} | {miesiącu} | {miesiącach} |
+Сочетания: {w ciągu dnia} — в течение дня, {na dniach} — на днях, {w przyszłym tygodniu} — на следующей неделе, {od lat} — много лет, {przed rokiem} — год назад, {co miesiąc} — каждый месяц.
+## Имя и животное: основа длиннее
+| Падеж | imię | imiona | zwierzę | zwierzęta |
+| Mianownik | {imię} | {imiona} | {zwierzę} | {zwierzęta} |
+| Dopełniacz | {imienia} | {imion} | {zwierzęcia} | {zwierząt} |
+| Celownik | {imieniu} | {imionom} | {zwierzęciu} | {zwierzętom} |
+| Biernik | {imię} | {imiona} | {zwierzę} | {zwierzęta} |
+| Narzędnik | {imieniem} | {imionami} | {zwierzęciem} | {zwierzętami} |
+| Miejscownik | {imieniu} | {imionach} | {zwierzęciu} | {zwierzętach} |
+Как {imię}: {ramię} — плечо ({ramiona}). Как {zwierzę}: {dziewczę}, {szczenię} — щенок, {kocię} — котёнок ({kocięta}). Русское сравнение: «имя — имени», «котёнок — котята».
+## Рука, глаз, ухо
+| Падеж | ręka | ręce | oko | oczy | ucho | uszy |
+| Dopełniacz | {ręki} | {rąk} | {oka} | {oczu} | {ucha} | {uszu} |
+| Biernik | {rękę} | {ręce} | {oko} | {oczy} | {ucho} | {uszy} |
+| Narzędnik | {ręką} | {rękami}, {rękoma} | {okiem} | {oczami} | {uchem} | {uszami} |
+| Miejscownik | {ręce}, {ręku} | {rękach} | {oku} | {oczach} | {uchu} | {uszach} |
+Сочетания: {na własne oczy} — своими глазами, {pod ręką} — под рукой, {z drugiej ręki} — из вторых рук, подержанный.
+## Люди, дети, братья, друзья, деньги
+| Падеж | ludzie | dzieci | bracia | przyjaciele | pieniądze |
+| Mianownik | {ludzie} | {dzieci} | {bracia} | {przyjaciele} | {pieniądze} |
+| Dopełniacz | {ludzi} | {dzieci} | {braci} | {przyjaciół} | {pieniędzy} |
+| Celownik | {ludziom} | {dzieciom} | {braciom} | {przyjaciołom} | {pieniądzom} |
+| Biernik | {ludzi} | {dzieci} | {braci} | {przyjaciół} | {pieniądze} |
+| Narzędnik | {ludźmi} | {dziećmi} | {braćmi} | {przyjaciółmi} | {pieniędzmi} |
+| Miejscownik | {ludziach} | {dzieciach} | {braciach} | {przyjaciołach} | {pieniądzach} |
+{Dziecko} в единственном числе обычное: {dziecka}, {dziecku}, {dzieckiem}. {Dzieci} — группа «без мужчин»: {Małe dzieci spały.}
+## Мужчины на -a
+| Падеж | mężczyzna | kolega | mężczyźni | koledzy |
+| Dopełniacz | {mężczyzny} | {kolegi} | {mężczyzn} | {kolegów} |
+| Celownik | {mężczyźnie} | {koledze} | {mężczyznom} | {kolegom} |
+| Biernik | {mężczyznę} | {kolegę} | {mężczyzn} | {kolegów} |
+| Narzędnik | {mężczyzną} | {kolegą} | {mężczyznami} | {kolegami} |
+| Miejscownik | {mężczyźnie} | {koledze} | {mężczyznach} | {kolegach} |
+## Слова, которые не меняются
+{muzeum}, {centrum}, {liceum} — в единственном числе. Всегда: {kakao}, {menu}, {taxi}, {hobby}, {kiwi}. Женские фамилии на согласную: {pani Nowak}, {z panią Nowak}. Но {kino}, {radio}, {euro} ведут себя по-разному: {w kinie}, {w radiu}, а {pięć euro} не меняется.
+`},
+{g:"Исключения и списки",t:"Исключения по падежам: шпаргалка",s:"всё, что надо запомнить, на одной странице",x:`
+## Именительный множественного
+| Правило | Исключения |
+| твёрдая: -y | {oczy}, {uszy}, {ręce}, {dni} |
+| мужчины: -i, -y, -e, -owie | {bracia}, {ludzie}, {księża} — священники |
+| иностранные на твёрдую: -y | с -e: {seanse}, {szanse}, {romanse} |
+| мужчины на -anin | теряют -in: {Rosjanin} — {Rosjanie}, {Amerykanin} — {Amerykanie} |
+| прилагательное {duży} о мужчинах | {duzi}: {duzi chłopcy} |
+## Родительный
+| Правило | Исключения |
+| мужской неживой: -u у веществ и абстракций | -a: {chleba}, {sera}, {języka}, {kościoła}, {nosa}, {buta} |
+| месяцы: -a | {lutego} |
+| польские города: -a | {Sopotu} |
+| множественное мужской: -ów | {ludzi}, {braci}, {przyjaciół}, {gości}, {pieniędzy}, {miesięcy}, {tygodni} |
+| множественное -a, -o: без окончания | {oczu}, {uszu}, {muzeów}, {pań}, {rąk} |
+| жители на -anin | {Rosjan}, {Amerykanów}, {krakowian} |
+## Дательный: -u вместо -owi
+{panu}, {bratu}, {ojcu}, {chłopcu}, {psu}, {kotu}, {księdzu}, {Bogu}, {światu}, {lwu}, {chłopu}. Обратная ловушка — короткие {dzień} и {rok}: они берут -owi, {dniowi}, {rokowi}.
+## Винительный
+| Правило | Исключения |
+| женский: -ę | {panią}; без изменений {noc}, {sól}, {rzecz} |
+| указательное {ta}: ожидается -ą | {tę} |
+| мужской неживой: без изменений | -a: {banana}, {tenisa}, {walca}, {fiata}, {dolara}, {papierosa}, {SMS-a} |
+## Творительный
+Короткое -mi: {ludźmi}, {dziećmi}, {braćmi}, {przyjaciółmi}, {gośćmi}, {pieniędzmi}, {końmi}, {liśćmi}, {księżmi}. Двойные формы: {rękami} и {rękoma}.
+## Предложный
+| Правило | Исключения |
+| твёрдая: -e | {w domu}, {o synu}, {o panu} |
+| множественное: -ach | {w Niemczech}, {we Włoszech}, {na Węgrzech} |
+| -um не меняется | во множественном меняется: {w muzeach} |
+## Звательный
+{Panie!}, {Boże!}, {synu!}, {ojcze!}, {chłopcze!}, {księże!}, {mamo!}, {tato!}, {kolego!}.
+## Прилагательные и наречия
+| Слово | Сравнение |
+| {dobry}, {dobrze} | {lepszy}, {lepiej} |
+| {zły}, {źle} | {gorszy}, {gorzej} |
+| {duży}, {dużo} | {większy}, {więcej} |
+| {mały}, {mało} | {mniejszy}, {mniej} |
+| {lekki} — лёгкий, {lekko} | {lżejszy}, {lżej} |
+| {wysoki}, {niski} | {wyższy}, {niższy} |
+| {bliski}, {daleki} | {bliższy}, {dalszy} |
+| {krótki}, {długi} | {krótszy}, {dłuższy} |
+| {wąski} — узкий, {szeroki} — широкий | {węższy}, {szerszy} |
+| {gorący} | {gorętszy}, {bardziej gorący} |
+Только с {bardziej}: {chory}, {zmęczony}, {zajęty}, {słony} — солёный, {mokry} — мокрый, {interesujący}: {Jestem bardziej zmęczony niż wczoraj.}
+## Глаголы, которые надо знать наизусть
+Настоящее время: {jestem}, {mam}, {wiem}, {jem}, {idę}, {jadę}, {mogę}, {biorę}, {śpię}, {stoję}, {boję się}. Прошедшее: {szedł}, {jadł}, {mógł}, {wziął}, {znalazł}, {usiadł}, {niósł}. Все формы — в теме [[21|частые глаголы]].
+`},
+{g:"Исключения и списки",t:"Частые глаголы: три формы, по которым видно всё",s:"около ста глаголов: я, ты, они",x:`
+## Как читать список
+Для каждого глагола даны «я», «ты» и «они». Этого достаточно: «он» — это «ты» без последних -sz, «мы» — «он» и -my, «вы» — «он» и -cie. Проверьте: {płacisz} → {płaci}, {płacimy}, {płacicie}.
+## Тип -m, -sz: без чередований
+Эти глаголы надёжны, учить у них нечего, кроме значения.
+| Инфинитив | Я, ты, они |
+| {czytać} — читать | {czytam}, {czytasz}, {czytają} |
+| {biegać} — бегать | {biegam}, {biegasz}, {biegają} |
+| {czekać} — ждать | {czekam}, {czekasz}, {czekają} |
+| {kochać} — любить | {kocham}, {kochasz}, {kochają} |
+| {odpoczywać} — отдыхать | {odpoczywam}, {odpoczywasz}, {odpoczywają} |
+| {odpowiadać} — отвечать | {odpowiadam}, {odpowiadasz}, {odpowiadają} |
+| {otwierać} — открывать | {otwieram}, {otwierasz}, {otwierają} |
+| {zamykać} — закрывать | {zamykam}, {zamykasz}, {zamykają} |
+| {pamiętać} — помнить | {pamiętam}, {pamiętasz}, {pamiętają} |
+| {pomagać} — помогать | {pomagam}, {pomagasz}, {pomagają} |
+| {rozmawiać} — разговаривать | {rozmawiam}, {rozmawiasz}, {rozmawiają} |
+| {sprzątać} — убирать | {sprzątam}, {sprzątasz}, {sprzątają} |
+| {ubierać się} — одеваться | {ubieram się}, {ubierasz się}, {ubierają się} |
+| {zaczynać} — начинать | {zaczynam}, {zaczynasz}, {zaczynają} |
+| {zamawiać} — заказывать | {zamawiam}, {zamawiasz}, {zamawiają} |
+| {rozumieć} — понимать | {rozumiem}, {rozumiesz}, {rozumieją} |
+| {umieć} — уметь | {umiem}, {umiesz}, {umieją} |
+## Тип -ę, -isz, -ysz
+| Инфинитив | Я, ты, они |
+| {lubić} — любить | {lubię}, {lubisz}, {lubią} |
+| {mówić} — говорить | {mówię}, {mówisz}, {mówią} |
+| {dzwonić} — звонить | {dzwonię}, {dzwonisz}, {dzwonią} |
+| {myśleć} — думать | {myślę}, {myślisz}, {myślą} |
+| {woleć} — предпочитать | {wolę}, {wolisz}, {wolą} |
+| {uczyć się} — учиться | {uczę się}, {uczysz się}, {uczą się} |
+| {tańczyć} — танцевать | {tańczę}, {tańczysz}, {tańczą} |
+| {kończyć} — заканчивать | {kończę}, {kończysz}, {kończą} |
+| {liczyć} — считать | {liczę}, {liczysz}, {liczą} |
+| {słyszeć} — слышать | {słyszę}, {słyszysz}, {słyszą} |
+| {patrzeć} — смотреть | {patrzę}, {patrzysz}, {patrzą} |
+| {leżeć} — лежать | {leżę}, {leżysz}, {leżą} |
+| {marzyć} — мечтать | {marzę}, {marzysz}, {marzą} |
+С чередованием:
+
+| Инфинитив | Я, ты, они |
+| {prosić} — просить | {proszę}, {prosisz}, {proszą} |
+| {nosić} — носить | {noszę}, {nosisz}, {noszą} |
+| {płacić} — платить | {płacę}, {płacisz}, {płacą} |
+| {lecieć} — лететь | {lecę}, {lecisz}, {lecą} |
+| {chodzić} — ходить | {chodzę}, {chodzisz}, {chodzą} |
+| {budzić się} — просыпаться | {budzę się}, {budzisz się}, {budzą się} |
+| {siedzieć} — сидеть | {siedzę}, {siedzisz}, {siedzą} |
+| {widzieć} — видеть | {widzę}, {widzisz}, {widzą} |
+| {jeździć} — ездить | {jeżdżę}, {jeździsz}, {jeżdżą} |
+| {czyścić} — чистить | {czyszczę}, {czyścisz}, {czyszczą} |
+| {wozić} — возить | {wożę}, {wozisz}, {wożą} |
+| {musieć} — быть должным | {muszę}, {musisz}, {muszą} |
+| {stać} — стоять | {stoję}, {stoisz}, {stoją} |
+| {bać się} — бояться | {boję się}, {boisz się}, {boją się} |
+| {spać} — спать | {śpię}, {śpisz}, {śpią} |
+## Тип -ę, -esz: правильные подгруппы
+| Подгруппа | Примеры |
+| -ować → -uję | {pracuję}, {kupuję}, {gotuję}, {dziękuję}, {kosztuje}, {próbuję}, {studiuję}, {żartuję} — шучу |
+| -awać → -aję | {daję}, {wstaję}, {sprzedaję} — продаю, {dostaję} — получаю |
+| короткие -ić, -yć, -uć → -ję | {piję}, {myję}, {żyję}, {biję}, {szyję} — шью, {czuję} — чувствую |
+| -ywać, -iwać → -uję | {pokazywać} — {pokazuję}, {obiecywać} — {obiecuję}, обещаю |
+| -nąć → -nę | {płynę}, {ciągnę} — тяну |
+Исключение из четвёртой строки: {pływać} — {pływam}, {odpoczywać} — {odpoczywam}, {używać} — {używam}.
+## Тип -ę, -esz: учить каждый
+| Инфинитив | Я, ты, они |
+| {pisać} — писать | {piszę}, {piszesz}, {piszą} |
+| {płakać} — плакать | {płaczę}, {płaczesz}, {płaczą} |
+| {szukać} — искать (для сравнения: без чередования) | {szukam}, {szukasz}, {szukają} |
+| {brać} — брать | {biorę}, {bierzesz}, {biorą} |
+| {iść} — идти | {idę}, {idziesz}, {idą} |
+| {jechać} — ехать | {jadę}, {jedziesz}, {jadą} |
+| {biec} — бежать | {biegnę}, {biegniesz}, {biegną} |
+| {nieść} — нести | {niosę}, {niesiesz}, {niosą} |
+| {wieźć} — везти | {wiozę}, {wieziesz}, {wiozą} |
+| {kłaść} — класть | {kładę}, {kładziesz}, {kładą} |
+| {kraść} — красть | {kradnę}, {kradniesz}, {kradną} |
+| {móc} — мочь | {mogę}, {możesz}, {mogą} |
+| {piec} — печь | {piekę}, {pieczesz}, {pieką} |
+| {chcieć} — хотеть | {chcę}, {chcesz}, {chcą} |
+| {śmiać się} — смеяться | {śmieję się}, {śmiejesz się}, {śmieją się} |
+| {kąpać się} — купаться | {kąpię się}, {kąpiesz się}, {kąpią się} |
+| {rosnąć} — расти | {rosnę}, {rośniesz}, {rosną} |
+## Совсем особые
+| Инфинитив | Я | Ты | Он | Мы | Вы | Они |
+| {być} | {jestem} | {jesteś} | {jest} | {jesteśmy} | {jesteście} | {są} |
+| {mieć} | {mam} | {masz} | {ma} | {mamy} | {macie} | {mają} |
+| {jeść} | {jem} | {jesz} | {je} | {jemy} | {jecie} | {jedzą} |
+| {wiedzieć} | {wiem} | {wiesz} | {wie} | {wiemy} | {wiecie} | {wiedzą} |
+Совершенные с теми же окончаниями, но в значении будущего: {dać} — {dam}, {dasz}, {dadzą}; {powiedzieć} — {powiem}, {powiesz}, {powiedzą}; {wziąć} — {wezmę}, {weźmiesz}, {wezmą}; {zacząć} — {zacznę}, {zaczniesz}, {zaczną}; {znaleźć} — {znajdę}, {znajdziesz}, {znajdą}.
+`},
+{g:"Глаголы",t:"Глаголы движения и приставки",s:"iść, chodzić, pójść; wyjść, wejść, przyjść",x:`
+## Три глагола на одно движение
+| Сейчас, один раз | Регулярно | Результат, план |
+| {iść}: {idę} | {chodzić}: {chodzę} | {pójść}: {pójdę}, {poszedłem} |
+| {jechać}: {jadę} | {jeździć}: {jeżdżę} | {pojechać}: {pojadę}, {pojechałem} |
+| {lecieć}: {lecę} | {latać}: {latam} | {polecieć}: {polecę}, {poleciałem} |
+| {płynąć}: {płynę} | {pływać}: {pływam} | {popłynąć}: {popłynę}, {popłynąłem} |
+| {biec}: {biegnę} | {biegać}: {biegam} | {pobiec}: {pobiegnę}, {pobiegłem} |
+- {Idę do sklepu.} — Иду в магазин, сейчас или вот-вот.
+- {Chodzę na basen dwa razy w tygodniu.} — Хожу в бассейн два раза в неделю.
+- {Pójdę jutro do banku.} — Завтра схожу в банк.
+Движение без цели — тоже «регулярный» глагол: {Dzieci biegają po parku.} — Дети бегают по парку. {Chodzimy po mieście.} — Ходим по городу.
+## Приставки: почти как в русском
+| Приставка | Значение | Регулярно | Один раз |
+| {w-} | внутрь | {wchodzić} | {wejść} — войти |
+| {wy-} | наружу | {wychodzić} | {wyjść} — выйти |
+| {przy-} | прибытие | {przychodzić} | {przyjść} — прийти |
+| {od-} | удаление | {odchodzić} | {odejść} — отойти, уйти |
+| {do-} | до цели | {dochodzić} | {dojść} — дойти |
+| {prze-} | через | {przechodzić} | {przejść} — перейти |
+| {pod-} | близко к | {podchodzić} | {podejść} — подойти |
+| {ob-} | вокруг | {obchodzić} | {obejść} — обойти |
+| {z-}, {s-} | вниз | {schodzić} | {zejść} — спуститься |
+| {roz-} | в стороны | {rozchodzić się} | {rozejść się} — разойтись |
+## Спряжение: i превращается в j
+После приставки i глагола iść становится j: {wyjdę}, {wyjdziesz}, {wyjdzie}, {wyjdziemy}, {wyjdziecie}, {wyjdą}. Так же {przyjdę}, {wejdę}, {dojdę}, {przejdę}.
+| Прошедшее | Он | Она | Они |
+| {wyjść} | {wyszedł} | {wyszła} | {wyszli} |
+| {przyjść} | {przyszedł} | {przyszła} | {przyszli} |
+| {wejść} | {wszedł} | {weszła} | {weszli} |
+| {zejść} | {zszedł} | {zeszła} | {zeszli} |
+| {odejść} | {odszedł} | {odeszła} | {odeszli} |
+| {podejść} | {podszedł} | {podeszła} | {podeszli} |
+Приставка на согласную получает e в женском роде и во множественном: {wszedł}, но {weszła}.
+## На транспорте
+{wyjechać} — выехать, {przyjechać} — приехать, {odjechać} — отъехать, {dojechać} — доехать, {przejechać} — проехать. Регулярно: {wyjeżdżać}, {przyjeżdżać}, {odjeżdżać}: {O której odjeżdża pociąg?} — Во сколько отправляется поезд?
+## С каким предлогом
+| Глагол | Пример |
+| {wejść do} + родительный | {Wejdź do pokoju.} — Войди в комнату. |
+| {wyjść z} + родительный | {Wychodzę z domu o ósmej.} |
+| {przejść przez} + винительный | {Przejdź przez ulicę.} — Перейди улицу. |
+| {dojść do} + родительный | {Jak dojść do rynku?} |
+| {podejść do} + родительный | {Podejdź do okna.} |
+| {zejść po schodach} | спуститься по лестнице |
+!! Типичные ошибки
+{Przychodzić} — приходить, а {przechodzić} — переходить. Одна буква меняет смысл.
+{Wychodzi na to, że…} — выходит, что…; {Nie wychodzi mi.} — У меня не получается.
+`},
+{g:"Глаголы",t:"Повелительное наклонение",s:"zrób, chodź, niech pan usiądzie, proszę usiąść",x:`
+## Три способа попросить
+| Способ | Кому | Пример |
+| {proszę} + инфинитив | незнакомым, вежливо | {Proszę usiąść.} — Садитесь. |
+| {niech pan}, {niech pani} + форма «он» | незнакомым, мягче или с советом | {Niech pan usiądzie.} |
+| повелительная форма | на «ты» | {Usiądź!} — Сядь! |
+## Как образовать форму «ты»
+**Типы -ę, -esz и -ę, -isz:** возьмите «ты» и отбросьте -esz, -isz, -ysz.
+| Ты | Приказ | Что меняется |
+| {piszesz} | {pisz!} | ничего |
+| {idziesz} | {idź!} | dzi → dź |
+| {mówisz} | {mów!} | ничего |
+| {robisz} | {rób!} | o → ó |
+| {stoisz} | {stój!} | o → ó, i → j |
+| {płacisz} | {płać!} | ci → ć |
+| {prosisz} | {proś!} | si → ś |
+| {chodzisz} | {chodź!} — иди сюда | dzi → dź |
+| {kupisz} | {kup!} | ничего |
+**Тип -m, -sz:** возьмите «они» и отбросьте -ą: {czytają} → {czytaj!}, {czekają} → {czekaj!}, {słuchają} → {słuchaj!}
+**Трудное стечение согласных** требует -ij или -yj: {zamkniesz} → {zamknij!}, {zapomnisz} → {zapomnij!}, {śpisz} → {śpij!}
+## Мы, вы, они
+| Кто | Как | Примеры |
+| мы: «давайте» | + {-my} | {chodźmy!} — пойдём!, {zróbmy to!} |
+| вы (на «ты») | + {-cie} | {chodźcie!}, {czekajcie!}, {siadajcie!} |
+| он, она, они | {niech} + настоящее или будущее | {Niech Marek zadzwoni.} — Пусть Марек позвонит. |
+| вежливо о многих | {niech państwo} | {Niech państwo wejdą.} — Входите. |
+## Исключения
+| Инфинитив | Ты | Вы |
+| {być} | {bądź!} | {bądźcie!} |
+| {mieć} | {miej!} | {miejcie!} |
+| {wziąć} | {weź!} | {weźcie!} |
+| {dać} | {daj!} | {dajcie!} |
+| {dawać} | {dawaj!} | {dawajcie!} |
+| {jeść}, {zjeść} | {jedz!}, {zjedz!} | {jedzcie!} |
+| {powiedzieć} | {powiedz!} | {powiedzcie!} |
+| {otworzyć} | {otwórz!} | {otwórzcie!} |
+| {jechać} | {jedź!} | {jedźcie!} |
+| {wstać} | {wstań!} | {wstańcie!} |
+| {pomóc} | {pomóż!} | {pomóżcie!} |
+## Просьба и запрет: вид меняется
+Просят совершенным глаголом, запрещают несовершенным, как в русском «сделай — не делай».
+- {Zrób to!} — {Nie rób tego!}
+- {Otwórz okno!} — {Nie otwieraj okna!}
+- {Kup chleb!} — {Nie kupuj chleba!} После nie — родительный.
+!! Типичные ошибки
+{Idź!} — «иди отсюда, туда», {chodź!} — «иди сюда, со мной». «Пойдём» — {chodźmy}.
+Повелительная форма незнакомому звучит грубо. Говорите {proszę} и инфинитив или {Czy może pan…}
+`},
+{g:"Глаголы",t:"Условное наклонение: бы",s:"chciałbym, mogłaby pani, gdybym",x:`
+## Зачем оно нужно
+Для вежливой просьбы, желания и для «если бы». Русское «бы» стоит отдельно, а польское {by} приклеивается к глаголу и получает окончание лица.
+= Форма «он» или «она» прошедшего времени + bym, byś, by, byśmy, byście, by.
+| Кто | Мужчина | Женщина |
+| ja | {chciałbym} | {chciałabym} |
+| ty | {chciałbyś} | {chciałabyś} |
+| on, ona | {chciałby} | {chciałaby} |
+| my | {chcielibyśmy} | {chciałybyśmy} |
+| wy | {chcielibyście} | {chciałybyście} |
+| oni, one | {chcieliby} | {chciałyby} |
+Так же {móc}: {mógłbym}, {mogłabym}, {moglibyśmy}; {być}: {byłbym}, {byłabym}, {bylibyśmy}.
+## Вежливые просьбы
+- {Chciałbym zarezerwować stolik.} — Я хотел бы забронировать столик.
+- {Czy mógłby mi pan pomóc?} — Не могли бы Вы мне помочь? (мужчине)
+- {Czy mogłaby pani powtórzyć?} — Не могли бы Вы повторить? (женщине)
+- {Czy mogliby państwo zaczekać?} — Не могли бы вы подождать?
+Обратите внимание: форма зависит от пола того, кого просят, а в {chciałbym} — от пола говорящего.
+## Если бы
+{Gdyby} — «если бы». Окончание лица переходит на него, а глагол стоит в форме на -ł.
+- {Gdybym miał czas, pojechałbym nad morze.} — Если бы у меня было время, я поехал бы на море.
+- {Gdybyś zadzwoniła, przyszedłbym.} — Если бы ты позвонила, я бы пришёл.
+Реальное условие — {jeśli} и обычное время: {Jeśli będę miał czas, pojadę nad morze.} — Если у меня будет время, поеду на море.
+## Когда by пишется отдельно
+| Случай | Пример |
+| перед глаголом | {Chętnie bym odpoczął.} — Я бы с удовольствием отдохнул. |
+| {można}, {trzeba}, {warto} | {można by}, {trzeba by}, {warto by} |
+Ударение частица {by} не сдвигает: {zrobiłbym} — «зро́билбым», {chcielibyśmy} — «хче́либышьмы».
+## Чтобы
+{Żeby} тоже содержит by и берёт окончания: {Chcę, żebyś przyszedł.} — Хочу, чтобы ты пришёл. {Proszę, żeby pan zaczekał.} Если подлежащее одно, достаточно инфинитива: {Uczę się, żeby zdać egzamin.} — Учусь, чтобы сдать экзамен.
+`},
+{g:"Исключения и списки",t:"Видовые пары: частые глаголы списком",s:"robić — zrobić, brać — wziąć",x:`
+## С приставкой
+| Несовершенный — совершенный | Перевод |
+| {robić} — {zrobić} | делать, сделать |
+| {pisać} — {napisać} | писать, написать |
+| {czytać} — {przeczytać} | читать, прочитать |
+| {jeść} — {zjeść} | есть, съесть |
+| {pić} — {wypić} | пить, выпить |
+| {gotować} — {ugotować} | готовить, приготовить |
+| {czekać} — {poczekać}, {zaczekać} | ждать, подождать |
+| {dzwonić} — {zadzwonić} | звонить, позвонить |
+| {płacić} — {zapłacić} | платить, заплатить |
+| {prosić} — {poprosić} | просить, попросить |
+| {pytać} — {zapytać}, {spytać} | спрашивать, спросить |
+| {dziękować} — {podziękować} | благодарить, поблагодарить |
+| {uczyć się} — {nauczyć się} | учиться, научиться |
+| {kończyć} — {skończyć} | заканчивать, закончить |
+| {rozumieć} — {zrozumieć} | понимать, понять |
+| {myć} — {umyć} | мыть, вымыть |
+| {sprzątać} — {posprzątać} | убирать, убрать |
+| {iść} — {pójść}, {jechać} — {pojechać} | идти, пойти; ехать, поехать |
+Приставка часто не та, что в русском: «на-писать» — {napisać}, но «при-готовить» — {ugotować}, «по-звонить» — {zadzwonić}.
+## С другим суффиксом
+| Несовершенный — совершенный | Перевод |
+| {kupować} — {kupić} | покупать, купить |
+| {dawać} — {dać} | давать, дать |
+| {wstawać} — {wstać} | вставать, встать |
+| {sprzedawać} — {sprzedać} | продавать, продать |
+| {wracać} — {wrócić} | возвращаться, вернуться |
+| {otwierać} — {otworzyć} | открывать, открыть |
+| {zamykać} — {zamknąć} | закрывать, закрыть |
+| {zaczynać} — {zacząć} | начинать, начать |
+| {pomagać} — {pomóc} | помогать, помочь |
+| {spotykać} — {spotkać} | встречать, встретить |
+| {zamawiać} — {zamówić} | заказывать, заказать |
+| {zapraszać} — {zaprosić} | приглашать, пригласить |
+| {powtarzać} — {powtórzyć} | повторять, повторить |
+| {odpoczywać} — {odpocząć} | отдыхать, отдохнуть |
+| {zapominać} — {zapomnieć} | забывать, забыть |
+| {odpowiadać} — {odpowiedzieć} | отвечать, ответить |
+## Совсем разные слова: исключения
+| Несовершенный — совершенный | Перевод |
+| {brać} — {wziąć} | брать, взять |
+| {mówić} — {powiedzieć} | говорить, сказать |
+| {widzieć} — {zobaczyć} | видеть, увидеть |
+| {oglądać} — {obejrzeć} | смотреть, посмотреть |
+| {kłaść} — {położyć} | класть, положить |
+| {znajdować} — {znaleźć} | находить, найти |
+| {siadać} — {usiąść} | садиться, сесть |
+## Только несовершенные
+{być}, {mieć}, {móc}, {musieć}, {woleć}, {wiedzieć}, {znać}, {mieszkać}, {pracować}, {studiować}, {żyć}. Их будущее — всегда с {będę}: {będę pracować}, {będę wiedział}, {będę musiała}.
+С {móc}, {musieć}, {chcieć}, {umieć}, {woleć} в будущем берут только форму на -ł: {będę mógł}, а не «będę móc».
+`},
+{g:"Исключения и списки",t:"Управление глаголов: какой падеж после чего",s:"szukać czego, czekać na co, pomagać komu",x:`
+## Зачем нужен этот список
+Глагол сам выбирает падеж и предлог. Половина ошибок русскоговорящих — перенос русского управления в польский. Учите глагол вместе с маленьким вопросом: {szukać czego?}, {czekać na co?}
+## Глагол и его падеж
+| По-польски | Пример | По-русски |
+| {słuchać} + родительный | {Słucham muzyki.} | слушать что |
+| {szukać} + родительный | {Szukam pracy.} | искать что |
+| {używać} + родительный | {Używam komputera.} | пользоваться чем |
+| {potrzebować} + родительный | {Potrzebuję czasu.} | нужно что |
+| {uczyć się} + родительный | {Uczę się polskiego.} | учить что |
+| {zapomnieć} + родительный или {o} + предложный | {Zapomniałem telefonu.}, {Zapomniałem o spotkaniu.} | забыть что, о чём |
+| {czekać na} + винительный | {Czekam na żonę.} | ждать кого |
+| {dzwonić do} + родительный | {Dzwonię do mamy.} | звонить кому |
+| {pisać do} + родительный | {Piszę do brata.} | писать кому |
+| {prosić o} + винительный | {Proszę o pomoc.} | просить что |
+| {pytać o} + винительный | {Pytam o drogę.} | спрашивать что |
+| {dziękować za} + винительный | {Dziękuję za prezent.} | благодарить за что |
+| {dziękować} + дательный | {Dziękuję panu.} | благодарить кого |
+| {przeszkadzać} + дательный | {Nie przeszkadzaj mi.} | мешать кому |
+| {uczyć} + родительный | {Uczę dzieci matematyki.} | учить кого чему |
+| {gratulować} + дательный и родительный | {Gratuluję panu sukcesu!} | поздравлять кого с чем |
+| {tęsknić za} + творительный | {Tęsknię za domem.} | скучать по чему |
+| {śmiać się z} + родительный | {Z czego się śmiejesz?} | смеяться над чем |
+| {chorować na} + винительный | {Choruję na grypę.} | болеть чем |
+| {grać w} + винительный | {Gramy w karty.} | играть во что |
+| {grać na} + предложный | {Gram na gitarze.} | играть на чём |
+| {interesować się} + творительный | {Interesuję się sztuką.} | интересоваться чем |
+| {zakochać się w} + предложный | {Zakochał się w Annie.} | влюбиться в кого |
+| {wierzyć w} + винительный | {Wierzę w ciebie.} | верить в кого |
+| {należeć do} + родительный | {Ten dom należy do mnie.} | принадлежать кому |
+| {zależeć od} + родительный | {To zależy od pogody.} | зависеть от чего |
+| {opiekować się} + творительный | {Opiekuję się synem.} | заботиться о ком |
+| {myśleć o} + предложный | {Myślę o wakacjach.} | думать о чём |
+| {marzyć o} + предложный | {Marzę o urlopie.} | мечтать о чём |
+| {bać się} + родительный | {Boję się burzy.} | бояться чего |
+## Дательный: кому
+{pomagać} — помогать, {dawać} — давать, {pożyczać} — одалживать, {pokazywać} — показывать, {ufać} — доверять, {wierzyć} — верить, {życzyć} — желать, {wybaczać} — прощать, {zazdrościć} — завидовать, {podobać się} — нравиться.
+- {Zazdroszczę ci!} — Завидую тебе! {Wybacz mi.} — Прости меня.
+- {Pokaż mi zdjęcie.} — Покажи мне фотографию.
+## Прилагательные тоже управляют
+| По-польски | По-русски |
+| {zadowolony z pracy} | довольный работой |
+| {dumny z syna} | гордый за сына, гордится сыном |
+| {zmęczony pracą} | уставший от работы |
+| {podobny do ojca} | похож на отца |
+| {zły na brata} | сердитый на брата |
+| {chory na grypę} | болен гриппом |
+| {gotowy do drogi} | готов в дорогу |
+| {ciekawy świata} | любопытный, интересуется миром |
 `}
 ];

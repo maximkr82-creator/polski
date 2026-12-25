@@ -89,6 +89,40 @@ const TH1=[
 - {Dziękuję} — спасибо. {Dziękuję bardzo.} — большое спасибо.
 - {Przepraszam} — извините: и когда толкнули кого-то, и когда хотите спросить.
 - {Nie rozumiem. Proszę powtórzyć.} — Не понимаю. Повторите, пожалуйста.
+## Как продиктовать имя и фамилию
+В банке и у врача Вас попросят: {Proszę przeliterować.} — Продиктуйте по буквам. Названия букв стоит выучить сразу.
+| Буквы | Как называются |
+| A, B, C, D, E, F | {a}, {be}, {ce}, {de}, {e}, {ef} |
+| G, H, I, J, K, L | {gie}, {ha}, {i}, {jot}, {ka}, {el} |
+| Ł, M, N, O, P, R | {eł}, {em}, {en}, {o}, {pe}, {er} |
+| S, T, U, W, Y, Z | {es}, {te}, {u}, {wu}, {igrek}, {zet} |
+| Ć, Ń, Ó, Ś, Ż, Ź | {cie}, {eń}, {o kreskowane}, {eś}, {żet}, {ziet} |
+Буквы ą и ę называют так же, как произносят: носовые «о» и «э». Q, V и X встречаются только в иностранных словах: {ku}, {fał}, {iks}.
+## Слова, которые читаются не по правилам
+| Слово | Как звучит | В чём особенность |
+| {jabłko} — яблоко | «япко» | ł между согласными не слышно |
+| {sześćset} — 600 | «шэйсэт» | группа согласных упрощается |
+| {pięćdziesiąt} — 50 | «пеньджешёнт» | ć сливается с dź |
+| {zmarznąć} — замёрзнуть | «зма́р-знонть» | r и z читаются раздельно: это не rz |
+| {nadzwyczajny} — чрезвычайный | «над-звычайны» | d и z раздельно: nad — приставка |
+| {w ogóle} — вообще | «вогу́ле», «во́гуле» | пишется раздельно, звучит как одно слово |
+## Предлог сливается со словом
+{w} и {z} не образуют слога и читаются вместе со следующим словом. Перед глухой они оглушаются: {w Polsce} — «фпо́льсцэ», {z Polski} — «спо́льски». Перед звонкой нет: {w domu} — «вдо́му», {z domu} — «здо́му».
+## Ударение: слова-исключения
+| Группа | Примеры |
+| на -yka, -ika | {muzyka}, {fizyka}, {matematyka}, {gramatyka}, {polityka}, {Ameryka} |
+| отдельные слова | {uniwersytet}, {opera}, {rzeczpospolita} |
+| прошедшее время «мы, вы» | {byliśmy}, {robiliście} |
+| сотни на -sta, -set | {czterysta}, {siedemset}, {osiemset} |
+Во всех этих словах ударение на третьем слоге от конца. Остальные слова подчиняются общему правилу, в том числе похожие на русские: {telefon} — «тэле́фон», {adres} — «а́дрэс», {dokument} — «доку́мэнт».
+## Готовые фразы на каждый день
+| Когда | Что говорят |
+| перед едой | {Smacznego!} — Приятного аппетита! |
+| кто-то чихнул, тост | {Na zdrowie!} — Будьте здоровы! |
+| день рождения | {Wszystkiego najlepszego!}, {Sto lat!} |
+| кто-то уезжает | {Szczęśliwej podróży!} — Счастливого пути! |
+| извинились перед Вами | {Nic nie szkodzi.} — Ничего страшного. |
+| поблагодарили Вас | {Nie ma za co.} — Не за что. |
 !! Ловушка для русскоговорящих
 Не обращайтесь к одному незнакомому человеку на {wy}: так говорят с несколькими людьми, с кем Вы на «ты». Вежливое русское «Вы» — это {pan} или {pani}.
 Не смягчайте согласные перед e: {ten} — «тэн», а не «тен».
@@ -192,6 +226,47 @@ XA("Чтобы окликнуть женщину: Proszę ___!","Proszę pani �
 ## Соберём рассказ о себе
 {Dzień dobry. Nazywam się Paweł Sawicki. Jestem z Białorusi, ale teraz mieszkam w Polsce, w Krakowie. Jestem inżynierem. Moja żona jest nauczycielką.}
 Проверьте себя по цепочке: имя — именительный; откуда — z и родительный; где — w и предложный; кем — творительный без предлога.
+## Страны во множественном числе: их надо запомнить
+Несколько названий стран по-польски стоят во множественном числе, как русские «Афины». Поэтому и формы у них особые.
+| Страна | Skąd? Откуда? | Gdzie? Где? |
+| {Niemcy} — Германия | {z Niemiec} | {w Niemczech} |
+| {Włochy} — Италия | {z Włoch} | {we Włoszech} |
+| {Węgry} — Венгрия | {z Węgier} | {na Węgrzech} |
+| {Czechy} — Чехия | {z Czech} | {w Czechach} |
+| {Chiny} — Китай | {z Chin} | {w Chinach} |
+| {Stany Zjednoczone} — США | {ze Stanów Zjednoczonych} | {w Stanach Zjednoczonych} |
+Глагол при них тоже во множественном: {Niemcy są dużym krajem.} — Германия — большая страна.
+## Национальности: мужчина, женщина, творительный
+| Страна | Он | Она | Jestem… (он) |
+| Rosja | {Rosjanin} | {Rosjanka} | {Rosjaninem} |
+| Niemcy | {Niemiec} | {Niemka} | {Niemcem} |
+| Ukraina | {Ukrainiec} | {Ukrainka} | {Ukraińcem} |
+| Włochy | {Włoch} | {Włoszka} | {Włochem} |
+| Francja | {Francuz} | {Francuzka} | {Francuzem} |
+| Czechy | {Czech} | {Czeszka} | {Czechem} |
+| Litwa | {Litwin} | {Litwinka} | {Litwinem} |
+| Kazachstan | {Kazach} | {Kazaszka} | {Kazachem} |
+Женская форма в творительном всегда на -ą: {Rosjanką}, {Niemką}. В словах на **-ec** гласная выпадает: Niem**ie**c → {Niemcem}, а в Ukrainiec вдобавок появляется ń: {Ukraińcem}.
+## Профессии-исключения
+- **Мужчины на -a:** {kierowca}, {dentysta}, {turysta}, {artysta}, {poeta}, {sprzedawca} — продавец, {doradca} — консультант. Творительный -ą: {Jestem sprzedawcą.}
+- **Профессии-прилагательные:** {księgowy} — бухгалтер, {księgowa}. Меняются как прилагательные: {Jestem księgowym.}, {Jestem księgową.}
+- **Женщины на -yni:** {sprzedawczyni} — продавщица, {wykładowczyni} — преподавательница: {Ona jest sprzedawczynią.}
+- **Одна форма для всех в разговоре:** {inżynier}, {psycholog}, {architekt}. О женщине скажут {Ona jest inżynierem} или {Ona jest inżynierką}: новые женские формы всё употребительнее, верны обе.
+Стать кем-то — глагол {zostać}, тоже с творительным: {Chcę zostać nauczycielem.} — Хочу стать учителем.
+## Кто Вы кроме профессии
+| Кто? | Jestem… |
+| мужчина, женщина | {Jestem mężczyzną.}, {Jestem kobietą.} |
+| муж, жена | {Jestem mężem Anny.}, {Jestem żoną Marka.} |
+| отец, мать | {Jestem ojcem.}, {Jestem matką.} |
+| друг, подруга | {Jestem dobrym kolegą.}, {Jestem dobrą koleżanką.} |
+| пенсионер | {Jestem emerytem.}, {Jestem emerytką.} |
+В {ojciec} e выпадает: {ojcem}. В {mąż} ą переходит в ę: {mężem}.
+## Ещё глаголы на -am
+{pytać} — спрашивать, {słuchać} — слушать, {czekać} — ждать, {szukać} — искать, {kochać} — любить, {wracać} — возвращаться, {rozmawiać} — разговаривать, {odpoczywać} — отдыхать, {zaczynać} — начинать, {pomagać} — помогать.
+- {Słucham?} — Слушаю? Так отвечают по телефону и так переспрашивают: «Простите?»
+- {Oni rozmawiają po polsku.} — Они разговаривают по-польски.
+- {Wracamy do domu.} — Мы возвращаемся домой.
+Внимание: не всякое -ać даёт -am. {pisać} — {piszę}, {pracować} — {pracuję}. Этим глаголам посвящён урок 5.
 !! Ловушка для русскоговорящих
 Национальности пишут с большой буквы: {Polak}, {Polka}, {Białorusin}, {Białorusinka}, {Ukrainiec}, {Ukrainka}. Языки и прилагательные — с маленькой: {polski}, {po polsku}.
 {Żyć} — «жить» в смысле «быть живым». О городе и адресе говорят {mieszkać}: {Mieszkam w Polsce.}
@@ -297,6 +372,54 @@ XW("Мы не из Польши.","nie перед глаголом, z + роди
 - {Kartą czy gotówką?} — Картой или наличными? Это творительный: «чем?».
 - {Czy podać torbę?} — Дать пакет? {Nie, dziękuję.}
 {Poproszę} вежливее, чем {chcę} — «хочу». Со словом {proszę} тоже говорят: {Proszę chleb i mleko.}
+## Винительный: слова-исключения
+| Слово | Чего ждёшь | Как правильно |
+| {pani} | «panię» | {Znam tę panią.} — единственное слово женского рода с -ą |
+| {ta} | «tą» | {tę kawę}; в разговоре слышно и {tą} |
+| {noc}, {sól}, {twarz}, {rzecz}, {wieś}, {krew} | -ę | не меняются: {Poproszę sól.} |
+| {imię}, {zwierzę}, {muzeum} | -ę, -a | не меняются: {Mam ładne imię.} |
+| {mężczyzna}, {kolega}, {tata} | -a | {Znam tego mężczyznę.}, {Mam dobrego kolegę.} |
+| {mąż} | «mąża» | {Mam męża.} |
+| {ojciec}, {pies}, {kupiec} | «ojcieca» | гласная выпадает: {ojca}, {psa}, {kupca} |
+## Неживое с -a: расширенный список
+| Группа | Примеры |
+| овощи и фрукты | {banana}, {pomidora}, {ogórka}, {ananasa}, {arbuza}, {ziemniaka} |
+| еда поштучно | {hamburgera}, {cukierka} — конфету, {pączka} — пончик, {kotleta} |
+| табак и напитки | {papierosa}, {szampana} |
+| игры и спорт | {grać w tenisa}, {w golfa}, {w pokera}, {w hokeja} |
+| танцы | {tańczyć walca}, {poloneza} |
+| машины и техника | {mam forda}, {opla}, {mercedesa}, {smartfona}, {laptopa} |
+| деньги | {jednego dolara}, {jednego funta}; но {jeden złoty}, {jedno euro} |
+| сообщения | {wysłać SMS-a}, {maila} |
+Но {chleb}, {ser}, {sok}, {jogurt}, {makaron}, {ryż} не меняются: {Kupuję chleb i ser.} Это вещества и продукты, которые не считают штуками.
+## Глаголы, после которых русский ждёт другого падежа
+| По-польски | Падеж | По-русски |
+| {Czekam na autobus.} | винительный с na | жду автобус |
+| {Proszę o rachunek.} | винительный с o | прошу счёт |
+| {Dziękuję za pomoc.} | винительный с za | спасибо за помощь |
+| {Szukam sklepu.} | родительный | ищу магазин |
+| {Słucham muzyki.} | родительный | слушаю музыку |
+| {Potrzebuję torby.} | родительный | мне нужна сумка |
+Последние три — не винительный, хотя вопрос «что?» так и просится. Подробно они разобраны в уроке 9.
+## Числа: где легко ошибиться
+| Число | Правильно | Частая ошибка |
+| 11 | {jedenaście} | jedennaście |
+| 14 | {czternaście} | czterynaście |
+| 15 | {piętnaście} | pięćnaście |
+| 16 | {szesnaście} | sześćnaście |
+| 19 | {dziewiętnaście} | dziewięćnaście |
+| 200 | {dwieście} | dwasto |
+| 300, 400 | {trzysta}, {czterysta} | trzysto |
+| 500 | {pięćset} | pięćsto |
+**Один и два имеют род:** {jeden chleb}, {jedna kawa}, {jedno piwo}; {dwa chleby}, {dwie kawy}, {dwa piwa}. Три и четыре рода не различают.
+**Полтора:** {półtora kilograma} — полтора килограмма, но женский род {półtorej godziny} — полтора часа. **Половина:** {pół chleba}, {pół litra}.
+**Тысяча:** {tysiąc złotych}, {dwa tysiące}, {pięć tysięcy}.
+## Дешевле, дороже, скидка
+- {Czy jest coś tańszego?} — Есть что-нибудь подешевле?
+- {To za drogo.} — Это слишком дорого. {To tanio!} — Это дёшево!
+- {promocja}, {przecena} — акция, скидка; {zniżka} — скидка для кого-то, например студентов
+- {Czy mogę zapłacić kartą?} — Можно заплатить картой?
+- {Poproszę paragon.} — Дайте чек, пожалуйста. {reszta} — сдача, {drobne} — мелочь.
 !! Ловушка для русскоговорящих
 21 — {dwadzieścia jeden złotych}, а не złoty. В русском «двадцать один рубль», а в польском jeden внутри составного числа форму единственного числа не даёт.
 Не путайте окончания: у прилагательного -ą, у существительного -ę. {Dobrą zupę}, а не «dobrę zupę».
@@ -390,6 +513,48 @@ XW("Я плачу за кофе картой.","za + винительный; kar
 ## Образец рассказа
 {To jest moja rodzina. Mój mąż ma na imię Tomek i ma czterdzieści lat. Jest wysoki i bardzo spokojny. Mamy dwoje dzieci: syna i córkę. Nasza córka ma dwanaście lat, a syn ma cztery lata. Moi rodzice mieszkają w Lublinie.}
 {Dwoje dzieci} — «двое детей», готовое сочетание. Разберём его в уроке 24.
+## Род: полный список частых исключений
+| Группа | Слова |
+| мужчины на -a | {mężczyzna}, {tata}, {kolega}, {kierowca}, {poeta}, {sędzia} — судья |
+| женский на -i | {pani}, {gospodyni}, {sprzedawczyni} |
+| женский на -ość, -ść | {miłość}, {radość}, {młodość} — молодость, {część}, {powieść} — роман |
+| женский на мягкую | {sól}, {wieś}, {jesień}, {pieśń}, {dłoń} — ладонь, {kość} — кость |
+| женский на c, cz, sz, rz, ż | {noc}, {moc}, {pomoc}, {rzecz}, {mysz} — мышь, {twarz}, {podróż}, {młodzież} — молодёжь |
+| средний на -ę | {imię}, {zwierzę}, {ramię} — плечо, {cielę} — телёнок |
+| средний на -um | {muzeum}, {centrum}, {liceum}, {laboratorium} |
+Мужских слов на мягкую тоже много: {koń}, {gość}, {tydzień}, {ogień}, {liść} — лист. Поэтому слово на мягкую согласную учите сразу с ten или ta.
+## Семья во множественном числе: почти сплошь исключения
+| Один | Много | Один | Много |
+| {brat} | {bracia} | {człowiek} | {ludzie} |
+| {syn} | {synowie} | {dziecko} | {dzieci} |
+| {ojciec} | {ojcowie} | {przyjaciel} | {przyjaciele} |
+| {mąż} | {mężowie} | {mężczyzna} | {mężczyźni} |
+| {dziadek} | {dziadkowie} | {kobieta} | {kobiety} |
+| {wujek} | {wujkowie} | {siostra} | {siostry} |
+| {pan} | {panowie} | {córka} | {córki} |
+{Dziadkowie} — это и «дедушки», и «дедушка с бабушкой». {Panowie} — «господа», {panie} — «дамы», {państwo} — «дамы и господа».
+## Единственное или множественное: слова-ловушки
+| Слово | Глагол | Пример |
+| {państwo} — вы, супруги | множественное | {Państwo Nowakowie są w domu.} |
+| {rodzeństwo} — братья и сёстры | единственное, средний род | {Moje rodzeństwo mieszka w Polsce.} |
+| {rodzina} — семья | единственное | {Moja rodzina jest duża.} |
+| {rodzice} — родители | множественное | {Moi rodzice są na emeryturze.} |
+| {młodzież} — молодёжь | единственное, женский род | {Młodzież lubi muzykę.} |
+{Państwo} может значить и «государство», тогда это средний род: {to państwo jest małe}.
+## Мужские слова с выпадающей гласной
+Такое слово в словаре и во фразе выглядит по-разному, поэтому учите сразу две формы.
+| Словарь | Mam, znam… | Словарь | Mam, znam… |
+| {ojciec} | {ojca} | {pies} | {psa} |
+| {dziadek} | {dziadka} | {chłopiec} — мальчик | {chłopca} |
+| {wujek} | {wujka} | {Marek}, {Tomek} | {Marka}, {Tomka} |
+| {wnuczek} | {wnuczka} | {Paweł} | {Pawła} |
+Обратите внимание: {wnuczka} — это и «внучка», и винительный от {wnuczek}. Смысл виден по соседнему слову: {moja wnuczka}, но {mam wnuczka}.
+## Прилагательные: сложные случаи
+- На мягкую: {tani}, {głupi} — глупый, {ostatni} — последний. Женский и средний с i: {tania}, {głupia}, {ostatnie}.
+- На -ony, -ęty: {zmęczony} — уставший, {zajęty} — занятый, {zamknięty} — закрытый: {Sklep jest zamknięty.}
+- На -ący: {gorący} — горячий, {interesujący} — интересный.
+- Фамилии на -ski, -cki меняются как прилагательные: {pan Kowalski}, {pani Kowalska}, {Znam pana Kowalskiego.}, {Znam panią Kowalską.} Супруги вместе — {państwo Kowalscy}.
+- Мужские фамилии на согласную склоняются: {pan Nowak}, {Znam pana Nowaka.} Женские на согласную — нет: {Znam panią Nowak.}
 !! Ловушка для русскоговорящих
 {Dziecko} — ребёнок, среднего рода: {To jest moje małe dziecko.} Множественное число — {dzieci}.
 «У меня есть брат» — {Mam brata}, а не «u mnie jest brat».
@@ -500,6 +665,49 @@ XW("Мой брат высокий и весёлый.","Одно прилага�
 Как часто: {zawsze} — всегда, {zwykle} — обычно, {często} — часто, {czasami} — иногда, {rzadko} — редко, {nigdy} — никогда. С nigdy обязательно nie: {Nigdy nie śpię w dzień.} — Я никогда не сплю днём.
 ## Образец: мой день
 {Zwykle wstaję o siódmej. Myję się, jem śniadanie i piję kawę. Pracuję od dziewiątej do siedemnastej. Wieczorem gotuję obiad, czytam albo oglądam film. W sobotę długo śpię, a w niedzielę uczę się polskiego.}
+## Глаголы, которые обманывают инфинитивом
+Чаще всего -ać даёт -am, а -ić даёт -ę, -isz. Но самые частые глаголы как раз выбиваются.
+| Инфинитив | Ожидаешь | На самом деле |
+| {pisać} — писать | «pisam» | {piszę}, {piszesz}, {piszą} |
+| {płakać} — плакать | «płakam» | {płaczę}, {płaczesz}, {płaczą} |
+| {kąpać się} — купаться | «kąpam» | {kąpię się}, {kąpiesz się}, {kąpią się} |
+| {śmiać się} — смеяться | «śmiam» | {śmieję się}, {śmiejesz się}, {śmieją się} |
+| {brać} — брать | «bram» | {biorę}, {bierzesz}, {biorą} |
+| {stać} — стоять | «stam» | {stoję}, {stoisz}, {stoją} |
+| {pić}, {bić}, {szyć} — шить | «pię» | {piję}, {biję}, {szyję} |
+| {woleć} — предпочитать | «wolem» | {wolę}, {wolisz}, {wolą} |
+| {umieć} — уметь | «umię» | {umiem}, {umiesz}, {umieją} |
+## «Я» и «они» против остальных
+= В глаголах с чередованием «я» и «они» всегда похожи друг на друга, а «ты, он, мы, вы» — друг на друга.
+| Инфинитив | Я, они | Ты, он |
+| {prosić} — просить | {proszę}, {proszą} | {prosisz}, {prosi} |
+| {płacić} — платить | {płacę}, {płacą} | {płacisz}, {płaci} |
+| {chodzić} — ходить | {chodzę}, {chodzą} | {chodzisz}, {chodzi} |
+| {jeździć} — ездить | {jeżdżę}, {jeżdżą} | {jeździsz}, {jeździ} |
+| {widzieć} — видеть | {widzę}, {widzą} | {widzisz}, {widzi} |
+| {musieć} — быть должным | {muszę}, {muszą} | {musisz}, {musi} |
+| {móc} — мочь | {mogę}, {mogą} | {możesz}, {może} |
+| {biec} — бежать | {biegnę}, {biegną} | {biegniesz}, {biegnie} |
+| {piec} — печь | {piekę}, {pieką} | {pieczesz}, {piecze} |
+Большой список с тремя формами каждого глагола — в справочнике: [[21|частые глаголы]].
+## Только «они» не по правилу
+Три глагола на -em получают в «они» неожиданное -dzą: {jeść} — {jedzą}, {wiedzieć} — {wiedzą}, {powiedzieć} — {powiedzą} (скажут). Но {rozumieć} — {rozumieją}, {umieć} — {umieją}.
+## Время: особые точки суток
+| По-русски | По-польски |
+| полдень, в полдень | {południe}, {w południe} |
+| полночь, в полночь | {północ}, {o północy} |
+| час ночи | {pierwsza w nocy} |
+| четыре утра | {czwarta rano} |
+| час дня | {pierwsza po południu} |
+| девять вечера | {dziewiąta wieczorem} |
+Час, а не минуты, стоит в -ej и в составных числах: {o dwudziestej pierwszej} — в 21:00. Минуты — обычные числа: {o dwudziestej pierwszej piętnaście}.
+## Сколько длится и как часто
+| Вопрос | Ответ |
+| {Jak długo?} — Как долго? | {godzinę}, {dwie godziny}, {pół godziny}, {cały dzień} |
+| {Jak często?} — Как часто? | {codziennie}, {co tydzień}, {raz w tygodniu}, {dwa razy w miesiącu} |
+| {Od kiedy?} — С каких пор? | {od rana}, {od roku}, {od dwóch lat} |
+| {Do kiedy?} — До каких пор? | {do wieczora}, {do piątku} |
+После {co} — винительный: {co miesiąc}, {co sobotę}. {Co drugi dzień} — через день.
 !! Ловушка для русскоговорящих
 {Niedziela} — воскресенье, а неделя — {tydzień}.
 {Godzina} — час, а не «година». {Rano} — утром, а «рано» — {wcześnie}.
@@ -596,6 +804,40 @@ XW("Я люблю готовить вечером.","После lubię — ин�
 Другие слова места: {obok okna} — рядом с окном, {koło szafy} — около шкафа (родительный); {pod stołem} — под столом, {nad łóżkiem} — над кроватью, {między oknem a szafą} — между окном и шкафом, {za drzwiami} — за дверью (творительный).
 ## Образец: моя квартира
 {Mieszkam w bloku na trzecim piętrze. Moje mieszkanie jest małe, ale wygodne. W salonie stoi stół i cztery krzesła. Na ścianie wisi duży obraz. W sypialni jest łóżko, a przy oknie stoi szafa.}
+## Исключения с -u: «дом, сын, пан»
+По правилу после твёрдых m и n должно быть -e. Три слова ему не подчиняются: {w domu}, {o synu}, {o panu}. Сравните с правильными: {film} — {w filmie}, {telefon} — {w telefonie}, {program} — {w programie}.
+## Гласная меняется внутри слова
+| Было | Стало | Примеры |
+| a | e | {miasto} — {w mieście}, {las} — {w lesie}, {świat} — {na świecie}, {ciasto} — {w cieście}, {gwiazda} — {na gwieździe} |
+| o, ó | e | {kościół} — {w kościele}, {anioł} — {o aniele} |
+| ó | o | {stół} — {na stole}, {samochód} — {w samochodzie}, {ogród} — {w ogrodzie}, {lód} — {na lodzie} |
+| ą | ę | {ząb} — {w zębie}, {mąż} — {o mężu}, {urząd} — {w urzędzie} |
+| e исчезает | — | {rynek} — {na rynku}, {dworzec} — {na dworcu}, {sen} — {we śnie}, {pies} — {o psie} |
+Но a меняется не везде: {czas} — {w czasie}, {tata} — {o tacie}, {mapa} — {na mapie}. Слов с заменой немного, их проще запомнить.
+## Слова с особыми формами
+| Слово | Где? О чём? |
+| {ręka} — рука | {w ręce} или {w ręku} |
+| {oko}, {ucho} — глаз, ухо | {w oku}, {w uchu} |
+| {imię} — имя | {o imieniu}, {w imieniu} — от имени |
+| {zwierzę} — животное | {o zwierzęciu} |
+| {tydzień} — неделя | {w tygodniu} |
+| {muzeum}, {centrum} | {w muzeum}, {w centrum} — не меняются |
+| {kino}, {biuro}, {radio} | {w kinie}, {w biurze}, {w radiu} |
+| {Zakopane} | {w Zakopanem} |
+Слова только во множественном: {drzwi} — {na drzwiach}, {wakacje} — {na wakacjach}, {Katowice} — {w Katowicach}, {Tatry} — {w Tatrach}.
+## Na вместо w: список, который надо выучить
+| Место | Примеры |
+| учреждения и транспорт | {na poczcie}, {na policji}, {na dworcu}, {na lotnisku}, {na stacji}, {na przystanku} |
+| учёба и спорт | {na uniwersytecie}, {na lekcji}, {na basenie}, {na stadionie}, {na siłowni} — в спортзале |
+| город | {na rynku}, {na ulicy}, {na placu}, {na osiedlu} — в микрорайоне, {na parkingu} |
+| дом | {na balkonie}, {na korytarzu}, {na schodach}, {na strychu} — на чердаке, {na górze} — наверху, {na dole} — внизу |
+| края и страны | {na wsi}, {na Śląsku}, {na Mazurach}, {na Litwie}, {na Słowacji}, {na Węgrzech} |
+## Во что одет, где сидит
+- {w płaszczu}, {w sukience}, {w okularach} — в пальто, в платье, в очках
+- {siedzieć w fotelu} — сидеть в кресле, но {siedzieć na krześle}, {na kanapie}
+- {leżeć w łóżku} — лежать в постели, {leżeć na łóżku} — на кровати, сверху
+- {na zdjęciu} — на фотографии, {w gazecie} — в газете, {w Internecie} — в интернете
+- {w telewizji} — по телевизору, {przez telefon} — по телефону (винительный)
 !! Ловушка для русскоговорящих
 {Pokój} — комната, а ещё «мир» (не война). {Dywan} — ковёр, диван — {kanapa} или {sofa}. {Krzesło} — стул, кресло — {fotel}.
 {Parter} — первый этаж в русском понимании, а {pierwsze piętro} — уже второй. Это важно при аренде.
@@ -690,6 +932,48 @@ XW("В моей спальне нет окна.","moja sypialnia → w mojej syp
 Приёмы пищи: {śniadanie} — завтрак, {obiad} — обед, {kolacja} — ужин. «На завтрак» — {na śniadanie}, «на ужин» — {na kolację}: na и винительный.
 ## Разбор по шагам
 **«Мне рыбу с картошкой и чай без лимона».** Прошу — что? Винительный: {rybę}, {herbatę}. С чем? z и творительный множественного: {z ziemniakami}. Без чего? bez и родительный: {bez cytryny}. Ответ: {Poproszę rybę z ziemniakami i herbatę bez cytryny.}
+## Короткое -mi: полный список частых слов
+| Кто, что | С кем, чем? | Кто, что | С кем, чем? |
+| {ludzie} | {z ludźmi} | {goście} — гости | {z gośćmi} |
+| {dzieci} | {z dziećmi} | {pieniądze} | {z pieniędzmi} |
+| {bracia} | {z braćmi} | {konie} — кони | {z końmi} |
+| {przyjaciele} | {z przyjaciółmi} | {liście} — листья | {z liśćmi} |
+Парные части тела: {rękami} или {rękoma}, {oczami}, {uszami}. Остальные слова — по правилу: {z rodzicami}, {z kolegami}, {z nożami}.
+## Единственное число: слова с сюрпризом
+| Слово | Творительный | Что происходит |
+| {ojciec} | {z ojcem} | выпадает ie |
+| {pies} | {z psem} | выпадает ie |
+| {mąż} | {z mężem} | ą → ę |
+| {imię} | {pod imieniem} | вставка -eni- |
+| {zwierzę} | {ze zwierzęciem} | вставка -ęci- |
+| {tydzień} | {przed tygodniem} — неделю назад | особая основа |
+| {noc}, {sól} | {nocą}, {z solą} | -ą и у слов на согласную |
+| {księgowy} | {z księgowym} | как прилагательное |
+## Предлоги с лишним e
+Перед местоимением {mną} предлог получает e: {ze mną} — со мной, {nade mną} — надо мной, {pode mną} — подо мной, {przede mną} — передо мной. То же с {mnie}: {beze mnie} — без меня, {we mnie} — во мне. С другими местоимениями лишнего e нет: {z tobą}, {nad nami}.
+## Глаголы с творительным
+| Глагол | Пример |
+| {interesować się} — интересоваться | {Interesuję się historią.} |
+| {zajmować się} — заниматься | {Czym się pan zajmuje?} — Чем Вы занимаетесь? |
+| {opiekować się} — заботиться | {Opiekuję się babcią.} |
+| {cieszyć się} — радоваться | {Cieszę się nową pracą.} |
+| {kierować} — водить, руководить | {Kieruję autobusem.}, {Kieruję firmą.} |
+| {bawić się} — играть | {Dziecko bawi się lalką.} — Ребёнок играет с куклой. |
+| {pachnieć} — пахнуть | {Kuchnia pachnie kawą.} |
+| {płacić} — платить | {Płacę kartą.}, {gotówką} |
+«С куклой», «на машине», «по телефону» — в русском предлоги разные, а в польском их может не быть: {bawić się lalką}, {jechać samochodem}. Зато {grać} требует предлогов: {grać w piłkę} — в мяч, {grać na gitarze} — на гитаре.
+## Еда: слова с особым числом
+- Только множественное: {lody} — мороженое, {frytki} — картофель фри, {słodycze} — сладости, {flaki} — рубец: {Te lody są pyszne.} — Это мороженое очень вкусное.
+- Только единственное: {makaron}, {ryż}, {kasza} — каша, крупа, {czosnek} — чеснок, {kapusta} — капуста.
+- {Ziemniaki} — картошка: в отличие от русского, обычно множественное.
+- {Warzywa} — овощи, {owoce} — фрукты: один — {warzywo}, {owoc}.
+## Как назвать блюдо: какое, из чего, с чем
+| Способ | Примеры |
+| прилагательное после слова | {zupa pomidorowa}, {sok jabłkowy}, {lody waniliowe}, {kotlet schabowy} |
+| {z} + родительный: из чего | {sałatka z pomidorów}, {sok z pomarańczy}, {zupa z dyni} — из тыквы |
+| {z} + творительный: с чем | {pierogi z mięsem}, {bułka z serem}, {herbata z cytryną} |
+| {na} + винительный: как подано | {na ciepło}, {na zimno}, {na wynos} — с собой, {na miejscu} — здесь |
+Последнее, {na miejscu}, — предложный: вопрос «где?». На кассе спросят: {Na miejscu czy na wynos?}
 !! Ловушка для русскоговорящих
 {Zapomnieć} — забыть, а не «запомнить». {Pieczywo} — хлебобулочные изделия, не печенье. {Kawior} — икра. {Szklanka} — стакан, не склянка.
 Инструмент — без предлога: {Jem zupę łyżką}. С предлогом z получится «ем суп вместе с ложкой».
@@ -793,6 +1077,59 @@ XW("Я предпочитаю чай без сахара.","wolę + вините
 Модель {proszę} + инфинитив — вежливая просьба, самая удобная для начинающего: {Proszę zaczekać.} — Подождите, пожалуйста.
 ## Билеты
 {Poproszę bilet normalny.} — обычный билет, {ulgowy} — льготный. {bilet na dwadzieścia minut} — билет на 20 минут, {bilet do Krakowa} — билет до Кракова, {w jedną stronę} — в одну сторону, {w obie strony} — туда и обратно. Билет в автобусе надо прокомпостировать: {skasować bilet}.
+## Летать, плавать, бегать, носить
+У всех глаголов движения одна и та же пара: «сейчас, в одну сторону» и «регулярно, туда и обратно».
+| По-русски | Сейчас | Регулярно |
+| лететь, летать | {lecieć}: {lecę}, {lecisz}, {lecą} | {latać}: {latam}, {latasz}, {latają} |
+| плыть, плавать | {płynąć}: {płynę}, {płyniesz}, {płyną} | {pływać}: {pływam}, {pływasz}, {pływają} |
+| бежать, бегать | {biec}: {biegnę}, {biegniesz}, {biegną} | {biegać}: {biegam}, {biegasz}, {biegają} |
+| нести, носить | {nieść}: {niosę}, {niesiesz}, {niosą} | {nosić}: {noszę}, {nosisz}, {noszą} |
+| везти, возить | {wieźć}: {wiozę}, {wieziesz}, {wiozą} | {wozić}: {wożę}, {wozisz}, {wożą} |
+- {Lecę jutro do Rzymu.} — Завтра лечу в Рим. {Często latam samolotem.} — Я часто летаю.
+- {Umiem pływać.} — Умею плавать: умение — всегда «регулярный» глагол.
+- {Ona nosi okulary.} — Она носит очки.
+Приставки ([[22|все сразу — в справочнике]]) работают как в русском: {wyjść} — выйти, {wejść} — войти, {przyjść} — прийти, {przejść} — перейти.
+## Города: какое окончание после do
+| Группа | Примеры |
+| польские мужского рода: -a | {do Krakowa}, {do Gdańska}, {do Lublina}, {do Poznania}, {do Wrocławia}, {do Szczecina} |
+| исключения с -u | {do Sopotu} |
+| иностранные: чаще -u | {do Londynu}, {do Rzymu}, {do Madrytu}, {do Nowego Jorku} |
+| иностранные с -a | {do Berlina}, {do Paryża}, {do Wiednia}, {do Mińska}, {do Wilna} |
+| женские на согласную | {do Łodzi}, {do Bydgoszczy} |
+| множественное | {do Katowic}, {do Kielc}, {do Aten} |
+| как прилагательное | {do Zakopanego}, но {w Zakopanem} |
+| не меняются | {do Oslo}, {do Tokio}: иностранные на -o чаще всего |
+## Страны, острова и края: do или na
+Если «где» с na, то и «куда» с na, а «откуда» — всегда z.
+| Куда? | Где? | Откуда? |
+| {na Litwę} | {na Litwie} | {z Litwy} |
+| {na Łotwę} | {na Łotwie} | {z Łotwy} |
+| {na Słowację} | {na Słowacji} | {ze Słowacji} |
+| {na Węgry} | {na Węgrzech} | {z Węgier} |
+| {na Kubę}, {na Cypr} | {na Kubie}, {na Cyprze} | {z Kuby}, {z Cypru} |
+| {na Mazury} | {na Mazurach} | {z Mazur} |
+С Украиной и Беларусью употребляют обе модели: {na Ukrainę} и {do Ukrainy}, {na Białoruś} и {do Białorusi}. Вторая сейчас всё чаще звучит в официальной речи.
+## Места, где русский ошибается с предлогом
+| По-русски | По-польски |
+| на работу | {do pracy} |
+| на вокзал | {na dworzec} |
+| в аэропорт | {na lotnisko} |
+| в университет | {na uniwersytet} |
+| в туалет | {do toalety} |
+| на кухню | {do kuchni} |
+| в гости к другу | {do kolegi} |
+| на улицу, выйти из дома | {na dwór}; в Кракове говорят {na pole} |
+| на второй этаж | {na pierwsze piętro} |
+| за хлебом | {po chleb} — po и винительный |
+{Iść po kogoś, po coś} — идти за кем-то, за чем-то: {Idę po dziecko do przedszkola.} — Иду за ребёнком в детский сад.
+## Транспорт: исключения
+- {jechać rowerem} и {jechać na rowerze} — обе формы верны. Так же {na motorze}, {na hulajnodze}, {na nartach} — на лыжах.
+- {pieszo}, {piechotą}, {na piechotę} — пешком.
+- {wsiadać do autobusu} — садиться в автобус, {wysiadać z autobusu} — выходить.
+- {jechać taksówką}, но {wziąć taksówkę} — взять такси, винительный.
+- {spóźnić się na pociąg} — опоздать на поезд, {zdążyć na pociąg} — успеть.
+## {Iść} не только о ногах
+{Idziemy do kina}, {na koncert}, {na studia}: о культуре и учёбе говорят iść, даже если туда едут. {Jak ci idzie?} — Как успехи? {Jak leci?} — Как дела? (разговорное)
 !! Ловушка для русскоговорящих
 В Польше {dworzec} — вокзал, а дворец — {pałac}. {Przystanek} — остановка автобуса и трамвая, {stacja} — станция метро и поезда.
 «Еду на автобусе» — не «na autobusie» (это значило бы «на крыше»), а {jadę autobusem}.
@@ -892,6 +1229,50 @@ XW("Это далеко?","czy + to.","Czy to daleko?")]]]},
 ## Разбор по шагам
 **«У меня нет свежего хлеба».** Есть nie, значит, вместо винительного родительный. chleb — мужской, неживой, группа «еда-исключения»: {chleba}. świeży → {świeżego}. Ответ: {Nie mam świeżego chleba.}
 **«Шесть маленьких булочек, пожалуйста».** Число 6 — родительный множественного: bułka → убираем -a, вставляем e → {bułek}; małe → {małych}. Ответ: {Poproszę sześć małych bułek.}
+## Нерегулярный родительный множественного: выучить наизусть
+Эти слова встречаются каждый день, и ни одно не строится по общему правилу.
+| Один, много | Пять, много… | Один, много | Пять, много… |
+| {człowiek}, {ludzie} | {ludzi} | {rok}, {lata} | {lat} |
+| {dziecko}, {dzieci} | {dzieci} | {tydzień}, {tygodnie} | {tygodni} |
+| {brat}, {bracia} | {braci} | {miesiąc}, {miesiące} | {miesięcy} |
+| {przyjaciel}, {przyjaciele} | {przyjaciół} | {dzień}, {dni} | {dni} |
+| {mężczyzna}, {mężczyźni} | {mężczyzn} | {pieniądz}, {pieniądze} | {pieniędzy} |
+| {ręka}, {ręce} | {rąk} | {oko}, {oczy} | {oczu} |
+| {ucho}, {uszy} | {uszu} | {jajko}, {jajka} | {jajek} |
+| {imię}, {imiona} | {imion} | {zwierzę}, {zwierzęta} | {zwierząt} |
+| {krzesło}, {krzesła} | {krzeseł} | {owoc}, {owoce} | {owoców} |
+| {święto}, {święta} | {świąt} | {gość}, {goście} | {gości} |
+Слова без единственного числа: {drzwi} — {drzwi}, {spodnie} — {spodni}, {okulary} — {okularów}, {urodziny} — {urodzin}, {wakacje} — {wakacji}, {rodzice} — {rodziców}.
+## Мужские на шипящую и мягкую: -y, -i или -ów
+| Окончание | Слова |
+| **-y** | {lekarzy}, {kluczy}, {talerzy}, {groszy}, {noży}, {miesięcy} |
+| **-i** | {hoteli}, {nauczycieli}, {gości}, {dni}, {liści} |
+| **-ów**, хотя основа мягкая или на c | {krajów}, {owoców}, {palców}, {meczów}, {widelców}, {mężów} |
+| обе формы верны | {pokoi} и {pokojów}, {koszy} и {koszów}, {płaszczy} и {płaszczów} |
+## Женские с -i и -y во множественном
+- На согласную единственное и множественное совпадают: {jedna noc}, {nie ma nocy}, {pięć nocy}; {rzeczy}, {części}, {wiadomości}, {myszy}.
+- Иностранные на -ja, -ia: {lekcja} — {pięć lekcji}, {restauracja} — {restauracji}, {komedia} — {komedii}.
+- На -nia: {kuchnia} — {kuchni}, {pralnia} — {pralni}; но {godzina} — {godzin}, {pani} — {pań}.
+## Единственное число: -a вместо ожидаемого -u
+{chleb} — {chleba}, {ser} — {sera}, {kotlet} — {kotleta}, {język} — {języka}, {nos} — {nosa}, {ząb} — {zęba}, {but} — {buta}, {kościół} — {kościoła}, {młyn} — {młyna}, {świat} — {świata}, {wieczór} — {wieczora} или {wieczoru}.
+Одно слово с двумя окончаниями и двумя смыслами: {zamek} — {zamku} замка, крепости, но {zamka} замка в двери и молнии на куртке.
+Месяцы: то же -a, кроме {luty} — {lutego}, который меняется как прилагательное: {stycznia}, {marca}, {kwietnia}, {maja}, {listopada}.
+## Гласные, которые прячутся и меняются
+| Слово | Нет чего? | Слово | Нет чего? |
+| {cukier} | {cukru} | {stół} | {stołu} |
+| {ogórek} | {ogórka} | {lód} | {lodu} |
+| {dzień} | {dnia} | {miód} | {miodu} |
+| {pies} | {psa} | {wieczór} | {wieczoru} |
+| {ojciec} | {ojca} | {mąż} | {męża} |
+| {kawałek} — кусок | {kawałka} | {dąb} — дуб | {dębu} |
+| {wieś} | {wsi} | {krew} — кровь | {krwi} |
+## Родительный «немного»
+Когда речь о части, а не о целом, вместо винительного может стоять родительный, как русское «налей чаю», «купи хлеба».
+- {Daj mi chleba.} — Дай мне хлеба (кусок). {Daj mi chleb.} — Дай мне хлеб (весь).
+- {Dolać panu herbaty?} — Вам подлить чаю?
+- {Spróbuj zupy.} — Попробуй супа.
+## Ещё предлоги и наречия с родительным
+{oprócz mnie} — кроме меня, {zamiast kawy} — вместо кофе, {podczas lekcji} — во время урока, {według planu} — по плану, {z powodu choroby} — из-за болезни, {w ciągu dnia} — в течение дня, {wśród ludzi} — среди людей, {naprzeciwko szkoły} — напротив школы, {blisko domu} — близко от дома, {niedaleko centrum} — недалеко от центра.
 !! Ловушка для русскоговорящих
 «Два яблока» — {dwa jabłka}, это множественное число. По-русски там единственное, отсюда ошибки вроде «dwa pomidora». Правильно: {dwa pomidory}.
 21 — {dwadzieścia jeden jabłek}: родительный множественного, а не «двадцать одно яблоко».
@@ -1002,6 +1383,52 @@ XW("Полкило свежих помидоров, пожалуйста.","pó�
 ## Образец: мой вчерашний день
 {Wczoraj wstałem o siódmej i zjadłem śniadanie. Potem pojechałem do pracy tramwajem. Po pracy byłem u lekarza, a później zrobiłem zakupy. Wieczorem oglądałem film z żoną. Poszliśmy spać o jedenastej.}
 Женщина скажет: {wstałam}, {zjadłam}, {pojechałam}, {byłam}, {zrobiłam}, {oglądałam}.
+## Все частые глаголы с особым прошедшим
+| Инфинитив | Он | Она | Они (с мужчиной) |
+| {iść} — идти | {szedł} | {szła} | {szli} |
+| {jeść} — есть | {jadł} | {jadła} | {jedli} |
+| {móc} — мочь | {mógł} | {mogła} | {mogli} |
+| {nieść} — нести | {niósł} | {niosła} | {nieśli} |
+| {wieźć} — везти | {wiózł} | {wiozła} | {wieźli} |
+| {usiąść} — сесть | {usiadł} | {usiadła} | {usiedli} |
+| {znaleźć} — найти | {znalazł} | {znalazła} | {znaleźli} |
+| {kłaść} — класть | {kładł} | {kładła} | {kładli} |
+| {biec} — бежать | {biegł} | {biegła} | {biegli} |
+| {piec} — печь | {piekł} | {piekła} | {piekli} |
+| {umrzeć} — умереть | {umarł} | {umarła} | {umarli} |
+| {wziąć} — взять | {wziął} | {wzięła} | {wzięli} |
+| {odpocząć} — отдохнуть | {odpoczął} | {odpoczęła} | {odpoczęli} |
+| {zamknąć} — закрыть | {zamknął} | {zamknęła} | {zamknęli} |
+Мужчина о себе прибавляет -em, женщина -am: {usiadłem}, {usiadłam}; {znalazłem}, {znalazłam}; {zamknąłem}, {zamknęłam}.
+## Szedłem или poszedłem
+В одиночной фразе «я пошёл, сходил» почти всегда нужно {poszedłem}, {poszłam}. {Szedłem} — «я шёл», когда в это время случилось что-то ещё или дорога была долгой.
+- {Wczoraj poszedłem do kina.} — Вчера я пошёл в кино.
+- {Kiedy szedłem do kina, spotkałem Ewę.} — Когда я шёл в кино, я встретил Эву.
+- {Szliśmy dwie godziny.} — Мы шли два часа.
+Так же {jechałem} — ехал и {pojechałem} — поехал.
+## Глаголы на -eć: проверьте себя
+| Инфинитив | Он | Они | Инфинитив | Он | Они |
+| {siedzieć} — сидеть | {siedział} | {siedzieli} | {myśleć} — думать | {myślał} | {myśleli} |
+| {leżeć} — лежать | {leżał} | {leżeli} | {umieć} — уметь | {umiał} | {umieli} |
+| {słyszeć} — слышать | {słyszał} | {słyszeli} | {woleć} — предпочитать | {wolał} | {woleli} |
+| {powiedzieć} — сказать | {powiedział} | {powiedzieli} | {lecieć} — лететь | {leciał} | {lecieli} |
+Группа без мужчин всегда с a: {siedziały}, {myślały}, {powiedziały}.
+## Безличное: надо было, можно было
+| Сейчас | Раньше |
+| {trzeba} — надо | {trzeba było} |
+| {można} — можно | {można było} |
+| {nie wolno} — нельзя | {nie wolno było} |
+| {Zimno mi.} | {Było mi zimno.} |
+| {Boli mnie głowa.} | {Bolała mnie głowa.} |
+| {Bolą mnie zęby.} | {Bolały mnie zęby.} |
+## Temu и w zeszłym: формы времени
+| Сколько назад | В прошлом, прошлой |
+| {tydzień temu}, {dwa tygodnie temu}, {pięć tygodni temu} | {w zeszłym tygodniu} |
+| {miesiąc temu}, {trzy miesiące temu}, {pół roku temu} | {w zeszłym miesiącu} |
+| {rok temu}, {dwa lata temu}, {dziesięć lat temu} | {w zeszłym roku} |
+| {godzinę temu}, {minutę temu} — винительный | {w zeszły piątek}, {w zeszłą środę} |
+= «День назад» по-польски не говорят: {wczoraj}. А «два дня назад» — {dwa dni temu} или {przedwczoraj}.
+Вместо {zeszły} с тем же смыслом говорят {ubiegły} и {ostatni}: {w ubiegłym roku}, {w ostatni piątek}.
 !! Ловушка для русскоговорящих
 «Я делал» — одно слово: {robiłem}. «Ja robił» — самая узнаваемая ошибка.
 В формах на -śmy и -ście ударение по норме стоит на третьем слоге от конца: {robiliśmy} — «роби́лишьмы».
@@ -1029,3 +1456,170 @@ XW("Сначала мы были в музее. (с мужчиной)","byliśmy
 XW("Два дня назад я была у врача.","Женщина: byłam; u + родительный.","Dwa dni temu byłam u lekarza.","Byłam u lekarza dwa dni temu."),
 XW("У нас не было времени. (с мужчиной)","mieć в прошедшем и родительный после nie.","Nie mieliśmy czasu.")]]]}
 ];
+
+/* упражнения на исключения: дописаны после групп выше, порядок не менять */
+[
+[["Слова-исключения в произношении","Вспомните таблицу слов, которые читаются не по правилам.",[
+XO("Как звучит {jabłko}?","ł между согласными не слышно.","«япко»","«яблуко»","«ябуко»"),
+XO("Где ударение в слове {muzyka}?","Слова на -yka: третий слог от конца.","му́зыка","музы́ка","музыка́"),
+XO("Где ударение в слове {telefon}?","Обычное правило: предпоследний слог.","тэле́фон","тэлефо́н","тэ́лефон"),
+XO("Как звучит {w Polsce}?","w сливается со словом и оглушается перед p.","«фпольсцэ»","«вэ польсцэ»","«у польсцэ»"),
+XO("Что говорят перед едой?","Smacznego — «приятного аппетита».","Smacznego!","Na zdrowie!","Sto lat!"),
+XO("Вас поблагодарили. Что ответить?","Nie ma za co — «не за что».","Nie ma za co.","Nic nie szkodzi.","Na razie."),
+XO("Перед Вами извинились. Что ответить?","Nic nie szkodzi — «ничего страшного».","Nic nie szkodzi.","Nie ma za co.","Smacznego!")]]],
+[["Страны и национальности: исключения","Впишите слово из скобок в нужной форме.",[
+XA("Jestem z ___. (Niemcy)","Множественное число: z Niemiec.","Niemiec"),
+XA("Mieszkam w ___. (Niemcy)","Особая форма: w Niemczech.","Niemczech"),
+XA("Mój kolega mieszka we ___. (Włochy)","we Włoszech: ch → sz.","Włoszech"),
+XA("Thomas jest ___. (Niemiec)","-ec: гласная выпадает.","Niemcem"),
+XA("Oleg jest ___. (Ukrainiec)","Ukrainiec → Ukraińcem.","Ukraińcem"),
+XA("Maria jest ___. (Włoszka)","Женская форма: -ą.","Włoszką")]],
+["Профессии и родство: исключения","Поставьте слово в творительный падеж.",[
+XA("Mój brat jest ___. (sprzedawca)","Мужчина на -a: -ą.","sprzedawcą"),
+XA("Pan Adam jest ___. (księgowy)","Склоняется как прилагательное: -ym.","księgowym"),
+XA("Jestem ___ Anny. (mąż)","ą → ę: mężem.","mężem"),
+XA("Pan Kowalski jest dobrym ___. (ojciec)","ojciec → ojcem.","ojcem"),
+XA("Chcę zostać ___. (kierowca)","zostać + творительный; слово на -a: -ą.","kierowcą")]]],
+[["Винительный: исключения","Выберите правильную форму.",[
+XO("Znam tę ___. (пани)","Единственное слово женского рода с -ą.","panią","panię","pani"),
+XO("Poproszę ___. (соль)","Женский род на согласную не меняется.","sól","solę","soli"),
+XO("Znam tego ___. (мужчина)","Слово на -a: -ę.","mężczyznę","mężczyzna","mężczyznego"),
+XO("Lubię ___ kawę. (эту)","ta → tę.","tę","tą","ta"),
+XO("Mam ładne ___. (имя)","Средний род не меняется.","imię","imienia","imieniem"),
+XO("Jem ___. (гамбургер)","Еда поштучно: -a.","hamburgera","hamburger","hamburgerę"),
+XO("Kupuję ___. (рис)","Вещество: не меняется.","ryż","ryża","ryżę")]],
+["Числа: трудные места","Впишите слово.",[
+XA("14 → ___","Без y: czternaście.","czternaście"),
+XA("19 → ___","ć перед -naście исчезает: dziewiętnaście.","dziewiętnaście"),
+XA("500 → ___","pięćset.","pięćset"),
+XA("___ kawy (2, словом)","Женский род: dwie.","dwie"),
+XA("___ godziny (1,5 часа)","Женский род: półtorej.","półtorej")]]],
+[["Род: слова-исключения","Ten, ta или to?",[
+XO("___ mężczyzna","Мужчина на -a.","ten","ta","to"),
+XO("___ twarz","Женский род на согласную.","ta","ten","to"),
+XO("___ wieś","Женский род: деревня.","ta","ten","to"),
+XO("___ koń","Мужской род на мягкую.","ten","ta","to"),
+XO("___ zwierzę","-ę — средний род.","to","ta","ten"),
+XO("___ podróż","Женский род: путешествие.","ta","ten","to"),
+XO("___ tydzień","Мужской род: неделя.","ten","ta","to")]],
+["Один и много","Впишите множественное число.",[
+XA("brat → ___","Особая форма.","bracia"),
+XA("człowiek → ___","Другое слово, как в русском «люди».","ludzie"),
+XA("syn → ___","Родство: -owie.","synowie"),
+XA("mąż → ___","-owie и ą → ę.","mężowie"),
+XA("przyjaciel → ___","-e.","przyjaciele")]],
+["Гласная выпадает","Поставьте слово в винительный падеж.",[
+XA("Znam twojego ___. (dziadek)","dziadek → dziadka.","dziadka"),
+XA("Mam małego ___. (chłopiec)","chłopiec → chłopca.","chłopca"),
+XA("Znam pana ___. (Kowalski)","Фамилия-прилагательное: -ego.","Kowalskiego"),
+XA("Czy znasz ___? (Marek)","Marek → Marka.","Marka")]]],
+[["Глаголы-исключения: я","Впишите форму «я».",[
+XA("(Ja) ___ prysznic. (brać)","brać → biorę.","biorę"),
+XA("(Ja) ___ na przystanku. (stać)","stać → stoję.","stoję"),
+XA("(Ja) ___ dobrze pływać. (umieć)","umieć → umiem.","umiem"),
+XA("(Ja) ___ o pomoc. (prosić)","s → sz: proszę.","proszę"),
+XA("(Ja) ___ kartą. (płacić)","ci → c: płacę.","płacę"),
+XA("(Ja) nie ___ ekranu. (widzieć)","dzi → dz: widzę.","widzę")]],
+["Глаголы-исключения: ты, он, они","Впишите нужную форму.",[
+XA("(Ty) ___ taksówkę? (brać)","bierzesz: r → rz.","bierzesz"),
+XA("Oni nie ___, gdzie to jest. (wiedzieć)","-dzą: wiedzą.","wiedzą"),
+XA("Dzieci ___ lody. (jeść)","-dzą: jedzą.","jedzą"),
+XA("Dziecko głośno ___. (płakać)","k → cz: płacze.","płacze"),
+XA("Dlaczego się ___? (śmiać się, ty)","śmieję się, śmiejesz się.","śmiejesz"),
+XA("One ___ się psów. (bać się)","boją się.","boją")]],
+["Особое время","Выберите правильный вариант.",[
+XO("в полночь","północ — предложный с o.","o północy","w północ","na północ"),
+XO("в полдень","południe — с w.","w południe","o południe","na południu"),
+XO("раз в неделю","raz w tygodniu.","raz w tygodniu","raz na niedzielę","raz w niedzielę"),
+XO("через день, каждый второй день","co drugi dzień.","co drugi dzień","za dzień","dwa dni")]]],
+[["Предложный: исключения","Поставьте слово в предложный падеж.",[
+XA("Myślę o ___. (syn)","Исключение с -u.","synu"),
+XA("Rozmawiamy o ___ Nowaku. (pan)","Исключение с -u.","panu"),
+XA("Byliśmy w ___. (las)","a → e: w lesie.","lesie"),
+XA("Dzieci bawią się w ___. (ogród)","ó → o, d → dzi.","ogrodzie"),
+XA("Kupuję warzywa na ___. (rynek)","e выпадает, после k -u.","rynku"),
+XA("Mam klucz w ___. (ręka)","k → c: w ręce; говорят и w ręku.","ręce","ręku"),
+XA("Pracuję w ___. (centrum)","-um не меняется.","centrum"),
+XA("Jesteśmy na ___. (wakacje)","Только множественное: -ach.","wakacjach")]],
+["W или na: трудные места","Впишите предлог.",[
+XA("Studiuję ___ uniwersytecie.","Исключение: na.","na"),
+XA("Mieszkamy ___ wsi.","na wsi — в деревне.","na"),
+XA("Babcia siedzi ___ fotelu.","Внутри кресла: w fotelu.","w"),
+XA("Kot siedzi ___ krześle.","На поверхности.","na"),
+XA("Spotkajmy się ___ lotnisku.","Исключение: na.","na"),
+XA("Kto to jest ___ tym zdjęciu?","na zdjęciu — на фотографии.","na")]]],
+[["Творительный: исключения","Поставьте слово из скобок в нужную форму.",[
+XA("Rozmawiam z ___. (ludzie)","Короткое -mi.","ludźmi"),
+XA("Idę do parku z ___. (dzieci)","Короткое -mi.","dziećmi"),
+XA("Jadę nad morze z ___. (przyjaciele)","-mi: przyjaciółmi.","przyjaciółmi"),
+XA("Spaceruję z ___. (pies)","Гласная выпадает: psem.","psem"),
+XA("Obiad z ___. (rodzice)","По правилу: -ami.","rodzicami"),
+XA("Czekamy z ___ na obiad. (goście)","-mi: gośćmi.","gośćmi")]],
+["С предлогом или без?","Выберите правильный вариант.",[
+XO("ребёнок играет с куклой","bawić się + творительный без предлога.","bawi się lalką","bawi się z lalką","gra lalkę"),
+XO("передо мной","Перед mną предлог получает e.","przede mną","przed mną","przed mnie"),
+XO("без меня","beze mnie.","beze mnie","bez mną","bez mi"),
+XO("Чем Вы занимаетесь?","zajmować się czym.","Czym się pan zajmuje?","Co pan zajmuje?","Z czym się pan zajmuje?"),
+XO("кухня пахнет кофе","pachnieć + творительный.","Kuchnia pachnie kawą.","Kuchnia pachnie kawę.","Kuchnia pachnie z kawą."),
+XO("еда с собой","na wynos.","na wynos","na miejscu","z sobą")]]],
+[["Другие глаголы движения","Впишите форму.",[
+XA("Jutro (ja) ___ do Londynu. (lecieć)","ci → c: lecę.","lecę"),
+XA("Ona ___ okulary. (nosić)","Регулярно: nosi.","nosi"),
+XA("Dzieci ___ po parku. (biegać)","-am, -asz: biegają.","biegają"),
+XA("(Ty) ___ do Szwecji promem? (płynąć)","płynę, płyniesz.","płyniesz"),
+XA("Taksówka ___ nas na dworzec. (wieźć)","wiozę, wieziesz, wiezie.","wiezie")]],
+["Города, страны, острова","Выберите правильную форму.",[
+XO("Jadę ___. (в Литву)","Литва — с na.","na Litwę","do Litwy","w Litwę"),
+XO("Jadę ___. (в Лондон)","Иностранный город: -u.","do Londynu","do Londyna","na Londyn"),
+XO("Jadę ___. (в Берлин)","Исключение с -a.","do Berlina","do Berlinu","na Berlin"),
+XO("Jadę ___. (в Закопане)","Склоняется как прилагательное.","do Zakopanego","do Zakopane","do Zakopania"),
+XO("Jadę ___. (в Венгрию)","na и винительный.","na Węgry","do Węgier","na Węgrzech"),
+XO("Wracam ___. (из Венгрии)","Откуда — всегда z и родительный.","z Węgier","z Węgry","od Węgier")]],
+["Предлог не как в русском","Впишите предлог.",[
+XA("Codziennie jeżdżę ___ pracy. (на работу)","do pracy.","do"),
+XA("Idę ___ chleb. (за хлебом)","po + винительный.","po"),
+XA("Wsiadamy ___ autobusu. (в автобус)","wsiadać do.","do"),
+XA("Spóźniłem się ___ pociąg. (на поезд)","spóźnić się na.","na"),
+XA("Dzieci idą ___ kuchni. (на кухню)","do kuchni.","do")]]],
+[["Родительный множественного: исключения","Впишите слово в нужной форме.",[
+XA("dużo ___ (ludzie)","ludzi.","ludzi"),
+XA("pięcioro ___ (dzieci)","dzieci: форма не меняется.","dzieci"),
+XA("nie mam ___ (pieniądze)","ą → ę: pieniędzy.","pieniędzy"),
+XA("sześć ___ (miesiąc)","ą → ę: miesięcy.","miesięcy"),
+XA("siedem ___ (dzień)","dni.","dni"),
+XA("trzydzieści ___ (rok)","lat.","lat"),
+XA("dużo ___ (przyjaciel)","przyjaciół.","przyjaciół"),
+XA("dziesięć ___ (jajko)","Беглое e: jajek.","jajek"),
+XA("kilogram ___ (owoc)","Исключение с -ów.","owoców"),
+XA("osiem ___ (krzesło)","sł → seł: krzeseł.","krzeseł")]],
+["Гласная прячется","Поставьте слово в родительный падеж единственного числа.",[
+XA("bez ___ (cukier)","cukru.","cukru"),
+XA("nie mam ___ (pies)","psa.","psa"),
+XA("nie ma ___ (ojciec)","ojca.","ojca"),
+XA("w ciągu ___ (dzień)","dnia.","dnia"),
+XA("słoik ___ (miód)","ó → o: miodu.","miodu"),
+XA("do ___ (wieś)","wsi.","wsi")]],
+["Родительный, винительный или другой?","Выберите правильный вариант.",[
+XO("Słucham ___.","słuchać + родительный.","radia","radio","radiem"),
+XO("Czekam ___.","czekać na + винительный.","na siostrę","siostrę","siostry"),
+XO("Oglądam ___.","Обычный винительный.","film","filmu","filmem"),
+XO("Używam ___.","używać + родительный.","telefonu","telefon","telefonem"),
+XO("Kto jest ___? (кроме меня)","oprócz + родительный.","oprócz mnie","oprócz mną","oprócz mi")]]],
+[["Прошедшее время: исключения","Впишите глагол. В скобках указано, кто говорит.",[
+XA("(Ja, мужчина) ___ klucze. (znaleźć)","znaleźć → znalazłem.","znalazłem"),
+XA("(Ja, женщина) ___ przy oknie. (usiąść)","usiąść → usiadłam.","usiadłam"),
+XA("Ona ___ drzwi. (zamknąć)","ą → ę: zamknęła.","zamknęła"),
+XA("On ___ zakupy do domu. (nieść)","o → ó: niósł.","niósł"),
+XA("Rodzice ___ taksówkę. (wziąć)","ą → ę: wzięli.","wzięli"),
+XA("Mama ___ ciasto. (piec)","piec → piekła.","piekła"),
+XA("Oni nic nie ___. (powiedzieć)","Перед l остаётся e: powiedzieli.","powiedzieli"),
+XA("Dzieci długo ___ przy stole. (siedzieć)","Без мужчин: a, -ły.","siedziały")]],
+["Как сказать правильно?","Выберите вариант.",[
+XO("Вчера я пошёл в кино.","Законченное действие: poszedłem.","Wczoraj poszedłem do kina.","Wczoraj szedłem do kina.","Wczoraj pójdę do kina."),
+XO("вчера, день назад","По-польски не говорят dzień temu.","wczoraj","dzień temu","za dzień"),
+XO("в прошлую среду","środa — женский род, винительный.","w zeszłą środę","w zeszłym środzie","w zeszły środa"),
+XO("в прошлом месяце","miesiąc — предложный.","w zeszłym miesiącu","w zeszły miesiąc","w zeszłą miesiąc"),
+XO("пять месяцев назад","После пяти — родительный.","pięć miesięcy temu","pięć miesiące temu","pięć miesiąców temu"),
+XO("Надо было подождать.","trzeba → trzeba było.","Trzeba było poczekać.","Trzeba był poczekać.","Było trzeba czekał."),
+XO("У меня болела голова.","boli → bolała.","Bolała mnie głowa.","Bolała mi głowa.","Bolał mnie głowa.")]]]
+].forEach((g,i)=>TH1[i].ex.push(...g));

@@ -95,7 +95,7 @@ a.w{background:#fff;color:#221a2e}a.w.done{background:#ffe07a;box-shadow:0 0 14p
 <p class="note">По данным комиссии, проверено 24 декабря 2026 г. Перед записью сверьте расписание и формат: <a href="https://certyfikatpolski.pl/terminy-sesji-egzaminacyjnych-w-2027-roku/">certyfikatpolski.pl</a>. В более новом образце B1 на слушание отведено до 30 минут, а на чтение 40; общее время то же. Самоучитель сертификата не даёт.</p>
 </div></section>
 
-<section class="band"><div class="in"><h2>Программа: 70 уроков</h2><p>Идите по порядку: каждый урок опирается на предыдущие. В уроках 10, 20, 40 и 60 есть контрольные, уроки 30, 50 и 70 — пробные экзамены B1, B2 и C1 целиком.</p><p>Забыли окончание или правило? Откройте <a href="#grammar">справочник «Грамматика»</a>: 18 тем с таблицами и примерами.</p><div class="prog" id="prog"></div></div></section>
+<section class="band"><div class="in"><h2>Программа: 70 уроков</h2><p>Идите по порядку: каждый урок опирается на предыдущие. В уроках 10, 20, 40 и 60 есть контрольные, уроки 30, 50 и 70 — пробные экзамены B1, B2 и C1 целиком.</p><p>Забыли окончание или правило? Откройте <a href="#grammar">справочник «Грамматика»</a>: 26 тем с таблицами и примерами.</p><div class="prog" id="prog"></div></div></section>
 <section class="band exam" id="move"><div class="in"><h2>Перенос прогресса</h2>
 <p>Сохраните ответы на одном устройстве и добавьте их на другом. Уже решённое не пропадёт: верные ответы с обоих устройств объединятся.</p>
 <div class="row"><button class="btn main" id="mvfile" hidden>Сохранить в файл</button><button class="btn" id="mvcopy">Скопировать код</button></div>
@@ -380,7 +380,7 @@ const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch{}};
 window.claude?.hot?.snapshot?.(()=>S);
 
 /* подробная теория и новые упражнения уроков из th1.js; новые группы только дописываются в конец, чтобы не сбить сохранённые ответы */
-const GL=[[2,18],[1,7,14],[6,17,2],[2,12,13],[14,17],[8,10,11],[7,12],[10,14],[4,17],[15,16]];
+const GL=[[2,18],[1,7,20],[6,17,20],[2,19,12,13],[14,21,17],[8,10,11,20],[7,12,26],[10,22],[4,19,17,26],[15,16,25]];
 TH1.forEach((x,i)=>{L[i].th=DSL(x.th)+`<section class="more"><h2>Ещё подробнее — в справочнике</h2><ul>${GL[i].map(k=>`<li><a href="#grammar-${k}">${GRAM[k-1].t}</a> — ${GRAM[k-1].s}</li>`).join("")}</ul></section>`;L[i].ex.push(...x.ex)});
 const toc=el=>{const h=[...el.querySelectorAll("h2")];if(h.length>5){const n=document.createElement("details");n.className="toc";n.innerHTML="<summary>Что в этом разделе</summary><ol>"+h.map((x,i)=>`<li><button class="tl" data-h="${i}">${x.textContent}</button></li>`).join("")+"</ol>";el.prepend(n)}};
 const M=s=>s.replace(/\{(.+?)\}/g,'<button class="s" lang="pl">$1</button>');
